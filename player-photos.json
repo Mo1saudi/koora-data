@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T19:56:00+02:00",
+ "updated": "2026-12-18T21:12:00+02:00",
  "source": "wikimedia_commons (صفحة اللاعب) + filgoal.com/persons (صفحة اللاعب: الاسم والنادي والمركز) + yallakora (صفحة قائمة النادي)",
  "count": 652,
- "with_photo": 548,
+ "with_photo": 682,
  "wikimedia": 254,
  "yallakora": 48,
- "no_photo": 187,
+ "no_photo": 53,
  "note": "source وsource_url وlicense للاستخدام الداخلي فقط — التطبيق مش بيعرضهم.",
  "players": [
   {
@@ -48,10 +48,11 @@
   {
    "name_en": "Abdallah Yaisien",
    "name_ar": "عبد الله ياسين",
-   "photo": null,
-   "source": null,
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/s_157508_1025_2013_09_23_1.jpg",
+   "source": "transfermarkt",
    "source_url": null,
-   "license": null
+   "license": "غير محدد",
+   "team": "مودرن سبورت"
   },
   {
    "name_en": "Abdel Rahman El Banouby",
@@ -143,10 +144,11 @@
   {
    "name_en": "Abdo Gouda",
    "name_ar": "عبد الرحمن رضا جودة",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/1036406-1761429983.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/1036406",
+   "license": "غير محدد",
+   "team": "زد"
   },
   {
    "name_en": "Abdo Keshkesh",
@@ -265,18 +267,20 @@
   {
    "name_en": "Ahmed Adel",
    "name_ar": "احمد عادل ميسي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/728563-1757610132.png",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/728563",
+   "license": "غير محدد",
+   "team": "زد"
   },
   {
    "name_en": "Ahmed Afifi",
    "name_ar": "أحمد عفيفي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/305856-1615124914.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/305856",
+   "license": "غير محدد",
+   "team": "المقاولون العرب"
   },
   {
    "name_en": "Ahmed Alaa",
@@ -290,10 +294,11 @@
   {
    "name_en": "Ahmed Ali",
    "name_ar": "احمد علي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/106756-1497421698.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/106756",
+   "license": "غير محدد",
+   "team": "القناة"
   },
   {
    "name_en": "Ahmed Arabi",
@@ -316,10 +321,11 @@
   {
    "name_en": "Ahmed Ayman Mansour",
    "name_ar": "أحمد أيمن منصور",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/344283-1673782787.jpeg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/344283",
+   "license": "غير محدد",
+   "team": "طلائع الجيش"
   },
   {
    "name_en": "Ahmed Bahbah",
@@ -369,10 +375,11 @@
   {
    "name_en": "Ahmed El Sheikh",
    "name_ar": "أحمد الشيخ",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/304763-1556019208.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/304763",
+   "license": "غير محدد",
+   "team": "زد"
   },
   {
    "name_en": "Ahmed El Shenawy",
@@ -501,10 +508,11 @@
   {
    "name_en": "Ahmed Qasem",
    "name_ar": "أحمد قاسم",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/833817-1771709601.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/833817",
+   "license": "غير محدد",
+   "team": "إنبي"
   },
   {
    "name_en": "Ahmed Rabie",
@@ -557,18 +565,20 @@
   {
    "name_en": "Ahmed Said",
    "name_ar": "أحمد سعيد (أوكا)",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/789043-1757610505.png",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/789043",
+   "license": "غير محدد",
+   "team": "زد"
   },
   {
    "name_en": "Ahmed Samir",
    "name_ar": "أحمد سمير",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/64979-1553527383.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/64979",
+   "license": "غير محدد",
+   "team": "طلائع الجيش"
   },
   {
    "name_en": "Ahmed Samy",
@@ -710,10 +720,11 @@
   {
    "name_en": "Alaa Ali",
    "name_ar": "علاء علي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/105138-1591813402.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/105138",
+   "license": "غير محدد",
+   "team": "بتروجيت"
   },
   {
    "name_en": "Alabi Salam",
@@ -743,10 +754,11 @@
   {
    "name_en": "Alessandro Longoni",
    "name_ar": "أليساندرو لونغوني",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/1074986-1762506045.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/1074986",
+   "license": "غير محدد",
+   "team": "باريس سان جيرمان"
   },
   {
    "name_en": "Alexander Isak",
@@ -802,10 +814,11 @@
   {
    "name_en": "Ali Fawzi",
    "name_ar": "علي فوزي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/464920-1697736390.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/464920",
+   "license": "غير محدد",
+   "team": "إنبي"
   },
   {
    "name_en": "Ali Gabr",
@@ -903,10 +916,11 @@
   {
    "name_en": "Amr Barakat",
    "name_ar": "عمرو بركات",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/169045-1496926912.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/169045",
+   "license": "غير محدد",
+   "team": "الجونة"
   },
   {
    "name_en": "Amr El Gazar",
@@ -1028,10 +1042,11 @@
   {
    "name_en": "Arabi Badr",
    "name_ar": "العربي بدر",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/669932-1673898859.jpeg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/669932",
+   "license": "غير محدد",
+   "team": "طلائع الجيش"
   },
   {
    "name_en": "Arda Güler",
@@ -1044,10 +1059,11 @@
   {
    "name_en": "Ardon Jashari",
    "name_ar": "أردون جاشاري",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/608172-1734438792.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/608172",
+   "license": "غير محدد",
+   "team": "ميلان"
   },
   {
    "name_en": "Arkadiusz Milik",
@@ -1102,10 +1118,11 @@
   {
    "name_en": "Aymen Sfaxi",
    "name_ar": "أيمن الصفاقسي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/323763-1706508000.JPG",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/323763",
+   "license": "غير محدد",
+   "team": "مودرن سبورت"
   },
   {
    "name_en": "Ayyoub Bouaddi",
@@ -1152,10 +1169,11 @@
   {
    "name_en": "Basem Ali",
    "name_ar": "باسم علي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/131374-1686463481.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/131374",
+   "license": "غير محدد",
+   "team": "مودرن سبورت"
   },
   {
    "name_en": "Benjamin Pavard",
@@ -1200,10 +1218,11 @@
   {
    "name_en": "Brian Fariñas",
    "name_ar": "بريان فاريناس",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/938154-1787555540.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/938154",
+   "license": "غير محدد",
+   "team": "برشلونة"
   },
   {
    "name_en": "Bruno Fernandes",
@@ -1240,34 +1259,38 @@
   {
    "name_en": "Calvin Ramsay",
    "name_ar": "كالفين رامزي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/633652-1774469298.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/633652",
+   "license": "غير محدد",
+   "team": "ليفربول"
   },
   {
    "name_en": "Carlo Pinsoglio",
    "name_ar": "كارلو بنسوليو",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/75411-1663577377.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/75411",
+   "license": "غير محدد",
+   "team": "يوفنتوس"
   },
   {
    "name_en": "Carlos Baleba",
    "name_ar": "كارلوس باليبا",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/973085-1666690662.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/973085",
+   "license": "غير محدد",
+   "team": "مانشستر يونايتد"
   },
   {
    "name_en": "Carlos Espí",
    "name_ar": "كارلوس إسبي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/1063338-1759409131.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/1063338",
+   "license": "غير محدد",
+   "team": "ريال مدريد"
   },
   {
    "name_en": "Chico Banza",
@@ -1386,10 +1409,11 @@
   {
    "name_en": "Dejan Meleg",
    "name_ar": "ديان ميليج",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/168942-1651751496.png",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/168942",
+   "license": "غير محدد",
+   "team": "إنبي"
   },
   {
    "name_en": "Denzel Dumfries",
@@ -1450,10 +1474,11 @@
   {
    "name_en": "Dro Fernández",
    "name_ar": "درو فرنانديز",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/1071596-1793742650.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/1071596",
+   "license": "غير محدد",
+   "team": "باريس سان جيرمان"
   },
   {
    "name_en": "Désiré Doué",
@@ -1490,10 +1515,11 @@
   {
    "name_en": "El Hany Soliman",
    "name_ar": "الهاني سليمان",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/74575-1497346453.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/74575",
+   "license": "غير محدد",
+   "team": "سموحة"
   },
   {
    "name_en": "El Mahdy Soliman",
@@ -1576,10 +1602,11 @@
   {
    "name_en": "Eric Traoré",
    "name_ar": "إيريك تراوري",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/373705-1497354252.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/373705",
+   "license": "غير محدد",
+   "team": "إنبي"
   },
   {
    "name_en": "Erling Haaland",
@@ -1635,26 +1662,29 @@
   {
    "name_en": "Fabián Ruiz",
    "name_ar": "فابيان رويز",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/350219-1718958379.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/350219",
+   "license": "غير محدد",
+   "team": "باريس سان جيرمان"
   },
   {
    "name_en": "Fady Farid",
    "name_ar": "فادي فريد",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/487240-1516822477.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/487240",
+   "license": "غير محدد",
+   "team": "المقاولون العرب"
   },
   {
    "name_en": "Fady Nagah",
    "name_ar": "فادي نجاح",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/141569-1615124725.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/141569",
+   "license": "غير محدد",
+   "team": "المقاولون العرب"
   },
   {
    "name_en": "Fagrie Lakay",
@@ -1684,74 +1714,83 @@
   {
    "name_en": "Farid Shawky",
    "name_ar": "فريد شوقي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/341386-1504786337.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/341386",
+   "license": "غير محدد",
+   "team": "المصري"
   },
   {
    "name_en": "Federico Chiesa",
    "name_ar": "فيديريكو كييزا",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/341092-1663576975.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/341092",
+   "license": "غير محدد",
+   "team": "ليفربول"
   },
   {
    "name_en": "Federico Dimarco",
    "name_ar": "فيديريكو ديماركو",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/198116-1725531769.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/198116",
+   "license": "غير محدد",
+   "team": "إنتر ميلان"
   },
   {
    "name_en": "Federico Gatti",
    "name_ar": "فيديريكو غاتي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/509022-1725531068.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/509022",
+   "license": "غير محدد",
+   "team": "يوفنتوس"
   },
   {
    "name_en": "Federico Valverde",
    "name_ar": "فيديريكو فالفيردي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/369081-1731018042.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/369081",
+   "license": "غير محدد",
+   "team": "ريال مدريد"
   },
   {
    "name_en": "Ferland Mendy",
    "name_ar": "فيرلاند ميندي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/291417-1701294025.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/291417",
+   "license": "غير محدد",
+   "team": "ريال مدريد"
   },
   {
    "name_en": "Fermín López",
    "name_ar": "فيرمين لوبيز",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/636703-1794558826.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/636703",
+   "license": "غير محدد",
+   "team": "برشلونة"
   },
   {
    "name_en": "Ferran Torres",
    "name_ar": "فيران توريس",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/398184-1779789996.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/398184",
+   "license": "غير محدد",
+   "team": "باريس سان جيرمان"
   },
   {
    "name_en": "Fikayo Tomori",
    "name_ar": "فيكايو توموري",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/303254-1684856117.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/303254",
+   "license": "غير محدد",
+   "team": "ميلان"
   },
   {
    "name_en": "Fiston Mayele",
@@ -1764,18 +1803,20 @@
   {
    "name_en": "Florian Wirtz",
    "name_ar": "فلوريان فيرتز",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/598577-1781163178.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/598577",
+   "license": "غير محدد",
+   "team": "ليفربول"
   },
   {
    "name_en": "Francisco Conceição",
    "name_ar": "فرانسيسكو كونسيساو",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/487474-1749069081.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/487474",
+   "license": "غير محدد",
+   "team": "يوفنتوس"
   },
   {
    "name_en": "Franck Boli",
@@ -1789,34 +1830,38 @@
   {
    "name_en": "Freddie Woodman",
    "name_ar": "فريدري ودمان",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/226049-1737883837.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/226049",
+   "license": "غير محدد",
+   "team": "ليفربول"
   },
   {
    "name_en": "Frenkie de Jong",
    "name_ar": "فرينكي دي يونغ",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/326330-1746041680.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/326330",
+   "license": "غير محدد",
+   "team": "برشلونة"
   },
   {
    "name_en": "Gabriel Jesus",
    "name_ar": "غابرييل جيسوس",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/363205-1669711141.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/363205",
+   "license": "غير محدد",
+   "team": "برشلونة"
   },
   {
    "name_en": "Gabriel Magalhães",
    "name_ar": "غابرييل ماغالهايس",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/435338-1684162833.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/435338",
+   "license": "غير محدد",
+   "team": "أرسنال"
   },
   {
    "name_en": "Gerónimo Rulli",
@@ -1854,42 +1899,47 @@
   {
    "name_en": "Giovanni Leoni",
    "name_ar": "جيوفاني ليوني",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/1086619-1751532399.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/1086619",
+   "license": "غير محدد",
+   "team": "ليفربول"
   },
   {
    "name_en": "Gonçalo Ramos",
    "name_ar": "غونسالو راموس",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/550550-1681906158.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/550550",
+   "license": "غير محدد",
+   "team": "ميلان"
   },
   {
    "name_en": "Greisha",
    "name_ar": "محمد جريشة",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/1389851-1792267476.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/1389851",
+   "license": "غير محدد",
+   "team": "وادي دجلة"
   },
   {
    "name_en": "Guglielmo Vicario",
    "name_ar": "غولييلمو فيكاريو",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/286047-1725874745.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/286047",
+   "license": "غير محدد",
+   "team": "يوفنتوس"
   },
   {
    "name_en": "Hadji Barry",
    "name_ar": "حاجي باري",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/417384-1648236389.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/417384",
+   "license": "غير محدد",
+   "team": "مودرن سبورت"
   },
   {
    "name_en": "Hady Reyad",
@@ -1987,34 +2037,38 @@
   {
    "name_en": "Harry Amass",
    "name_ar": "هاري أماس",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/1011738-1712585934.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/1011738",
+   "license": "غير محدد",
+   "team": "مانشستر يونايتد"
   },
   {
    "name_en": "Harry Kane",
    "name_ar": "هاري كين",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/132098-1700211169.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/132098",
+   "license": "غير محدد",
+   "team": "بايرن ميونخ"
   },
   {
    "name_en": "Harry Maguire",
    "name_ar": "هاري ماغواير",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/177907-1663841733.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/177907",
+   "license": "غير محدد",
+   "team": "مانشستر يونايتد"
   },
   {
    "name_en": "Harvey Elliott",
    "name_ar": "هارفي إليوت",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/565822-1665128076.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/565822",
+   "license": "غير محدد",
+   "team": "ليفربول"
   },
   {
    "name_en": "Hasan Tarek",
@@ -2046,18 +2100,20 @@
   {
    "name_en": "Henrikh Mkhitaryan",
    "name_ar": "هنريخ مخيتاريان",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/55735-1664973670.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/55735",
+   "license": "غير محدد",
+   "team": "إنتر ميلان"
   },
   {
    "name_en": "Himid Mao",
    "name_ar": "حميد ماو",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/393716-1627753856.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/393716",
+   "license": "غير محدد",
+   "team": "غزل المحلة"
   },
   {
    "name_en": "Hossam Abdelmaguid",
@@ -2073,10 +2129,11 @@
   {
    "name_en": "Hossam Arafat",
    "name_ar": "حسام عرفات",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/105933-1567955293.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/105933",
+   "license": "غير محدد",
+   "team": "إنبي"
   },
   {
    "name_en": "Hossam Ashraf",
@@ -2107,10 +2164,11 @@
   {
    "name_en": "Hugo Ekitike",
    "name_ar": "هيغو إيكيتيكي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/709726-1758714741.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/709726",
+   "license": "غير محدد",
+   "team": "ليفربول"
   },
   {
    "name_en": "Hussein El Sayed",
@@ -2149,18 +2207,20 @@
   {
    "name_en": "Ibrahim Hassan",
    "name_ar": "إبراهيم حسن",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/39597-1593761435.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/39597",
+   "license": "غير محدد",
+   "team": "الاتحاد السكندري"
   },
   {
    "name_en": "Ibrahim Salah",
    "name_ar": "إبراهيم صلاح",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/928323-1756734497.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/928323",
+   "license": "غير محدد",
+   "team": "غزل المحلة"
   },
   {
    "name_en": "Ibrahim Samy",
@@ -2182,10 +2242,11 @@
   {
    "name_en": "Ibrahima Koné",
    "name_ar": "إبراهيما كونيه",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/490223-1699983312.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/490223",
+   "license": "غير محدد",
+   "team": "غزل المحلة"
   },
   {
    "name_en": "Iliman Ndiaye",
@@ -2222,10 +2283,11 @@
   {
    "name_en": "Islam Gaber",
    "name_ar": "إسلام جابر",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/537461-1687623890.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/537461",
+   "license": "غير محدد",
+   "team": "البنك الأهلي"
   },
   {
    "name_en": "Islam Halima",
@@ -2272,10 +2334,11 @@
   {
    "name_en": "Islam Tarek",
    "name_ar": "إسلام طارق",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/372543-1615125139.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/372543",
+   "license": "غير محدد",
+   "team": "الجونة"
   },
   {
    "name_en": "Ismael Saibari",
@@ -2306,10 +2369,11 @@
   {
    "name_en": "Ivan Provedel",
    "name_ar": "إيفان بروفيديل",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/197929-1695160944.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/197929",
+   "license": "غير محدد",
+   "team": "إنتر ميلان"
   },
   {
    "name_en": "Jack Grealish",
@@ -2338,10 +2402,11 @@
   {
    "name_en": "Jesse Bisiwu",
    "name_ar": "جيسي بيسيوو",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/1105549-1788247960.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/1105549",
+   "license": "غير محدد",
+   "team": "برشلونة"
   },
   {
    "name_en": "Jhon Lucumí",
@@ -2362,18 +2427,20 @@
   {
    "name_en": "Joe Gomez",
    "name_ar": "جو غوميز",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/256178-1746645094.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/256178",
+   "license": "غير محدد",
+   "team": "ليفربول"
   },
   {
    "name_en": "John Okoye Ebuka",
    "name_ar": "جون أوكويي إيبوكا",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/405724-1617912216.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/405724",
+   "license": "غير محدد",
+   "team": "سيراميكا كليوباترا"
   },
   {
    "name_en": "John Stones",
@@ -2386,10 +2453,11 @@
   {
    "name_en": "Jonas Urbig",
    "name_ar": "يوناس أوربيغ",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/607720-1796207703.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/607720",
+   "license": "غير محدد",
+   "team": "بايرن ميونخ"
   },
   {
    "name_en": "Jonathan Ngwem",
@@ -2402,10 +2470,11 @@
   {
    "name_en": "Jonathan Tah",
    "name_ar": "يوناتان تاه",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/196357-1789742523.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/196357",
+   "license": "غير محدد",
+   "team": "بايرن ميونخ"
   },
   {
    "name_en": "Josep Martínez",
@@ -2418,10 +2487,11 @@
   {
    "name_en": "Joshua Kimmich",
    "name_ar": "يوزوا كيميش",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/161056-1794904848.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/161056",
+   "license": "غير محدد",
+   "team": "بايرن ميونخ"
   },
   {
    "name_en": "Joshua Zirkzee",
@@ -2458,10 +2528,11 @@
   {
    "name_en": "Joško Gvardiol",
    "name_ar": "يوشكو غفارديول",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/475959-1713391602.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/475959",
+   "license": "غير محدد",
+   "team": "مانشستر سيتي"
   },
   {
    "name_en": "Jude Bellingham",
@@ -2530,10 +2601,11 @@
   {
    "name_en": "Kalvin Phillips",
    "name_ar": "كالفين فيليبس",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/351749-1661978510.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/351749",
+   "license": "غير محدد",
+   "team": "مانشستر سيتي"
   },
   {
    "name_en": "Kamal Aboul-Fetouh",
@@ -2629,26 +2701,29 @@
   {
    "name_en": "Karim Tarek",
    "name_ar": "كريم طارق",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/341346-1756442979.jpeg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/341346",
+   "license": "غير محدد",
+   "team": "طلائع الجيش"
   },
   {
    "name_en": "Karim Walid",
    "name_ar": "كريم نيدفيد",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/1166568-1735398268.png",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/1166568",
+   "license": "غير محدد",
+   "team": "مودرن سبورت"
   },
   {
    "name_en": "Karl Darlow",
    "name_ar": "كارل دارلو",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/99397-1724939153.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/99397",
+   "license": "غير محدد",
+   "team": "مانشستر يونايتد"
   },
   {
    "name_en": "Kenan Yıldız",
@@ -2703,18 +2778,20 @@
   {
    "name_en": "Khaled El Ghandour",
    "name_ar": "خالد متولي الغندور",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/184087-1635224243.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/184087",
+   "license": "غير محدد",
+   "team": "الاتحاد السكندري"
   },
   {
    "name_en": "Khaled Kamar",
    "name_ar": "خالد قمر",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/127348-1497335539.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/127348",
+   "license": "غير محدد",
+   "team": "الجونة"
   },
   {
    "name_en": "Khaled Mosaad",
@@ -2835,10 +2912,11 @@
   {
    "name_en": "Lennart Karl",
    "name_ar": "لينارت كارل",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/1075147-1759417800.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/1075147",
+   "license": "غير محدد",
+   "team": "بايرن ميونخ"
   },
   {
    "name_en": "Leny Yoro",
@@ -2941,10 +3019,11 @@
   {
    "name_en": "Mabululu",
    "name_ar": "مابولولو",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/215505-1680444543.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/215505",
+   "license": "غير محدد",
+   "team": "الاتحاد السكندري"
   },
   {
    "name_en": "Maged Hany",
@@ -3039,10 +3118,11 @@
   {
    "name_en": "Mahmoud El Badry",
    "name_ar": "محمود البدري",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/191995-1608389583.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/191995",
+   "license": "غير محدد",
+   "team": "سيراميكا كليوباترا"
   },
   {
    "name_en": "Mahmoud El Shenawy",
@@ -3220,10 +3300,11 @@
   {
    "name_en": "Mahmoud Wahid",
    "name_ar": "محمود وحيد",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/1401362-1785508629.jpeg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/1401362",
+   "license": "غير محدد",
+   "team": "طلائع الجيش"
   },
   {
    "name_en": "Mahmoud Zalaka",
@@ -3334,10 +3415,11 @@
   {
    "name_en": "Mario Gila",
    "name_ar": "ماريو غيلا",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/618341-1793872657.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/618341",
+   "license": "غير محدد",
+   "team": "ميلان"
   },
   {
    "name_en": "Marouane Sahraoui",
@@ -3480,10 +3562,11 @@
   {
    "name_en": "Mido Gaber",
    "name_ar": "ميدو جابر",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/403939-1793301569.jpeg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/403939",
+   "license": "غير محدد",
+   "team": "سيراميكا كليوباترا"
   },
   {
    "name_en": "Mido Mostafa",
@@ -3497,10 +3580,11 @@
   {
    "name_en": "Mika Godts",
    "name_ar": "ميكا غوتس",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/748804-1793744689.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/748804",
+   "license": "غير محدد",
+   "team": "باريس سان جيرمان"
   },
   {
    "name_en": "Mike Maignan",
@@ -3513,10 +3597,11 @@
   {
    "name_en": "Mikel Merino",
    "name_ar": "ميكل ميرينو",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/338424-1716803831.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/338424",
+   "license": "غير محدد",
+   "team": "أرسنال"
   },
   {
    "name_en": "Milad Termanini",
@@ -3529,10 +3614,11 @@
   {
    "name_en": "Milos Kerkez",
    "name_ar": "ميلوس كيركيز",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/730861-1773172293.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/730861",
+   "license": "غير محدد",
+   "team": "ليفربول"
   },
   {
    "name_en": "Moamen Mahmoud",
@@ -3555,10 +3641,11 @@
   {
    "name_en": "Moaz El Henawy",
    "name_ar": "معاذ الحناوي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/112089-1619018255.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/112089",
+   "license": "غير محدد",
+   "team": "غزل المحلة"
   },
   {
    "name_en": "Moaz Ibrahim",
@@ -3734,10 +3821,11 @@
   {
    "name_en": "Mohamed Dodo",
    "name_ar": "محمد دودو",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/1339249-1777873312.JPG",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/1339249",
+   "license": "غير محدد",
+   "team": "بتروجيت"
   },
   {
    "name_en": "Mohamed El Gabbas",
@@ -3780,10 +3868,11 @@
   {
    "name_en": "Mohamed Farouk",
    "name_ar": "محمد فاروق",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/186055-1608389457.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/186055",
+   "license": "غير محدد",
+   "team": "مودرن سبورت"
   },
   {
    "name_en": "Mohamed Fathallah",
@@ -3831,10 +3920,11 @@
   {
    "name_en": "Mohamed Ibrahim",
    "name_ar": "محمد إبراهيم",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/141224-1497271394.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/141224",
+   "license": "غير محدد",
+   "team": "سيراميكا كليوباترا"
   },
   {
    "name_en": "Mohamed Ismail",
@@ -3866,18 +3956,20 @@
   {
    "name_en": "Mohamed Naguib",
    "name_ar": "محمد نجيب",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/105835-1504782461.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/105835",
+   "license": "غير محدد",
+   "team": "الجونة"
   },
   {
    "name_en": "Mohamed Nasef",
    "name_ar": "محمد ناصف",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/112115-1608389294.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/112115",
+   "license": "غير محدد",
+   "team": "سيراميكا كليوباترا"
   },
   {
    "name_en": "Mohamed Raafat",
@@ -3900,10 +3992,11 @@
   {
    "name_en": "Mohamed Rizk",
    "name_ar": "محمد رزق",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/259514-1496927988.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/259514",
+   "license": "غير محدد",
+   "team": "المقاولون العرب"
   },
   {
    "name_en": "Mohamed Sadek",
@@ -3987,10 +4080,11 @@
   {
    "name_en": "Mohamed Zaalouk",
    "name_ar": "محمد زعلوك",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/1154815-1701465174.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/1154815",
+   "license": "غير محدد",
+   "team": "مودرن سبورت"
   },
   {
    "name_en": "Mohammed El-Gabbas",
@@ -4104,10 +4198,11 @@
   {
    "name_en": "Mostafa Kalosha",
    "name_ar": "مصطفى كالوشا",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/403745-1647383911.JPG",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/403745",
+   "license": "غير محدد",
+   "team": "زد"
   },
   {
    "name_en": "Mostafa Mahmoud",
@@ -4121,10 +4216,11 @@
   {
    "name_en": "Mostafa Saad",
    "name_ar": "مصطفى سعد ميسي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/845605-1757611490.png",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/845605",
+   "license": "غير محدد",
+   "team": "زد"
   },
   {
    "name_en": "Mostafa Sadafa",
@@ -4150,10 +4246,11 @@
   {
    "name_en": "Mostafa Soltan",
    "name_ar": "مصطفى سلطان",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/459703-1497273650.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/459703",
+   "license": "غير محدد",
+   "team": "زد"
   },
   {
    "name_en": "Mostafa Zico",
@@ -4169,18 +4266,20 @@
   {
    "name_en": "Moussa Diawara",
    "name_ar": "موسى دياوارا",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/316008-1615124971.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/316008",
+   "license": "غير محدد",
+   "team": "البنك الأهلي"
   },
   {
    "name_en": "Musab Al-Battat",
    "name_ar": "مصعب البطاط",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/325520-1762287462.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/325520",
+   "license": "غير محدد",
+   "team": "سيراميكا كليوباترا"
   },
   {
    "name_en": "Myles Lewis-Skelly",
@@ -4239,34 +4338,38 @@
   {
    "name_en": "Nick Woltemade",
    "name_ar": "نيك فولتماده",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/455661-1779983237.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/455661",
+   "license": "غير محدد",
+   "team": "يوفنتوس"
   },
   {
    "name_en": "Nico O'Reilly",
    "name_ar": "نيكو أوريلي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/743413-1751367149.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/743413",
+   "license": "غير محدد",
+   "team": "مانشستر سيتي"
   },
   {
    "name_en": "Nicolò Barella",
    "name_ar": "نيكولو باريلا",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/255942-1725531625.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/255942",
+   "license": "غير محدد",
+   "team": "إنتر ميلان"
   },
   {
    "name_en": "Noni Madueke",
    "name_ar": "نوني مادويكي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/503987-1788426614.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/503987",
+   "license": "غير محدد",
+   "team": "أرسنال"
   },
   {
    "name_en": "Nour Alaa",
@@ -4288,10 +4391,11 @@
   {
    "name_en": "Noussair Mazraoui",
    "name_ar": "نصير مزراوي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/340456-1783200177.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/340456",
+   "license": "غير محدد",
+   "team": "مانشستر يونايتد"
   },
   {
    "name_en": "Oday Dabbagh",
@@ -4331,10 +4435,11 @@
   {
    "name_en": "Omar El Said",
    "name_ar": "عمر السعيد",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/314216-1608389848.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/314216",
+   "license": "غير محدد",
+   "team": "مودرن سبورت"
   },
   {
    "name_en": "Omar Faraj",
@@ -4347,10 +4452,11 @@
   {
    "name_en": "Omar Fayed",
    "name_ar": "عمر فايد",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/1036405-1787849892.jpeg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/1036405",
+   "license": "غير محدد",
+   "team": "المقاولون العرب"
   },
   {
    "name_en": "Omar Gaber",
@@ -4479,10 +4585,11 @@
   {
    "name_en": "Phil Foden",
    "name_ar": "فيل فودين",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/406635-1668524492.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/406635",
+   "license": "غير محدد",
+   "team": "مانشستر سيتي"
   },
   {
    "name_en": "Piero Hincapié",
@@ -4503,10 +4610,11 @@
   {
    "name_en": "Pietro Terracciano",
    "name_ar": "بيترو تيراكيانو",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/96254-1753403934.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/96254",
+   "license": "غير محدد",
+   "team": "ميلان"
   },
   {
    "name_en": "Piotr Zieliński",
@@ -4519,10 +4627,11 @@
   {
    "name_en": "Quentin Ndjantou",
    "name_ar": "كوانتين ندجانتو",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/1053208-1759747972.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/1053208",
+   "license": "غير محدد",
+   "team": "باريس سان جيرمان"
   },
   {
    "name_en": "Rafaat Khalil",
@@ -4536,10 +4645,11 @@
   {
    "name_en": "Raffaele Di Gennaro",
    "name_ar": "رافاييل دي جينارو",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/70580-1692961707.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/70580",
+   "license": "غير محدد",
+   "team": "إنتر ميلان"
   },
   {
    "name_en": "Ramadan Sobhi",
@@ -4560,10 +4670,11 @@
   {
    "name_en": "Ramzy Khaled",
    "name_ar": "رمزي خالد",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/262195-1497340978.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/262195",
+   "license": "غير محدد",
+   "team": "زد"
   },
   {
    "name_en": "Randal Kolo Muani",
@@ -4600,10 +4711,11 @@
   {
    "name_en": "Razack Cissé",
    "name_ar": "رزاق سيسيه",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/488051-1519378505.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/488051",
+   "license": "غير محدد",
+   "team": "البنك الأهلي"
   },
   {
    "name_en": "Reda El-Weshi",
@@ -4722,10 +4834,11 @@
   {
    "name_en": "Saad Samir",
    "name_ar": "سعد سمير",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/114185-1523613099.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/114185",
+   "license": "غير محدد",
+   "team": "مودرن سبورت"
   },
   {
    "name_en": "Saber El Shimi",
@@ -4880,10 +4993,11 @@
   {
    "name_en": "Sherif Dabo",
    "name_ar": "شريف دابو",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/262403-1513325685.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/262403",
+   "license": "غير محدد",
+   "team": "سيراميكا كليوباترا"
   },
   {
    "name_en": "Sherif Ekramy",
@@ -4971,10 +5085,11 @@
   {
    "name_en": "Tarek Taha",
    "name_ar": "طارق طه",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/304350-1686463587.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/304350",
+   "license": "غير محدد",
+   "team": "مودرن سبورت"
   },
   {
    "name_en": "Tawfik Mohamed",
@@ -4996,10 +5111,11 @@
   {
    "name_en": "Thiago Pitarch",
    "name_ar": "تياغو بيتارش",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/1375227-1755633821.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/1375227",
+   "license": "غير محدد",
+   "team": "ريال مدريد"
   },
   {
    "name_en": "Thibaut Courtois",
@@ -5012,10 +5128,11 @@
   {
    "name_en": "Tom Bischof",
    "name_ar": "توم بيشوف",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/822959-1758269709.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/822959",
+   "license": "غير محدد",
+   "team": "بايرن ميونخ"
   },
   {
    "name_en": "Tom Heaton",
@@ -5052,58 +5169,65 @@
   {
    "name_en": "Vasilios Bouzas",
    "name_ar": "فاسيليوس بوزاس",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/187786-1730389735.jpeg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/187786",
+   "license": "غير محدد",
+   "team": "وادي دجلة"
   },
   {
    "name_en": "Viktor Gyökeres",
    "name_ar": "فكتور غيوكيريس",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/325443-1737581896.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/325443",
+   "license": "غير محدد",
+   "team": "أرسنال"
   },
   {
    "name_en": "Vinícius Júnior",
    "name_ar": "فينيسيوس جونيور",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/371998-1792009724.png",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/371998",
+   "license": "غير محدد",
+   "team": "ريال مدريد"
   },
   {
    "name_en": "Virgil van Dijk",
    "name_ar": "فيرجيل فان دايك",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/139208-1702049837.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/139208",
+   "license": "غير محدد",
+   "team": "ليفربول"
   },
   {
    "name_en": "Vitinha",
    "name_ar": "فيتينيا",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/487469-1749415169.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/487469",
+   "license": "غير محدد",
+   "team": "باريس سان جيرمان"
   },
   {
    "name_en": "Vitor Reis",
    "name_ar": "فيتور ريس",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/1005575-1788354130.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/1005575",
+   "license": "غير محدد",
+   "team": "مانشستر سيتي"
   },
   {
    "name_en": "Vítězslav Jaroš",
    "name_ar": "فيتيزسلاف ياروش",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/486604-1696603392.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/486604",
+   "license": "غير محدد",
+   "team": "ليفربول"
   },
   {
    "name_en": "Walid El Karti",
@@ -5117,66 +5241,74 @@
   {
    "name_en": "Warren Zaïre-Emery",
    "name_ar": "وارن زائير إيمري",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/810092-1777411744.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/810092",
+   "license": "غير محدد",
+   "team": "باريس سان جيرمان"
   },
   {
    "name_en": "Wataru Endo",
    "name_ar": "واتارو إندو",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/146310-1657181542.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/146310",
+   "license": "غير محدد",
+   "team": "ليفربول"
   },
   {
    "name_en": "Weston McKennie",
    "name_ar": "وستون مكيني",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/332697-1754245044.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/332697",
+   "license": "غير محدد",
+   "team": "يوفنتوس"
   },
   {
    "name_en": "William Saliba",
    "name_ar": "وليم صليبا",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/495666-1718697201.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/495666",
+   "license": "غير محدد",
+   "team": "أرسنال"
   },
   {
    "name_en": "Willian Pacho",
    "name_ar": "ويليان باتشو",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/661171-1696508666.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/661171",
+   "license": "غير محدد",
+   "team": "باريس سان جيرمان"
   },
   {
    "name_en": "Wojciech Szczęsny",
    "name_ar": "فويتشيك شتشيسني",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/44058-1744278078.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/44058",
+   "license": "غير محدد",
+   "team": "برشلونة"
   },
   {
    "name_en": "Xavi Espart",
    "name_ar": "تشافي إسبارت",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/1018912-1768246502.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/1018912",
+   "license": "غير محدد",
+   "team": "برشلونة"
   },
   {
    "name_en": "Yan Diomande",
    "name_ar": "يان ديوماندي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/1390649-1759779499.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/1390649",
+   "license": "غير محدد",
+   "team": "ريال مدريد"
   },
   {
    "name_en": "Yasser Ibrahim",
@@ -5199,10 +5331,11 @@
   {
    "name_en": "Youri Tielemans",
    "name_ar": "يوري تيليمانس",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/249565-1716886438.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/249565",
+   "license": "غير محدد",
+   "team": "مانشستر يونايتد"
   },
   {
    "name_en": "Youssef Ibrahim Mesho",
@@ -5241,10 +5374,11 @@
   {
    "name_en": "Yunus Musah",
    "name_ar": "يونس موسى",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/medium/503991-1684913655.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/x/profil/spieler/503991",
+   "license": "غير محدد",
+   "team": "ميلان"
   },
   {
    "name_en": "Zeki Çelik",
@@ -6319,5 +6453,11 @@
  "dedupe": {
   "rule": "صف واحد لكل لاعب — مفتاح عربي موحّد (تشكيل/همزات/تاء مربوطة)، ونحتفظ بالصف اللي فيه صورة من في الجول، والباقي بيتحول لـ aliases",
   "removed_rows": 22
+ },
+ "sources": {
+  "yallakora": 45,
+  "filgoal": 264,
+  "wikimedia_commons": 234,
+  "transfermarkt": 139
  }
 }
