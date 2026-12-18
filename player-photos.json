@@ -2,10 +2,10 @@
  "updated": "2026-12-18T19:56:00+02:00",
  "source": "wikimedia_commons (صفحة اللاعب) + filgoal.com/persons (صفحة اللاعب: الاسم والنادي والمركز) + yallakora (صفحة قائمة النادي)",
  "count": 652,
- "with_photo": 548,
+ "with_photo": 536,
  "wikimedia": 254,
  "yallakora": 48,
- "no_photo": 208,
+ "no_photo": 198,
  "note": "source وsource_url وlicense للاستخدام الداخلي فقط — التطبيق مش بيعرضهم.",
  "players": [
   {
@@ -32,7 +32,10 @@
    "photo": "https://upload.wikimedia.org/wikipedia/commons/d/da/Abdallah_Said.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "source": "wikimedia_commons",
    "source_url": "https://ar.wikipedia.org/wiki/عبد_الله_السعيد",
-   "license": "CC BY-SA 3.0"
+   "license": "CC BY-SA 3.0",
+   "aliases": [
+    "Abdallah Said"
+   ]
   },
   {
    "name_en": "Abdallah Nasib",
@@ -41,14 +44,6 @@
    "source": "wikimedia_commons",
    "source_url": "https://ar.wikipedia.org/wiki/عبد_الله_نصيب",
    "license": "غير محدد"
-  },
-  {
-   "name_en": "Abdallah Said",
-   "name_ar": "عبد الله السعيد",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/da/Abdallah_Said.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/عبد_الله_السعيد",
-   "license": "CC BY-SA 3.0"
   },
   {
    "name_en": "Abdallah Yaisien",
@@ -255,20 +250,17 @@
    "license": "CC BY 3.0"
   },
   {
-   "name_en": "Ahmed Abou El Fotouh",
+   "name_en": "Ahmed Fatouh",
    "name_ar": "أحمد أبو الفتوح",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
-  },
-  {
-   "name_en": "Ahmed Abouelfetouh",
-   "name_ar": "أحمد أبو الفتوح",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "//semedia.filgoal.com/Photos/Person/Medium/10374.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/10374/%D8%A3%D8%AD%D9%85%D8%AF-%D9%81%D8%AA%D9%88%D8%AD",
+   "license": "غير محدد",
+   "team": "الزمالك",
+   "aliases": [
+    "Ahmed Abou El Fotouh",
+    "Ahmed Abouelfetouh"
+   ]
   },
   {
    "name_en": "Ahmed Adel",
@@ -425,15 +417,6 @@
    "license": null
   },
   {
-   "name_en": "Ahmed Fatouh",
-   "name_ar": "أحمد أبو الفتوح",
-   "photo": "//semedia.filgoal.com/Photos/Person/Medium/10374.png",
-   "source": "filgoal",
-   "source_url": "https://www.filgoal.com/persons/10374/%D8%A3%D8%AD%D9%85%D8%AF-%D9%81%D8%AA%D9%88%D8%AD",
-   "license": "غير محدد",
-   "team": "الزمالك"
-  },
-  {
    "name_en": "Ahmed Fawzy",
    "name_ar": "أحمد فوزي",
    "photo": "https://semedia.filgoal.com/Photos/Person/Medium/222799.png",
@@ -484,16 +467,10 @@
    "source": "filgoal",
    "source_url": "https://www.filgoal.com/persons/237211/%D8%A3%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%AC%D9%81%D8%A7%D9%84%D9%8A",
    "license": "غير محدد",
-   "team": "الزمالك"
-  },
-  {
-   "name_en": "Ahmed Juffali",
-   "name_ar": "أحمد الجفالي",
-   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/237211.png",
-   "source": "filgoal",
-   "source_url": "https://www.filgoal.com/persons/237211/%D8%A3%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%AC%D9%81%D8%A7%D9%84%D9%8A",
-   "license": "غير محدد",
-   "team": "الزمالك"
+   "team": "الزمالك",
+   "aliases": [
+    "Ahmed Juffali"
+   ]
   },
   {
    "name_en": "Ahmed Khaled",
@@ -553,16 +530,10 @@
    "source": "filgoal",
    "source_url": "https://www.filgoal.com/persons/10955/%D8%A3%D8%AD%D9%85%D8%AF-%D8%B1%D8%B6%D8%A7",
    "license": "غير محدد",
-   "team": "الأهلي"
-  },
-  {
-   "name_en": "Ahmed Reda Hashem",
-   "name_ar": "أحمد رضا",
-   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/10955.png",
-   "source": "filgoal",
-   "source_url": "https://www.filgoal.com/persons/10955/%D8%A3%D8%AD%D9%85%D8%AF-%D8%B1%D8%B6%D8%A7",
-   "license": "غير محدد",
-   "team": "الأهلي"
+   "team": "الأهلي",
+   "aliases": [
+    "Ahmed Reda Hashem"
+   ]
   },
   {
    "name_en": "Ahmed Refaat",
@@ -634,12 +605,16 @@
    "team": "بترول أسيوط"
   },
   {
-   "name_en": "Ahmed Subhi",
+   "name_en": "Ahmed Sobhi",
    "name_ar": "أحمد صبحي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "//semedia.filgoal.com/Photos/Person/Medium/135695.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/135695/%D8%A3%D8%AD%D9%85%D8%AF-%D8%B5%D8%A8%D8%AD%D9%8A",
+   "license": "غير محدد",
+   "team": "البنك الأهلي",
+   "aliases": [
+    "Ahmed Subhi"
+   ]
   },
   {
    "name_en": "Ahmed Tarek",
@@ -686,21 +661,16 @@
    "license": null
   },
   {
-   "name_en": "Ahmed Yousef",
-   "name_ar": "أحمد يوسف",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
-  },
-  {
    "name_en": "Ahmed Youssef",
    "name_ar": "أحمد يوسف",
    "photo": "//semedia.filgoal.com/Photos/Person/Medium/28931.png",
    "source": "filgoal",
    "source_url": "https://www.filgoal.com/persons/28931/%D8%A3%D8%AD%D9%85%D8%AF-%D9%8A%D9%88%D8%B3%D9%81",
    "license": "غير محدد",
-   "team": "مودرن سبورت"
+   "team": "مودرن سبورت",
+   "aliases": [
+    "Ahmed Yousef"
+   ]
   },
   {
    "name_en": "Ahmed Zaki",
@@ -1531,7 +1501,10 @@
    "source": "yallakora",
    "source_url": "https://www.yallakora.com/egyptian-league/3031/team-squad/1469/x",
    "license": "غير محدد",
-   "team": "الزمالك"
+   "team": "الزمالك",
+   "aliases": [
+    "Mahdy Soliman"
+   ]
   },
   {
    "name_en": "El Sayed Osama",
@@ -1941,15 +1914,10 @@
    "photo": null,
    "source": null,
    "source_url": null,
-   "license": null
-  },
-  {
-   "name_en": "Haitham Hassan",
-   "name_ar": "هيثم حسن",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "license": null,
+   "aliases": [
+    "Haitham Hassan"
+   ]
   },
   {
    "name_en": "Hakan Çalhanoğlu",
@@ -1965,7 +1933,10 @@
    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/57/Hamdy_Fathy_Argentina_v_Egypt_7_July_2026-220.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "source": "wikimedia_commons",
    "source_url": "https://ar.wikipedia.org/wiki/حمدي_فتحي",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "aliases": [
+    "Hamdy Fathy"
+   ]
   },
   {
    "name_en": "Hamdi Marcelo",
@@ -1985,14 +1956,6 @@
    "team": "زد"
   },
   {
-   "name_en": "Hamdy Fathy",
-   "name_ar": "حمدي فتحي",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/57/Hamdy_Fathy_Argentina_v_Egypt_7_July_2026-220.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/حمدي_فتحي",
-   "license": "CC BY-SA 4.0"
-  },
-  {
    "name_en": "Hamed Mohamed Mahmoud Hamdan",
    "name_ar": "حامد حمدان",
    "photo": "https://mediayk.gemini.media/img/yallakora/players/players/HamidHamdan_27221.jpg",
@@ -2007,15 +1970,10 @@
    "photo": "https://upload.wikimedia.org/wikipedia/commons/1/13/Hamza_Abdelkarim_Argentina_v_Egypt_7_July_2026-005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "source": "wikimedia_commons",
    "source_url": "https://ar.wikipedia.org/wiki/حمزة_عبد_الكريم",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "name_en": "Hamza Abdelkerim",
-   "name_ar": "حمزة عبد الكريم",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/13/Hamza_Abdelkarim_Argentina_v_Egypt_7_July_2026-005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/حمزة_عبد_الكريم",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "aliases": [
+    "Hamza Abdelkerim"
+   ]
   },
   {
    "name_en": "Hamza Alaa",
@@ -2106,15 +2064,10 @@
    "photo": null,
    "source": null,
    "source_url": null,
-   "license": null
-  },
-  {
-   "name_en": "Hossam Abdelmeguid",
-   "name_ar": "حسام عبد المجيد",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "license": null,
+   "aliases": [
+    "Hossam Abdelmeguid"
+   ]
   },
   {
    "name_en": "Hossam Arafat",
@@ -3010,15 +2963,6 @@
    "license": "غير محدد"
   },
   {
-   "name_en": "Mahdy Soliman",
-   "name_ar": "مهدي سليمان",
-   "photo": "https://mediayk.gemini.media/img/yallakora/players/players/Screenshot%202025-11-03%201714092025_11_3_17_14.webp",
-   "source": "yallakora",
-   "source_url": "https://www.yallakora.com/egyptian-league/3031/team-squad/1469/x",
-   "license": "غير محدد",
-   "team": "الزمالك"
-  },
-  {
    "name_en": "Mahmoud Abdel Aati",
    "name_ar": "محمود عبد العاطي",
    "photo": "https://mediayk.gemini.media/img/yallakora/players/players/MahmoudAbdelAti_12667.jpg",
@@ -3028,21 +2972,16 @@
    "team": "الاتحاد السكندري"
   },
   {
-   "name_en": "Mahmoud Abdel Aziz",
-   "name_ar": "محمود عبد العزيز",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
-  },
-  {
    "name_en": "Mahmoud Abdelaziz",
    "name_ar": "محمود عبد العزيز",
    "photo": "//semedia.filgoal.com/Photos/Person/Medium/244813.png",
    "source": "filgoal",
    "source_url": "https://www.filgoal.com/persons/244813/%D9%85%D8%AD%D9%85%D9%88%D8%AF-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2",
    "license": "غير محدد",
-   "team": "طلائع الجيش"
+   "team": "طلائع الجيش",
+   "aliases": [
+    "Mahmoud Abdel Aziz"
+   ]
   },
   {
    "name_en": "Mahmoud Abou El Saoud",
@@ -3670,7 +3609,11 @@
    "photo": null,
    "source": null,
    "source_url": null,
-   "license": null
+   "license": null,
+   "aliases": [
+    "Mohamed Abdelmoneim",
+    "Mohamed Abdelmonem"
+   ]
   },
   {
    "name_en": "Mohamed Abdel Monsef",
@@ -3696,22 +3639,6 @@
    "source_url": "https://www.filgoal.com/persons/25927/%D9%85%D8%AD%D9%85%D8%AF-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B9%D8%A7%D8%B7%D9%8A",
    "license": "غير محدد",
    "team": "وادي دجلة"
-  },
-  {
-   "name_en": "Mohamed Abdelmoneim",
-   "name_ar": "محمد عبد المنعم",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
-  },
-  {
-   "name_en": "Mohamed Abdelmonem",
-   "name_ar": "محمد عبد المنعم",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
   },
   {
    "name_en": "Mohamed Abdelrahim",
@@ -3772,16 +3699,10 @@
    "source": "yallakora",
    "source_url": "https://www.yallakora.com/egyptian-league/3031/team-squad/1469/x",
    "license": "غير محدد",
-   "team": "الزمالك"
-  },
-  {
-   "name_en": "Mohamed Awad (Egyptian footballer)",
-   "name_ar": "محمد عواد",
-   "photo": "https://mediayk.gemini.media/img/yallakora/players/players/Screenshot%202025-11-03%201712182025_11_3_17_12.webp",
-   "source": "yallakora",
-   "source_url": "https://www.yallakora.com/egyptian-league/3031/team-squad/1469/x",
-   "license": "غير محدد",
-   "team": "الزمالك"
+   "team": "الزمالك",
+   "aliases": [
+    "Mohamed Awad (Egyptian footballer)"
+   ]
   },
   {
    "name_en": "Mohamed Bassam",
@@ -3836,26 +3757,15 @@
   {
    "name_en": "Mohamed El Shenawy",
    "name_ar": "محمد الشناوي",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Mohamed_El_Shenawy_Argentina_v_Egypt_7_July_2026-015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/محمد_الشناوي",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "name_en": "Mohamed El-Shenawy",
-   "name_ar": "محمد الشناوي",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Mohamed_El_Shenawy_Argentina_v_Egypt_7_July_2026-015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/محمد_الشناوي",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "name_en": "Mohamed Elshenawy",
-   "name_ar": "محمد الشناوي",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Mohamed_El_Shenawy_Argentina_v_Egypt_7_July_2026-015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/محمد_الشناوي",
-   "license": "CC BY-SA 4.0"
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/7380.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/7380/%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B4%D9%86%D8%A7%D9%88%D9%8A",
+   "license": "غير محدد",
+   "aliases": [
+    "Mohamed El-Shenawy",
+    "Mohamed Elshenawy"
+   ],
+   "team": "الأهلي"
   },
   {
    "name_en": "Mohamed Farag",
@@ -4105,16 +4015,10 @@
    "source": "yallakora",
    "source_url": "https://www.yallakora.com/egyptian-league/3031/team-squad/2728/x",
    "license": "غير محدد",
-   "team": "بيراميدز"
-  },
-  {
-   "name_en": "Mohanad Lashin",
-   "name_ar": "مهند لاشين",
-   "photo": "https://mediayk.gemini.media/img/yallakora/players/players/1925-10-2023-18-29-46.jpg",
-   "source": "yallakora",
-   "source_url": "https://www.yallakora.com/egyptian-league/3031/team-squad/2728/x",
-   "license": "غير محدد",
-   "team": "بيراميدز"
+   "team": "بيراميدز",
+   "aliases": [
+    "Mohanad Lashin"
+   ]
   },
   {
    "name_en": "Momen Rady",
@@ -4237,16 +4141,10 @@
    "source": "filgoal",
    "source_url": "https://www.filgoal.com/persons/133442/%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%B4%D9%88%D8%A8%D9%8A%D8%B1",
    "license": "غير محدد",
-   "team": "الأهلي"
-  },
-  {
-   "name_en": "Mostafa Shoubir",
-   "name_ar": "مصطفى شوبير",
-   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/133442.png",
-   "source": "filgoal",
-   "source_url": "https://www.filgoal.com/persons/133442/%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%B4%D9%88%D8%A8%D9%8A%D8%B1",
-   "license": "غير محدد",
-   "team": "الأهلي"
+   "team": "الأهلي",
+   "aliases": [
+    "Mostafa Shoubir"
+   ]
   },
   {
    "name_en": "Mostafa Soltan",
@@ -4262,15 +4160,10 @@
    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/54/Mostafa_Ziko_Argentina_v_Egypt_7_July_2026-100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
    "source": "wikimedia_commons",
    "source_url": "https://ar.wikipedia.org/wiki/مصطفى_زيكو",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "name_en": "Mostafa Ziko",
-   "name_ar": "مصطفى زيكو",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/54/Mostafa_Ziko_Argentina_v_Egypt_7_July_2026-100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/مصطفى_زيكو",
-   "license": "CC BY-SA 4.0"
+   "license": "CC BY-SA 4.0",
+   "aliases": [
+    "Mostafa Ziko"
+   ]
   },
   {
    "name_en": "Moussa Diawara",
@@ -4302,15 +4195,10 @@
    "photo": null,
    "source": null,
    "source_url": null,
-   "license": null
-  },
-  {
-   "name_en": "Nabil Emad Donga",
-   "name_ar": "نبيل عماد",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "license": null,
+   "aliases": [
+    "Nabil Emad Donga"
+   ]
   },
   {
    "name_en": "Nadhir Benbouali",
@@ -6135,15 +6023,6 @@
    "team": "زد"
   },
   {
-   "name_en": "Ahmed Sobhi",
-   "name_ar": "أحمد صبحي",
-   "photo": "//semedia.filgoal.com/Photos/Person/Medium/135695.png",
-   "source": "filgoal",
-   "source_url": "https://www.filgoal.com/persons/135695/%D8%A3%D8%AD%D9%85%D8%AF-%D8%B5%D8%A8%D8%AD%D9%8A",
-   "license": "غير محدد",
-   "team": "البنك الأهلي"
-  },
-  {
    "name_en": "Mohamed Nasr",
    "name_ar": "محمد نصر",
    "photo": "//semedia.filgoal.com/Photos/Person/Medium/208949.png",
@@ -6421,5 +6300,9 @@
    "Mohamed Sadek"
   ],
   "note": "الأسماء دي صفحاتها على ويكيبيديا مش بتاعة لاعب كرة (أغلبها شخصيات بنفس الاسم) فشيلنا صورها. محمد صبحي وعمر جابر اتحلّوا بصور من في الجول."
+ },
+ "dedupe": {
+  "rule": "صف واحد لكل لاعب — مفتاح عربي موحّد (تشكيل/همزات/تاء مربوطة)، ونحتفظ بالصف اللي فيه صورة من في الجول، والباقي بيتحول لـ aliases",
+  "removed_rows": 22
  }
 }
