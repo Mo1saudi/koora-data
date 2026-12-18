@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-18T17:25:00+02:00",
+ "updated": "2026-12-18T17:35:00+02:00",
  "channels": [
+  {
+   "name": "كورة بلس",
+   "logo": "https://yt3.googleusercontent.com/0fmWE4-1NcMTyJ5PKXn1Fs_-5PmMxFlnc2iSPuU-JuNAgMXFUvEMiCqhJwBfQnEiyiImGilfTxA=s900-c-k-c0x00ffffff-no-rj",
+   "group": "مصري رياضي",
+   "urls": [
+    "https://www.youtube.com/@koraplusegy/live"
+   ],
+   "type": "youtube"
+  },
   {
    "name": "أون سبورت",
    "logo": "https://i.imgur.com/NIMiorz.png",
