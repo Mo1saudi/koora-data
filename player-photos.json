@@ -2,10 +2,10 @@
  "updated": "2026-12-18T19:56:00+02:00",
  "source": "wikimedia_commons (صفحة اللاعب) + filgoal.com/persons (صفحة اللاعب: الاسم والنادي والمركز) + yallakora (صفحة قائمة النادي)",
  "count": 652,
- "with_photo": 536,
+ "with_photo": 543,
  "wikimedia": 254,
  "yallakora": 48,
- "no_photo": 198,
+ "no_photo": 192,
  "note": "source وsource_url وlicense للاستخدام الداخلي فقط — التطبيق مش بيعرضهم.",
  "players": [
   {
@@ -394,10 +394,11 @@
   {
    "name_en": "Ahmed Esho",
    "name_ar": "أحمد عبد الرحيم إيشو",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/223887.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/223887/%D8%A3%D8%AD%D9%85%D8%AF-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85",
+   "license": "غير محدد",
+   "team": "الزمالك"
   },
   {
    "name_en": "Ahmed Farouk",
@@ -1911,10 +1912,10 @@
   {
    "name_en": "Haissem Hassan",
    "name_ar": "هيثم حسن",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Haissem_Hassan_Argentina_v_Egypt_7_July_2026-122.jpg/500px-Haissem_Hassan_Argentina_v_Egypt_7_July_2026-122.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "source": "wikimedia_commons",
+   "source_url": "https://ar.wikipedia.org/wiki/هيثم_حسن",
+   "license": "غير محدد",
    "aliases": [
     "Haitham Hassan"
    ]
@@ -4192,10 +4193,10 @@
   {
    "name_en": "Nabil Emad",
    "name_ar": "نبيل عماد",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Nabil_Emad_Argentina_v_Egypt_7_July_2026-012.jpg/500px-Nabil_Emad_Argentina_v_Egypt_7_July_2026-012.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "source": "wikimedia_commons",
+   "source_url": "https://ar.wikipedia.org/wiki/نبيل_عماد",
+   "license": "غير محدد",
    "aliases": [
     "Nabil Emad Donga"
    ]
@@ -4230,10 +4231,10 @@
   {
    "name_en": "Nejc Gradišar",
    "name_ar": "نيتس غراديشار",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Nejc_Gradisar.jpg/500px-Nejc_Gradisar.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "source": "wikimedia_commons",
+   "source_url": "https://ar.wikipedia.org/wiki/نيتس_غراديشار",
+   "license": "غير محدد"
   },
   {
    "name_en": "Nick Woltemade",
@@ -4363,10 +4364,10 @@
   {
    "name_en": "Omar Marmoush",
    "name_ar": "عمر مرموش",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Omar_Marmoush_Argentina_v_Egypt_7_July_2026-018.jpg/500px-Omar_Marmoush_Argentina_v_Egypt_7_July_2026-018.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "source": "wikimedia_commons",
+   "source_url": "https://ar.wikipedia.org/wiki/عمر_مرموش",
+   "license": "غير محدد"
   },
   {
    "name_en": "Omar Moawad",
@@ -5299,10 +5300,11 @@
   {
    "name_en": "Zizo",
    "name_ar": "زيزو",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/132860.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/132860/%D8%A3%D8%AD%D9%85%D8%AF-%D8%B3%D9%8A%D8%AF-%D8%B2%D9%8A%D8%B2%D9%88",
+   "license": "غير محدد",
+   "team": "الأهلي"
   },
   {
    "name_en": "Álvaro Carreras",
@@ -6246,6 +6248,19 @@
    "source_url": "https://www.filgoal.com/persons/247887/%D8%B3%D9%8A%D8%AF-%D8%B5%D8%A8%D8%AD%D9%8A",
    "license": "غير محدد",
    "team": "مودرن سبورت"
+  },
+  {
+   "name_en": "Trezeguet",
+   "name_ar": "محمود حسن تريزيجيه",
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Trezeguet_Argentina_v_Egypt_7_July_2026-008.jpg/500px-Trezeguet_Argentina_v_Egypt_7_July_2026-008.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "source": "wikimedia_commons",
+   "source_url": "https://ar.wikipedia.org/wiki/محمود_حسن_تريزيجيه",
+   "license": "غير محدد",
+   "team": "منتخب مصر",
+   "aliases": [
+    "Trézéguet",
+    "Mahmoud Hassan"
+   ]
   }
  ],
  "coverage": {
