@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T17:00:00Z",
+ "updated": "2026-12-18T17:20:00+02:00",
  "source": "ESPN public soccer catalog",
- "count": 220,
+ "count": 222,
  "leagues": [
   {
    "slug": "uefa.champions",
@@ -2712,6 +2712,30 @@
    "women": true,
    "priority": 5,
    "logoLookup": "error"
+  },
+  {
+   "slug": "egy.1",
+   "nameAr": "الدوري المصري الممتاز",
+   "nameEn": "Egyptian Premier League",
+   "country": "مصر",
+   "region": "أفريقيا",
+   "logo": "",
+   "teams": 20,
+   "type": "دوري",
+   "women": false,
+   "priority": 0
+  },
+  {
+   "slug": "egy.2",
+   "nameAr": "دوري المحترفين المصري",
+   "nameEn": "Egyptian Second Division A",
+   "country": "مصر",
+   "region": "أفريقيا",
+   "logo": "",
+   "teams": 20,
+   "type": "دوري",
+   "women": false,
+   "priority": 2
   }
  ]
 }
