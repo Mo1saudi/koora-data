@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:55:00+02:00",
+ "updated": "2026-12-18T17:42:00+02:00",
  "source": "الناقلون الرسميون: beIN SPORTS (حصري الشرق الأوسط للدوريات الأوروبية ودوري أبطال أفريقيا)، SSC (السعودية: الدوري وكأس الملك وأبطال آسيا)، أون سبورت (الدوري المصري) | كورة بلس: بث مجاني لمباريات الدوري المصري على منصاتها (koraplus.com/livestreams ويوتيوب)",
  "map": {
   "egy.1": [
@@ -242,7 +242,8 @@
    "channel_id": "onmax",
    "source": "maspero.eg (الهيئة الوطنية للإعلام) — مواجهات اليوم والقنوات الناقلة",
    "source_url": "https://www.maspero.eg/sport/2026/12/14/1013972/",
-   "confirmed": true
+   "confirmed": true,
+   "level": "channel"
   },
   {
    "match_id": "eg-r11-02",
@@ -253,7 +254,8 @@
    "channel_id": "onplus",
    "source": "maspero.eg (الهيئة الوطنية للإعلام) — مواجهات اليوم والقنوات الناقلة",
    "source_url": "https://www.maspero.eg/sport/2026/12/14/1013972/",
-   "confirmed": true
+   "confirmed": true,
+   "level": "channel"
   },
   {
    "match_id": "eg-r11-03",
@@ -264,7 +266,8 @@
    "channel_id": "on1",
    "source": "maspero.eg (الهيئة الوطنية للإعلام) — مواجهات اليوم والقنوات الناقلة",
    "source_url": "https://www.maspero.eg/sport/2026/12/14/1013972/",
-   "confirmed": true
+   "confirmed": true,
+   "level": "channel"
   },
   {
    "match_id": "eg-r11-04",
@@ -275,7 +278,8 @@
    "channel_id": "onmax",
    "source": "maspero.eg (الهيئة الوطنية للإعلام) — مواجهات اليوم والقنوات الناقلة",
    "source_url": "https://www.maspero.eg/sport/2026/12/14/1013972/",
-   "confirmed": true
+   "confirmed": true,
+   "level": "channel"
   },
   {
    "match_id": "eg-r11-05",
@@ -286,7 +290,8 @@
    "channel_id": "on1",
    "source": "maspero.eg (الهيئة الوطنية للإعلام) — مواجهات اليوم والقنوات الناقلة",
    "source_url": "https://www.maspero.eg/sport/2026/12/15/1014364/",
-   "confirmed": true
+   "confirmed": true,
+   "level": "channel"
   },
   {
    "match_id": "eg-r11-06",
@@ -297,7 +302,8 @@
    "channel_id": "onmax",
    "source": "maspero.eg (الهيئة الوطنية للإعلام) — مواجهات اليوم والقنوات الناقلة",
    "source_url": "https://www.maspero.eg/sport/2026/12/15/1014364/",
-   "confirmed": true
+   "confirmed": true,
+   "level": "channel"
   },
   {
    "match_id": "eg-r11-07",
@@ -308,7 +314,8 @@
    "channel_id": "on1",
    "source": "maspero.eg (الهيئة الوطنية للإعلام) — مواجهات اليوم والقنوات الناقلة",
    "source_url": "https://www.maspero.eg/sport/2026/12/15/1014364/",
-   "confirmed": true
+   "confirmed": true,
+   "level": "channel"
   },
   {
    "match_id": "eg-r11-08",
@@ -319,7 +326,8 @@
    "channel_id": "on1",
    "source": "maspero.eg (الهيئة الوطنية للإعلام) — مواجهات اليوم والقنوات الناقلة",
    "source_url": "https://www.maspero.eg/sport/2026/12/16/1014633/",
-   "confirmed": true
+   "confirmed": true,
+   "level": "channel"
   },
   {
    "match_id": "eg-r11-09",
@@ -330,7 +338,8 @@
    "channel_id": "on1",
    "source": "maspero.eg (الهيئة الوطنية للإعلام) — مواجهات اليوم والقنوات الناقلة",
    "source_url": "https://www.maspero.eg/sport/2026/12/16/1014633/",
-   "confirmed": true
+   "confirmed": true,
+   "level": "channel"
   },
   {
    "match_id": "eg-r11-10",
@@ -341,9 +350,140 @@
    "channel_id": "onmax",
    "source": "maspero.eg (الهيئة الوطنية للإعلام) — مواجهات اليوم والقنوات الناقلة",
    "source_url": "https://www.maspero.eg/sport/2026/12/16/1014633/",
-   "confirmed": true
+   "confirmed": true,
+   "level": "channel"
+  },
+  {
+   "match_id": "eg-r12-01",
+   "league": "egy.1",
+   "home": "بترول أسيوط",
+   "away": "إنبي",
+   "channel": "أون سبورت",
+   "channel_id": "on1",
+   "level": "network",
+   "confirmed": true,
+   "source": "youm7 + maspero.eg — شبكة أون سبورت هي الناقل الرسمي للدوري المصري",
+   "source_url": "https://www.youm7.com/story/2026/12/17/x/7654476",
+   "note": "اسم الشبكة مؤكد، رقم القناة (الأساسية/ماكس/بلس) بيتنشر يوم الماتش على maspero.eg"
+  },
+  {
+   "match_id": "eg-r12-02",
+   "league": "egy.1",
+   "home": "أبو قير للأسمدة",
+   "away": "وادي دجلة",
+   "channel": "أون سبورت",
+   "channel_id": "on1",
+   "level": "network",
+   "confirmed": true,
+   "source": "youm7 + maspero.eg — شبكة أون سبورت هي الناقل الرسمي للدوري المصري",
+   "source_url": "https://www.youm7.com/story/2026/12/17/x/7654476",
+   "note": "اسم الشبكة مؤكد، رقم القناة (الأساسية/ماكس/بلس) بيتنشر يوم الماتش على maspero.eg"
+  },
+  {
+   "match_id": "eg-r12-03",
+   "league": "egy.1",
+   "home": "غزل المحلة",
+   "away": "المقاولون العرب",
+   "channel": "أون سبورت",
+   "channel_id": "on1",
+   "level": "network",
+   "confirmed": true,
+   "source": "youm7 + maspero.eg — شبكة أون سبورت هي الناقل الرسمي للدوري المصري",
+   "source_url": "https://www.youm7.com/story/2026/12/17/x/7654476",
+   "note": "اسم الشبكة مؤكد، رقم القناة (الأساسية/ماكس/بلس) بيتنشر يوم الماتش على maspero.eg"
+  },
+  {
+   "match_id": "eg-r12-04",
+   "league": "egy.1",
+   "home": "البنك الأهلي",
+   "away": "القناة",
+   "channel": "أون سبورت",
+   "channel_id": "on1",
+   "level": "network",
+   "confirmed": true,
+   "source": "youm7 + maspero.eg — شبكة أون سبورت هي الناقل الرسمي للدوري المصري",
+   "source_url": "https://www.youm7.com/story/2026/12/17/x/7654476",
+   "note": "اسم الشبكة مؤكد، رقم القناة (الأساسية/ماكس/بلس) بيتنشر يوم الماتش على maspero.eg"
+  },
+  {
+   "match_id": "eg-r12-05",
+   "league": "egy.1",
+   "home": "المصري",
+   "away": "الجونة",
+   "channel": "أون سبورت",
+   "channel_id": "on1",
+   "level": "network",
+   "confirmed": true,
+   "source": "youm7 + maspero.eg — شبكة أون سبورت هي الناقل الرسمي للدوري المصري",
+   "source_url": "https://www.youm7.com/story/2026/12/17/x/7654476",
+   "note": "اسم الشبكة مؤكد، رقم القناة (الأساسية/ماكس/بلس) بيتنشر يوم الماتش على maspero.eg"
+  },
+  {
+   "match_id": "eg-r12-06",
+   "league": "egy.1",
+   "home": "سموحة",
+   "away": "بيراميدز",
+   "channel": "أون سبورت",
+   "channel_id": "on1",
+   "level": "network",
+   "confirmed": true,
+   "source": "youm7 + maspero.eg — شبكة أون سبورت هي الناقل الرسمي للدوري المصري",
+   "source_url": "https://www.youm7.com/story/2026/12/17/x/7654476",
+   "note": "اسم الشبكة مؤكد، رقم القناة (الأساسية/ماكس/بلس) بيتنشر يوم الماتش على maspero.eg"
+  },
+  {
+   "match_id": "eg-r12-07",
+   "league": "egy.1",
+   "home": "الزمالك",
+   "away": "طلائع الجيش",
+   "channel": "أون سبورت",
+   "channel_id": "on1",
+   "level": "network",
+   "confirmed": true,
+   "source": "youm7 + maspero.eg — شبكة أون سبورت هي الناقل الرسمي للدوري المصري",
+   "source_url": "https://www.youm7.com/story/2026/12/17/x/7654476",
+   "note": "اسم الشبكة مؤكد، رقم القناة (الأساسية/ماكس/بلس) بيتنشر يوم الماتش على maspero.eg"
+  },
+  {
+   "match_id": "eg-r12-08",
+   "league": "egy.1",
+   "home": "الاتحاد",
+   "away": "زد",
+   "channel": "أون سبورت",
+   "channel_id": "on1",
+   "level": "network",
+   "confirmed": true,
+   "source": "youm7 + maspero.eg — شبكة أون سبورت هي الناقل الرسمي للدوري المصري",
+   "source_url": "https://www.youm7.com/story/2026/12/17/x/7654476",
+   "note": "اسم الشبكة مؤكد، رقم القناة (الأساسية/ماكس/بلس) بيتنشر يوم الماتش على maspero.eg"
+  },
+  {
+   "match_id": "eg-r12-09",
+   "league": "egy.1",
+   "home": "بتروجت",
+   "away": "مودرن سبورت",
+   "channel": "أون سبورت",
+   "channel_id": "on1",
+   "level": "network",
+   "confirmed": true,
+   "source": "youm7 + maspero.eg — شبكة أون سبورت هي الناقل الرسمي للدوري المصري",
+   "source_url": "https://www.youm7.com/story/2026/12/17/x/7654476",
+   "note": "اسم الشبكة مؤكد، رقم القناة (الأساسية/ماكس/بلس) بيتنشر يوم الماتش على maspero.eg"
+  },
+  {
+   "match_id": "eg-r12-10",
+   "league": "egy.1",
+   "home": "سيراميكا كليوباترا",
+   "away": "الأهلي",
+   "channel": "أون سبورت",
+   "channel_id": "on1",
+   "level": "network",
+   "confirmed": true,
+   "source": "youm7 + maspero.eg — شبكة أون سبورت هي الناقل الرسمي للدوري المصري",
+   "source_url": "https://www.youm7.com/story/2026/12/17/x/7654476",
+   "note": "اسم الشبكة مؤكد، رقم القناة (الأساسية/ماكس/بلس) بيتنشر يوم الماتش على maspero.eg"
   }
  ],
  "note": "مفيش مصدر مجاني بيدي القناة الناقلة لكل ماتش بالرقم؛ الصحافة الرياضية بتنشرها لكل ماتش على حدة (أمثلة: توتنهام×أرسنال على بي إن 1، إيفرتون×فولهام على بي إن 5، الهلال×ضمك على SSC 1). الـmap هنا على مستوى البطولة.",
- "match_channels_note": "الجولة 11 كاملة (10 ماتشات) بأرقام القنوات من صفحات «مواجهات اليوم والقنوات الناقلة» على maspero.eg. الجولة 12 (22–24 ديسمبر) مش منشورة بأرقام قنوات لسه — الصفحات دي بتتنشر يوم الماتش نفسه، وساعتها كل ماتش ياخد قناته؛ لحد ما تنشر، اعرض «أون سبورت» كاسم الشبكة بس وماتخترعش رقم. ملاحظة مهمة: صفحات كووورة/عرب كووورة بتكتب «أون تايم سبورتس 1» لكل ماتشات الدوري المصري حتى لو ماتشين في نفس التوقيت — ده اسم افتراضي مش القناة الفعلية، فمتعتمدش عليه."
+ "match_channels_note": "«أون تايم سبورتس» هو الاسم الرسمي لشبكة أون سبورت (تصحيح من محمد). كووورة/عرب كووورة بيدوا اسم الشبكة صح لكل ماتش، بس مش بيحددوا أنهي قناة (الأساسية / ماكس / بلس) — التفصيل ده من maspero.eg في صفحة «مواجهات اليوم والقنوات الناقلة». level=channel يعني القناة بالظبط، level=network يعني اسم الشبكة بس. الجولة 11 كلها level=channel (10/10). الجولة 12 لسه level=network لأن أرقام القنوات بتتنشر يوم الماتش نفسه (22–24 ديسمبر)."
 }
