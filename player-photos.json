@@ -2,10 +2,10 @@
  "updated": "2026-12-18T19:56:00+02:00",
  "source": "wikimedia_commons (صفحة اللاعب) + filgoal.com/persons (صفحة اللاعب: الاسم والنادي والمركز) + yallakora (صفحة قائمة النادي)",
  "count": 652,
- "with_photo": 543,
+ "with_photo": 548,
  "wikimedia": 254,
  "yallakora": 48,
- "no_photo": 192,
+ "no_photo": 187,
  "note": "source وsource_url وlicense للاستخدام الداخلي فقط — التطبيق مش بيعرضهم.",
  "players": [
   {
@@ -476,10 +476,10 @@
   {
    "name_en": "Ahmed Khaled",
    "name_ar": "كباكا",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/1158728-1757611072.png",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/-/profil/spieler/1158728",
+   "license": "غير محدد"
   },
   {
    "name_en": "Ahmed Khodary",
@@ -2062,10 +2062,10 @@
   {
    "name_en": "Hossam Abdelmaguid",
    "name_ar": "حسام عبد المجيد",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null,
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/737524-1788632079.png",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/-/profil/spieler/737524",
+   "license": "غير محدد",
    "aliases": [
     "Hossam Abdelmeguid"
    ]
@@ -3607,10 +3607,10 @@
   {
    "name_en": "Mohamed Abdel Moneim",
    "name_ar": "محمد عبد المنعم",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null,
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/566025-1739971401.jpg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/-/profil/spieler/566025",
+   "license": "غير محدد",
    "aliases": [
     "Mohamed Abdelmoneim",
     "Mohamed Abdelmonem"
@@ -3661,10 +3661,10 @@
   {
    "name_en": "Mohamed Alaa",
    "name_ar": "محمد علاء",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/1307898-1737653830.jpeg",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/-/profil/spieler/1307898",
+   "license": "غير محدد"
   },
   {
    "name_en": "Mohamed Ali Okasha",
@@ -4954,10 +4954,10 @@
   {
    "name_en": "Tarek Alaa",
    "name_ar": "طارق علاء",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/1087789-1777873139.JPG",
+   "source": "transfermarkt",
+   "source_url": "https://www.transfermarkt.com/-/profil/spieler/1087789",
+   "license": "غير محدد"
   },
   {
    "name_en": "Tarek Mohamed",
