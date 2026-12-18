@@ -1,0 +1,1803 @@
+{
+ "updated": "2026-12-18T18:15:00+02:00",
+ "source": "كل اسم متأكد بالهوية مش بالترتيب: اللاعب الإنجليزي مربوط بصفحة اللاعب نفسها على ويكيبيديا، والاسم العربي هو عنوان صفحته العربية (interwiki). مفيش مطابقة برقم القميص ولا تعريب صوتي.",
+ "count": 287,
+ "egyptian_players": 35,
+ "european_players": 255,
+ "removed": 596,
+ "note": "أي لاعب مش متأكد منه 100% مش موجود. لو مصدر التطبيق بيكتب الاسم الإنجليزي بصيغة تانية، المفتاح مش هيتطابق.",
+ "map": {
+  "Abdallah El Said": "عبد الله السعيد",
+  "Abdukodir Khusanov": "عبد القادر خوسانوف",
+  "Achraf Bencharki": "أشرف بن شرقي",
+  "Achraf Hakimi": "أشرف حكيمي",
+  "Adrien Rabiot": "أدريان رابيو",
+  "Ahmed El Shenawy": "أحمد الشناوي",
+  "Ahmed Refaat": "أحمد رفعت",
+  "Ahmed Tawfik": "أحمد توفيق",
+  "Akram Tawfik": "أكرم توفيق",
+  "Alejandro Balde": "أليخاندرو بالدي",
+  "Alessandro Bastoni": "أليساندرو باستوني",
+  "Alessandro Longoni": "أليساندرو لونغوني",
+  "Alexander Isak": "ألكسندر إيساك",
+  "Alexis Mac Allister": "ألكسيس ماك أليستير",
+  "Alexis Saelemaekers": "ألكسيس سايليمايكرس",
+  "Ali Gabr": "علي جبر",
+  "Alisson Becker": "أليسون بيكر",
+  "Alphonso Davies": "ألفونسو ديفيز",
+  "Altay Bayındır": "ألتاي بايندير",
+  "Amad Diallo": "أماد ديالو",
+  "Amro Tarek": "عمرو طارق",
+  "Andrea Cambiaso": "أندريا كامبياسو",
+  "Andreas Christensen": "أندرياس كريستنسن",
+  "Andrey Santos": "أندري سانتوس",
+  "Andriy Lunin": "أندري لونين",
+  "André Onana": "أندريه أونانا",
+  "Andy Diouf": "أندي ضيوف",
+  "Ange-Yoan Bonny": "أنجي يوان بوني",
+  "Antoine Semenyo": "أنطوان سيمينيو",
+  "Antonio Rüdiger": "أنطونيو روديغر",
+  "Arda Güler": "أردا غولر",
+  "Ardon Jashari": "أردون جاشاري",
+  "Arkadiusz Milik": "أركاديوش ميليك",
+  "Aurélien Tchouaméni": "أوريلين تشواميني",
+  "Ayden Heaven": "آيدن هيفن",
+  "Ayyoub Bouaddi": "أيوب بوعدي",
+  "Bara Sapoko Ndiaye": "بارا سابوكو ندياي",
+  "Benjamin Pavard": "بنجامين بافار",
+  "Benjamin Šeško": "بينجامين سيسكو",
+  "Bernardo Silva": "برناردو سيلفا",
+  "Bradley Barcola": "برادلي باركولا",
+  "Brahim Díaz": "إبراهيم دياز",
+  "Brian Fariñas": "بريان فاريناس",
+  "Bruno Fernandes": "برونو فيرنانديز",
+  "Bruno Guimarães": "برونو غيمارايش",
+  "Bryan Mbeumo": "بريان مبويمو",
+  "Bukayo Saka": "بوكايو ساكا",
+  "Calvin Ramsay": "كالفين رامزي",
+  "Carlo Pinsoglio": "كارلو بنسوليو",
+  "Carlos Baleba": "كارلوس باليبا",
+  "Carlos Espí": "كارلوس إسبي",
+  "Christian Pulisic": "كريستيان بوليسيك",
+  "Christos Tzolis": "كريستوس تزوليس",
+  "Claudio Echeverri": "كلاوديو إتشيفيري",
+  "Cody Gakpo": "كودي خاكبو",
+  "Conor Bradley": "كونور برادلي",
+  "Cristhian Mosquera": "كريستيان موسكيرا",
+  "Dani Olmo": "داني أولمو",
+  "Daniele Rugani": "دانييلي روغاني",
+  "David Raya": "دافيد رايا",
+  "Dayot Upamecano": "دايوت أوباميكانو",
+  "Dean Huijsen": "دين هاوسن",
+  "Declan Rice": "ديكلان رايس",
+  "Denzel Dumfries": "دنزل دومفريس",
+  "Diego Moreira": "دييغو موريرا",
+  "Diogo Dalot": "ديوغو دالوت",
+  "Djed Spence": "جد سبينس",
+  "Dominik Livaković": "دومينيك ليفاكوفيتش",
+  "Dominik Szoboszlai": "دومينيك سوبوسلاي",
+  "Douglas Luiz": "دوجلاس لويز سواريس",
+  "Dro Fernández": "درو فرنانديز",
+  "Désiré Doué": "ديزيري دوي",
+  "Eberechi Eze": "إيبيريتشي إيزي",
+  "Edon Zhegrova": "إيدون زيغروفا",
+  "Eduardo Camavinga": "إدواردو كامافينغا",
+  "El Mahdy Soliman": "مهدي سليمان",
+  "Elliot Anderson": "إليوت أندرسون",
+  "Endrick": "إندريك",
+  "Enzo Fernández": "إينزو فرنانديز",
+  "Erling Haaland": "إيرلينغ هالاند",
+  "Ethan Nwaneri": "إيثان نوانيري",
+  "Ezri Konsa": "إزري كونسا",
+  "Fabián Ruiz": "فابيان رويز",
+  "Federico Chiesa": "فيديريكو كييزا",
+  "Federico Dimarco": "فيديريكو ديماركو",
+  "Federico Gatti": "فيديريكو غاتي",
+  "Federico Valverde": "فيديريكو فالفيردي",
+  "Ferland Mendy": "فيرلاند ميندي",
+  "Fermín López": "فيرمين لوبيز",
+  "Ferran Torres": "فيران توريس",
+  "Fikayo Tomori": "فيكايو توموري",
+  "Florian Wirtz": "فلوريان فيرتز",
+  "Francisco Conceição": "فرانسيسكو كونسيساو",
+  "Freddie Woodman": "فريدري ودمان",
+  "Frenkie de Jong": "فرينكي دي يونغ",
+  "Gabriel Jesus": "غابرييل جيسوس",
+  "Gabriel Magalhães": "غابرييل ماغالهايس",
+  "Gerónimo Rulli": "جيرونيمو رولي",
+  "Gianluigi Donnarumma": "جانلويجي دوناروما",
+  "Giorgi Mamardashvili": "جيورجي مامارداشفيلي",
+  "Giovanni Leoni": "جيوفاني ليوني",
+  "Gonçalo Ramos": "غونسالو راموس",
+  "Guglielmo Vicario": "غولييلمو فيكاريو",
+  "Hakan Çalhanoğlu": "خاقان جال خان أوغلي",
+  "Hamza Abdelkarim": "حمزة عبد الكريم",
+  "Harry Amass": "هاري أماس",
+  "Harry Kane": "هاري كين",
+  "Harry Maguire": "هاري ماغواير",
+  "Harvey Elliott": "هارفي إليوت",
+  "Henrikh Mkhitaryan": "هنريخ مخيتاريان",
+  "Hugo Ekitike": "هيغو إيكيتيكي",
+  "Hussein El Sayed": "حسين السيد",
+  "Ibrahima Konaté": "إبراهيما كوناتي",
+  "Iliman Ndiaye": "إليمان ندياي",
+  "Illan Meslier": "إيلان ميلييه",
+  "Illia Zabarnyi": "إيليا زابارني",
+  "Ismael Saibari": "إسماعيل صيباري",
+  "Ivan Provedel": "إيفان بروفيديل",
+  "Jack Grealish": "جاك غريليش",
+  "Jamal Musiala": "جمال موسيالا",
+  "Jeremie Frimpong": "جيريمي فريمبونغ",
+  "Jesse Bisiwu": "جيسي بيسيوو",
+  "Jhon Lucumí": "جون لوكومي",
+  "Joan Garcia": "جوان غارسيا",
+  "Joe Gomez": "جو غوميز",
+  "John Stones": "جون ستونز",
+  "Jonas Urbig": "يوناس أوربيغ",
+  "Jonathan Tah": "يوناتان تاه",
+  "Josep Martínez": "جوسيب مارتينيز",
+  "Joshua Kimmich": "يوزوا كيميش",
+  "Joshua Zirkzee": "جوشوا زيركزي",
+  "Josip Stanišić": "جوسيب ستانيشيتش",
+  "João Cancelo": "جواو كانسيلو",
+  "João Neves": "جواو نيفيز",
+  "Joško Gvardiol": "يوشكو غفارديول",
+  "Jude Bellingham": "جود بيلينغهام",
+  "Jules Koundé": "جول كوندي",
+  "Jurriën Timber": "جوراين تيمبير",
+  "Jérémie Boga": "جيريمي بوجا",
+  "Jérémy Doku": "جيريمي دوكو",
+  "Jérémy Jacquet": "جيريمي جاكيه",
+  "Kai Havertz": "كاي هافيرتس",
+  "Kalvin Phillips": "كالفين فيليبس",
+  "Kamil Grabara": "كاميل غرابارا",
+  "Karim Adeyemi": "كريم أديمي",
+  "Karim Bambo": "كريم بامبو",
+  "Karim Hafez": "كريم حافظ",
+  "Karl Darlow": "كارل دارلو",
+  "Kenan Yıldız": "كنان يلدز",
+  "Kepa Arrizabalaga": "كيبا أريزابالاغا",
+  "Kerim Alajbegović": "كريم ألايبغوفيتش",
+  "Khvicha Kvaratskhelia": "خفيتشا كفاراتسخيليا",
+  "Khéphren Thuram": "كيفرين تورام",
+  "Kobbie Mainoo": "كوبي ماينو",
+  "Koni De Winter": "كوني دي وينتر",
+  "Konrad Laimer": "كونراد لايمر",
+  "Kostas Tsimikas": "كوستاس تسيميكاس",
+  "Kylian Mbappé": "كيليان مبابي",
+  "Lamine Yamal": "لامين جمال",
+  "Lautaro Martínez": "لاوتارو مارتينيز",
+  "Lennart Karl": "لينارت كارل",
+  "Leny Yoro": "ليني يورو",
+  "Lisandro Martínez": "ليساندرو مارتينيز",
+  "Lloyd Kelly": "لويد كيلي",
+  "Louay Wael": "لؤي وائل",
+  "Lucas Beraldo": "لوكاس بيرالدو",
+  "Lucas Chevalier": "لوكاس شوفالييه",
+  "Lucas Digne": "لوكا دين",
+  "Lucas Hernandez": "لوكاس هيرنانديز",
+  "Luis Hinestroza": "لويس هينستروزا",
+  "Luka Modrić": "لوكا مودريتش",
+  "Luke Shaw": "لوك شاو",
+  "Maghnes Akliouche": "ماغنيس أكليوش",
+  "Mahmoud Abou El Saoud": "محمود أبو السعود",
+  "Mahmoud Alaa": "محمود علاء",
+  "Mamadou Niass": "مامادو نديوكو نياس",
+  "Manuel Akanji": "مانويل أكانجي",
+  "Manuel Locatelli": "مانويل لوكاتيلي",
+  "Manuel Neuer": "مانويل نوير",
+  "Marc Bernal": "مارك بيرنال",
+  "Marc Cucurella": "مارك كوكورييا",
+  "Marc Guéhi": "مارك غيهي",
+  "Marcus Bettinelli": "ماركوس بتينلي",
+  "Marcus Rashford": "ماركوس راشفورد",
+  "Marcus Thuram": "ماركوس تورام",
+  "Mario Gila": "ماريو غيلا",
+  "Marquinhos": "ماركينيوس",
+  "Martin Ødegaard": "مارتين أوديغارد",
+  "Martín Zubimendi": "مارتن زوبيميندي",
+  "Marwan Mohsen": "مروان محسن",
+  "Mason Mount": "ماسون ماونت",
+  "Mateo Kovačić": "ماتيو كوفاتشيتش",
+  "Matheus Cunha": "ماتيوس كونيا",
+  "Matheus Nunes": "ماتيوس نونيز",
+  "Matteo Gabbia": "ماتيو غابيا",
+  "Matthijs de Ligt": "ماتيس دي ليخت",
+  "Matvey Safonov": "ماتفي سافونوف",
+  "Michael Olise": "مايكل أوليسه",
+  "Mika Godts": "ميكا غوتس",
+  "Mike Maignan": "مايك مينيان",
+  "Mikel Merino": "ميكل ميرينو",
+  "Milos Kerkez": "ميلوس كيركيز",
+  "Mohamed Bassam": "محمد بسام",
+  "Mohamed El Gabbas": "محمد الجباس",
+  "Mohamed El Shenawy": "محمد الشناوي",
+  "Mohamed Hany": "محمد هاني",
+  "Mohamed Helal": "محمد هلال",
+  "Mohamed Rizk": "محمد رزق",
+  "Mohamed Shaaban": "محمد شعبان",
+  "Mostafa Fathi": "مصطفى فتحي",
+  "Myles Lewis-Skelly": "مايلز لويس سكيلي",
+  "Nick Woltemade": "نيك فولتماده",
+  "Nico O'Reilly": "نيكو أوريلي",
+  "Nicolò Barella": "نيكولو باريلا",
+  "Noni Madueke": "نوني مادويكي",
+  "Nour El Sayed": "نور السيد",
+  "Noussair Mazraoui": "نصير مزراوي",
+  "Oday Dabbagh": "عدي الدباغ",
+  "Omar Gaber": "عمر جابر",
+  "Omar Marmoush": "عمر مرموش",
+  "Omari Hutchinson": "أوماري هاتشينسون",
+  "Ousmane Dembélé": "عثمان ديمبيلي",
+  "Pape Matar Sarr": "باب ماتار سار",
+  "Patrick Dorgu": "باتريك دورغو",
+  "Pau Cubarsí": "باو كوبارسي",
+  "Pedri": "بيدري",
+  "Pervis Estupiñán": "بيرفس إستوبينان",
+  "Petar Sučić": "بيتر سوتشيتش",
+  "Phil Foden": "فيل فودين",
+  "Piero Hincapié": "بييرو هينكابي",
+  "Pierre Kalulu": "بيير كالولو",
+  "Pietro Terracciano": "بيترو تيراكيانو",
+  "Piotr Zieliński": "بيوتر زيلينسكي",
+  "Quentin Ndjantou": "كوانتين ندجانتو",
+  "Raffaele Di Gennaro": "رافاييل دي جينارو",
+  "Randal Kolo Muani": "راندال كولو مواني",
+  "Raphinha": "رافينيا",
+  "Rayan Aït-Nouri": "ريان آيت نوري",
+  "Rayan Cherki": "ريان شرقي",
+  "Riccardo Calafiori": "ريكاردو كالافيوري",
+  "Rico Lewis": "ريكو لويس",
+  "Rio Ngumoha": "ريو نجوموها",
+  "Rodri": "رودري",
+  "Rodrygo": "رودريغو",
+  "Ronald Araújo": "رونالد أراوخو",
+  "Roony Bardghji": "روني بردغجي",
+  "Ruben Loftus-Cheek": "روبن لوفتوس-تشيك",
+  "Ryan Gravenberch": "ريان خرافنبيرخ",
+  "Rúben Dias": "روبن دياز",
+  "Saad Samir": "سعد سمير",
+  "Sacha Boey": "ساشا بوي",
+  "Samuel Chukwueze": "صامويل تشوكويزي",
+  "Senne Lammens": "سيني لامنس",
+  "Senny Mayulu": "سيني مايولو",
+  "Serge Gnabry": "سيرج غنابري",
+  "Strahinja Pavlović": "ستراهينيا بافلوفيتش",
+  "Sven Ulreich": "زفن أولرايش",
+  "Sverre Nypan": "سفير نيبان",
+  "Teun Koopmeiners": "تيون كووبميينيرز",
+  "Thiago Pitarch": "تياغو بيتارش",
+  "Thibaut Courtois": "تيبو كورتوا",
+  "Tom Bischof": "توم بيشوف",
+  "Tom Heaton": "توم هيتون",
+  "Trent Alexander-Arnold": "ترنت ألكسندر-أرنولد",
+  "Trey Nyoni": "تري نيوني",
+  "Tyler Fletcher": "تايلر فلتشر",
+  "Viktor Gyökeres": "فكتور غيوكيريس",
+  "Vinícius Júnior": "فينيسيوس جونيور",
+  "Virgil van Dijk": "فيرجيل فان دايك",
+  "Vitinha": "فيتينيا",
+  "Vitor Reis": "فيتور ريس",
+  "Vítězslav Jaroš": "فيتيزسلاف ياروش",
+  "Walid El Karti": "وليد الكرتي",
+  "Warren Zaïre-Emery": "وارن زائير إيمري",
+  "Wataru Endo": "واتارو إندو",
+  "Weston McKennie": "وستون مكيني",
+  "William Saliba": "وليم صليبا",
+  "Willian Pacho": "ويليان باتشو",
+  "Wojciech Szczęsny": "فويتشيك شتشيسني",
+  "Xavi Espart": "تشافي إسبارت",
+  "Yan Diomande": "يان ديوماندي",
+  "Yasser Ibrahim": "ياسر إبراهيم",
+  "Youri Tielemans": "يوري تيليمانس",
+  "Yunus Musah": "يونس موسى",
+  "Zeki Çelik": "زكي شيليك",
+  "Álvaro Carreras": "ألفارو كاريراس",
+  "Éder Militão": "إيدر ميليتاو"
+ },
+ "teams": {
+  "أبو قير للأسمدة": [],
+  "الأهلي": [
+   {
+    "name_en": "Mohamed El Shenawy",
+    "name_ar": "محمد الشناوي",
+    "no": "1"
+   },
+   {
+    "name_en": "Yasser Ibrahim",
+    "name_ar": "ياسر إبراهيم",
+    "no": "6"
+   },
+   {
+    "name_en": "Akram Tawfik",
+    "name_ar": "أكرم توفيق",
+    "no": "12"
+   },
+   {
+    "name_en": "Achraf Bencharki",
+    "name_ar": "أشرف بن شرقي",
+    "no": "17"
+   },
+   {
+    "name_en": "Mohamed Hany",
+    "name_ar": "محمد هاني",
+    "no": "30"
+   }
+  ],
+  "الاتحاد السكندري": [],
+  "المصري": [
+   {
+    "name_en": "Karim Bambo",
+    "name_ar": "كريم بامبو",
+    "no": "10"
+   }
+  ],
+  "المقاولون العرب": [
+   {
+    "name_en": "Mahmoud Abou El Saoud",
+    "name_ar": "محمود أبو السعود",
+    "no": "1"
+   },
+   {
+    "name_en": "Mamadou Niass",
+    "name_ar": "مامادو نديوكو نياس",
+    "no": "7"
+   },
+   {
+    "name_en": "Mohamed Rizk",
+    "name_ar": "محمد رزق",
+    "no": "8"
+   },
+   {
+    "name_en": "Louay Wael",
+    "name_ar": "لؤي وائل",
+    "no": "11"
+   },
+   {
+    "name_en": "Luis Hinestroza",
+    "name_ar": "لويس هينستروزا",
+    "no": "24"
+   }
+  ],
+  "بترول أسيوط": [
+   {
+    "name_en": "Mahmoud Alaa",
+    "name_ar": "محمود علاء",
+    "no": "5"
+   }
+  ],
+  "سيراميكا كليوباترا": [
+   {
+    "name_en": "Saad Samir",
+    "name_ar": "سعد سمير",
+    "no": "6"
+   },
+   {
+    "name_en": "Mohamed Bassam",
+    "name_ar": "محمد بسام",
+    "no": "18"
+   },
+   {
+    "name_en": "Hussein El Sayed",
+    "name_ar": "حسين السيد",
+    "no": "27"
+   }
+  ],
+  "إنبي": [],
+  "الجونة": [
+   {
+    "name_en": "Ahmed Refaat",
+    "name_ar": "أحمد رفعت",
+    "no": "7"
+   },
+   {
+    "name_en": "Marwan Mohsen",
+    "name_ar": "مروان محسن",
+    "no": "9"
+   },
+   {
+    "name_en": "Nour El Sayed",
+    "name_ar": "نور السيد",
+    "no": "14"
+   },
+   {
+    "name_en": "Abdallah El Said",
+    "name_ar": "عبد الله السعيد",
+    "no": "25"
+   }
+  ],
+  "القناة": [
+   {
+    "name_en": "Mohamed Shaaban",
+    "name_ar": "محمد شعبان",
+    "no": "16"
+   },
+   {
+    "name_en": "Mohamed Helal",
+    "name_ar": "محمد هلال",
+    "no": "66"
+   }
+  ],
+  "غزل المحلة": [],
+  "مودرن سبورت": [],
+  "البنك الأهلي": [],
+  "بتروجيت": [],
+  "بيراميدز": [
+   {
+    "name_en": "Ahmed El Shenawy",
+    "name_ar": "أحمد الشناوي",
+    "no": "1"
+   },
+   {
+    "name_en": "Ali Gabr",
+    "name_ar": "علي جبر",
+    "no": "5"
+   },
+   {
+    "name_en": "Mostafa Fathi",
+    "name_ar": "مصطفى فتحي",
+    "no": "11"
+   },
+   {
+    "name_en": "Ahmed Tawfik",
+    "name_ar": "أحمد توفيق",
+    "no": "12"
+   },
+   {
+    "name_en": "Walid El Karti",
+    "name_ar": "وليد الكرتي",
+    "no": "18"
+   },
+   {
+    "name_en": "Mohamed El Gabbas",
+    "name_ar": "محمد الجباس",
+    "no": "26"
+   },
+   {
+    "name_en": "Karim Hafez",
+    "name_ar": "كريم حافظ",
+    "no": "29"
+   }
+  ],
+  "سموحة": [],
+  "طلائع الجيش": [
+   {
+    "name_en": "Amro Tarek",
+    "name_ar": "عمرو طارق",
+    "no": "3"
+   },
+   {
+    "name_en": "Mohamed Hany",
+    "name_ar": "محمد هاني",
+    "no": "10"
+   }
+  ],
+  "وادي دجلة": [
+   {
+    "name_en": "Ahmed Refaat",
+    "name_ar": "أحمد رفعت",
+    "no": "27"
+   }
+  ],
+  "زد": [],
+  "الزمالك": [
+   {
+    "name_en": "Omar Gaber",
+    "name_ar": "عمر جابر",
+    "no": "4"
+   },
+   {
+    "name_en": "Abdallah El Said",
+    "name_ar": "عبد الله السعيد",
+    "no": "19"
+   },
+   {
+    "name_en": "El Mahdy Soliman",
+    "name_ar": "مهدي سليمان",
+    "no": "37"
+   },
+   {
+    "name_en": "Oday Dabbagh",
+    "name_ar": "عدي الدباغ",
+    "no": "98"
+   }
+  ],
+  "ميلان": [
+   {
+    "name_en": "Pietro Terracciano",
+    "name_ar": "بيترو تيراكيانو",
+    "no": "1"
+   },
+   {
+    "name_en": "Pervis Estupiñán",
+    "name_ar": "بيرفس إستوبينان",
+    "no": "2"
+   },
+   {
+    "name_en": "Koni De Winter",
+    "name_ar": "كوني دي وينتر",
+    "no": "5"
+   },
+   {
+    "name_en": "Ruben Loftus-Cheek",
+    "name_ar": "روبن لوفتوس-تشيك",
+    "no": "8"
+   },
+   {
+    "name_en": "Gonçalo Ramos",
+    "name_ar": "غونسالو راموس",
+    "no": "9"
+   },
+   {
+    "name_en": "Christian Pulisic",
+    "name_ar": "كريستيان بوليسيك",
+    "no": "11"
+   },
+   {
+    "name_en": "Adrien Rabiot",
+    "name_ar": "أدريان رابيو",
+    "no": "12"
+   },
+   {
+    "name_en": "Luka Modrić",
+    "name_ar": "لوكا مودريتش",
+    "no": "14"
+   },
+   {
+    "name_en": "Mike Maignan",
+    "name_ar": "مايك مينيان",
+    "no": "16"
+   },
+   {
+    "name_en": "Omari Hutchinson",
+    "name_ar": "أوماري هاتشينسون",
+    "no": "20"
+   },
+   {
+    "name_en": "Samuel Chukwueze",
+    "name_ar": "صامويل تشوكويزي",
+    "no": "21"
+   },
+   {
+    "name_en": "Diego Moreira",
+    "name_ar": "دييغو موريرا",
+    "no": "22"
+   },
+   {
+    "name_en": "Fikayo Tomori",
+    "name_ar": "فيكايو توموري",
+    "no": "23"
+   },
+   {
+    "name_en": "Ardon Jashari",
+    "name_ar": "أردون جاشاري",
+    "no": "30"
+   },
+   {
+    "name_en": "Strahinja Pavlović",
+    "name_ar": "ستراهينيا بافلوفيتش",
+    "no": "31"
+   },
+   {
+    "name_en": "Mario Gila",
+    "name_ar": "ماريو غيلا",
+    "no": "34"
+   },
+   {
+    "name_en": "Matteo Gabbia",
+    "name_ar": "ماتيو غابيا",
+    "no": "46"
+   },
+   {
+    "name_en": "Alexis Saelemaekers",
+    "name_ar": "ألكسيس سايليمايكرس",
+    "no": "56"
+   },
+   {
+    "name_en": "Yunus Musah",
+    "name_ar": "يونس موسى",
+    "no": "80"
+   }
+  ],
+  "أرسنال": [
+   {
+    "name_en": "David Raya",
+    "name_ar": "دافيد رايا",
+    "no": "1"
+   },
+   {
+    "name_en": "William Saliba",
+    "name_ar": "وليم صليبا",
+    "no": "2"
+   },
+   {
+    "name_en": "Cristhian Mosquera",
+    "name_ar": "كريستيان موسكيرا",
+    "no": "3"
+   },
+   {
+    "name_en": "Piero Hincapié",
+    "name_ar": "بييرو هينكابي",
+    "no": "5"
+   },
+   {
+    "name_en": "Gabriel Magalhães",
+    "name_ar": "غابرييل ماغالهايس",
+    "no": "6"
+   },
+   {
+    "name_en": "Bukayo Saka",
+    "name_ar": "بوكايو ساكا",
+    "no": "7"
+   },
+   {
+    "name_en": "Martin Ødegaard",
+    "name_ar": "مارتين أوديغارد",
+    "no": "8"
+   },
+   {
+    "name_en": "Eberechi Eze",
+    "name_ar": "إيبيريتشي إيزي",
+    "no": "10"
+   },
+   {
+    "name_en": "Jurriën Timber",
+    "name_ar": "جوراين تيمبير",
+    "no": "12"
+   },
+   {
+    "name_en": "Kepa Arrizabalaga",
+    "name_ar": "كيبا أريزابالاغا",
+    "no": "13"
+   },
+   {
+    "name_en": "Viktor Gyökeres",
+    "name_ar": "فكتور غيوكيريس",
+    "no": "14"
+   },
+   {
+    "name_en": "Ezri Konsa",
+    "name_ar": "إزري كونسا",
+    "no": "15"
+   },
+   {
+    "name_en": "Christos Tzolis",
+    "name_ar": "كريستوس تزوليس",
+    "no": "17"
+   },
+   {
+    "name_en": "Noni Madueke",
+    "name_ar": "نوني مادويكي",
+    "no": "20"
+   },
+   {
+    "name_en": "Mikel Merino",
+    "name_ar": "ميكل ميرينو",
+    "no": "23"
+   },
+   {
+    "name_en": "Kai Havertz",
+    "name_ar": "كاي هافيرتس",
+    "no": "29"
+   },
+   {
+    "name_en": "Illan Meslier",
+    "name_ar": "إيلان ميلييه",
+    "no": "30"
+   },
+   {
+    "name_en": "Riccardo Calafiori",
+    "name_ar": "ريكاردو كالافيوري",
+    "no": "33"
+   },
+   {
+    "name_en": "Martín Zubimendi",
+    "name_ar": "مارتن زوبيميندي",
+    "no": "36"
+   },
+   {
+    "name_en": "Bruno Guimarães",
+    "name_ar": "برونو غيمارايش",
+    "no": "39"
+   },
+   {
+    "name_en": "Declan Rice",
+    "name_ar": "ديكلان رايس",
+    "no": "41"
+   },
+   {
+    "name_en": "Myles Lewis-Skelly",
+    "name_ar": "مايلز لويس سكيلي",
+    "no": "49"
+   },
+   {
+    "name_en": "Ethan Nwaneri",
+    "name_ar": "إيثان نوانيري",
+    "no": "22"
+   }
+  ],
+  "برشلونة": [
+   {
+    "name_en": "Joan Garcia",
+    "name_ar": "جوان غارسيا",
+    "no": "1"
+   },
+   {
+    "name_en": "João Cancelo",
+    "name_ar": "جواو كانسيلو",
+    "no": "2"
+   },
+   {
+    "name_en": "Alejandro Balde",
+    "name_ar": "أليخاندرو بالدي",
+    "no": "3"
+   },
+   {
+    "name_en": "Brian Fariñas",
+    "name_ar": "بريان فاريناس",
+    "no": "4"
+   },
+   {
+    "name_en": "Pau Cubarsí",
+    "name_ar": "باو كوبارسي",
+    "no": "5"
+   },
+   {
+    "name_en": "Fermín López",
+    "name_ar": "فيرمين لوبيز",
+    "no": "7"
+   },
+   {
+    "name_en": "Pedri",
+    "name_ar": "بيدري",
+    "no": "8"
+   },
+   {
+    "name_en": "Gabriel Jesus",
+    "name_ar": "غابرييل جيسوس",
+    "no": "9"
+   },
+   {
+    "name_en": "Lamine Yamal",
+    "name_ar": "لامين جمال",
+    "no": "10"
+   },
+   {
+    "name_en": "Raphinha",
+    "name_ar": "رافينيا",
+    "no": "11"
+   },
+   {
+    "name_en": "Xavi Espart",
+    "name_ar": "تشافي إسبارت",
+    "no": "12"
+   },
+   {
+    "name_en": "Wojciech Szczęsny",
+    "name_ar": "فويتشيك شتشيسني",
+    "no": "13"
+   },
+   {
+    "name_en": "Karim Adeyemi",
+    "name_ar": "كريم أديمي",
+    "no": "14"
+   },
+   {
+    "name_en": "Andreas Christensen",
+    "name_ar": "أندرياس كريستنسن",
+    "no": "15"
+   },
+   {
+    "name_en": "Rodri",
+    "name_ar": "رودري",
+    "no": "16"
+   },
+   {
+    "name_en": "Roony Bardghji",
+    "name_ar": "روني بردغجي",
+    "no": "19"
+   },
+   {
+    "name_en": "Dani Olmo",
+    "name_ar": "داني أولمو",
+    "no": "20"
+   },
+   {
+    "name_en": "Frenkie de Jong",
+    "name_ar": "فرينكي دي يونغ",
+    "no": "21"
+   },
+   {
+    "name_en": "Marc Bernal",
+    "name_ar": "مارك بيرنال",
+    "no": "22"
+   },
+   {
+    "name_en": "Jules Koundé",
+    "name_ar": "جول كوندي",
+    "no": "23"
+   },
+   {
+    "name_en": "Dominik Livaković",
+    "name_ar": "دومينيك ليفاكوفيتش",
+    "no": "25"
+   },
+   {
+    "name_en": "Jesse Bisiwu",
+    "name_ar": "جيسي بيسيوو",
+    "no": "27"
+   },
+   {
+    "name_en": "Hamza Abdelkarim",
+    "name_ar": "حمزة عبد الكريم",
+    "no": "29"
+   }
+  ],
+  "بايرن ميونخ": [
+   {
+    "name_en": "Manuel Neuer",
+    "name_ar": "مانويل نوير",
+    "no": "1"
+   },
+   {
+    "name_en": "Dayot Upamecano",
+    "name_ar": "دايوت أوباميكانو",
+    "no": "2"
+   },
+   {
+    "name_en": "Jonathan Tah",
+    "name_ar": "يوناتان تاه",
+    "no": "4"
+   },
+   {
+    "name_en": "Joshua Kimmich",
+    "name_ar": "يوزوا كيميش",
+    "no": "6"
+   },
+   {
+    "name_en": "Serge Gnabry",
+    "name_ar": "سيرج غنابري",
+    "no": "7"
+   },
+   {
+    "name_en": "Tom Bischof",
+    "name_ar": "توم بيشوف",
+    "no": "8"
+   },
+   {
+    "name_en": "Harry Kane",
+    "name_ar": "هاري كين",
+    "no": "9"
+   },
+   {
+    "name_en": "Jamal Musiala",
+    "name_ar": "جمال موسيالا",
+    "no": "10"
+   },
+   {
+    "name_en": "Michael Olise",
+    "name_ar": "مايكل أوليسه",
+    "no": "17"
+   },
+   {
+    "name_en": "Alphonso Davies",
+    "name_ar": "ألفونسو ديفيز",
+    "no": "19"
+   },
+   {
+    "name_en": "Sacha Boey",
+    "name_ar": "ساشا بوي",
+    "no": "23"
+   },
+   {
+    "name_en": "Sven Ulreich",
+    "name_ar": "زفن أولرايش",
+    "no": "26"
+   },
+   {
+    "name_en": "Konrad Laimer",
+    "name_ar": "كونراد لايمر",
+    "no": "27"
+   },
+   {
+    "name_en": "Ismael Saibari",
+    "name_ar": "إسماعيل صيباري",
+    "no": "34"
+   },
+   {
+    "name_en": "Bara Sapoko Ndiaye",
+    "name_ar": "بارا سابوكو ندياي",
+    "no": "39"
+   },
+   {
+    "name_en": "Jonas Urbig",
+    "name_ar": "يوناس أوربيغ",
+    "no": "40"
+   },
+   {
+    "name_en": "Lennart Karl",
+    "name_ar": "لينارت كارل",
+    "no": "42"
+   },
+   {
+    "name_en": "Josip Stanišić",
+    "name_ar": "جوسيب ستانيشيتش",
+    "no": "44"
+   }
+  ],
+  "إنتر ميلان": [
+   {
+    "name_en": "Josep Martínez",
+    "name_ar": "جوسيب مارتينيز",
+    "no": "1"
+   },
+   {
+    "name_en": "John Stones",
+    "name_ar": "جون ستونز",
+    "no": "6"
+   },
+   {
+    "name_en": "Piotr Zieliński",
+    "name_ar": "بيوتر زيلينسكي",
+    "no": "7"
+   },
+   {
+    "name_en": "Petar Sučić",
+    "name_ar": "بيتر سوتشيتش",
+    "no": "8"
+   },
+   {
+    "name_en": "Marcus Thuram",
+    "name_ar": "ماركوس تورام",
+    "no": "9"
+   },
+   {
+    "name_en": "Lautaro Martínez",
+    "name_ar": "لاوتارو مارتينيز",
+    "no": "10"
+   },
+   {
+    "name_en": "Raffaele Di Gennaro",
+    "name_ar": "رافاييل دي جينارو",
+    "no": "12"
+   },
+   {
+    "name_en": "Ange-Yoan Bonny",
+    "name_ar": "أنجي يوان بوني",
+    "no": "14"
+   },
+   {
+    "name_en": "Andy Diouf",
+    "name_ar": "أندي ضيوف",
+    "no": "17"
+   },
+   {
+    "name_en": "Hakan Çalhanoğlu",
+    "name_ar": "خاقان جال خان أوغلي",
+    "no": "20"
+   },
+   {
+    "name_en": "Henrikh Mkhitaryan",
+    "name_ar": "هنريخ مخيتاريان",
+    "no": "22"
+   },
+   {
+    "name_en": "Nicolò Barella",
+    "name_ar": "نيكولو باريلا",
+    "no": "23"
+   },
+   {
+    "name_en": "Manuel Akanji",
+    "name_ar": "مانويل أكانجي",
+    "no": "25"
+   },
+   {
+    "name_en": "Benjamin Pavard",
+    "name_ar": "بنجامين بافار",
+    "no": "28"
+   },
+   {
+    "name_en": "Federico Dimarco",
+    "name_ar": "فيديريكو ديماركو",
+    "no": "32"
+   },
+   {
+    "name_en": "Ivan Provedel",
+    "name_ar": "إيفان بروفيديل",
+    "no": "49"
+   },
+   {
+    "name_en": "Alessandro Bastoni",
+    "name_ar": "أليساندرو باستوني",
+    "no": "95"
+   },
+   {
+    "name_en": "Djed Spence",
+    "name_ar": "جد سبينس",
+    "no": "99"
+   }
+  ],
+  "يوفنتوس": [
+   {
+    "name_en": "Kamil Grabara",
+    "name_ar": "كاميل غرابارا",
+    "no": "1"
+   },
+   {
+    "name_en": "Zeki Çelik",
+    "name_ar": "زكي شيليك",
+    "no": "2"
+   },
+   {
+    "name_en": "Federico Gatti",
+    "name_ar": "فيديريكو غاتي",
+    "no": "4"
+   },
+   {
+    "name_en": "Manuel Locatelli",
+    "name_ar": "مانويل لوكاتيلي",
+    "no": "5"
+   },
+   {
+    "name_en": "Lloyd Kelly",
+    "name_ar": "لويد كيلي",
+    "no": "6"
+   },
+   {
+    "name_en": "Francisco Conceição",
+    "name_ar": "فرانسيسكو كونسيساو",
+    "no": "7"
+   },
+   {
+    "name_en": "Teun Koopmeiners",
+    "name_ar": "تيون كووبميينيرز",
+    "no": "8"
+   },
+   {
+    "name_en": "Randal Kolo Muani",
+    "name_ar": "راندال كولو مواني",
+    "no": "9"
+   },
+   {
+    "name_en": "Kenan Yıldız",
+    "name_ar": "كنان يلدز",
+    "no": "10"
+   },
+   {
+    "name_en": "Edon Zhegrova",
+    "name_ar": "إيدون زيغروفا",
+    "no": "11"
+   },
+   {
+    "name_en": "Douglas Luiz",
+    "name_ar": "دوجلاس لويز سواريس",
+    "no": "12"
+   },
+   {
+    "name_en": "Jérémie Boga",
+    "name_ar": "جيريمي بوجا",
+    "no": "13"
+   },
+   {
+    "name_en": "Arkadiusz Milik",
+    "name_ar": "أركاديوش ميليك",
+    "no": "14"
+   },
+   {
+    "name_en": "Pierre Kalulu",
+    "name_ar": "بيير كالولو",
+    "no": "15"
+   },
+   {
+    "name_en": "Kerim Alajbegović",
+    "name_ar": "كريم ألايبغوفيتش",
+    "no": "17"
+   },
+   {
+    "name_en": "Khéphren Thuram",
+    "name_ar": "كيفرين تورام",
+    "no": "19"
+   },
+   {
+    "name_en": "Andrea Cambiaso",
+    "name_ar": "أندريا كامبياسو",
+    "no": "20"
+   },
+   {
+    "name_en": "Weston McKennie",
+    "name_ar": "وستون مكيني",
+    "no": "22"
+   },
+   {
+    "name_en": "Carlo Pinsoglio",
+    "name_ar": "كارلو بنسوليو",
+    "no": "23"
+   },
+   {
+    "name_en": "Daniele Rugani",
+    "name_ar": "دانييلي روغاني",
+    "no": "24"
+   },
+   {
+    "name_en": "Guglielmo Vicario",
+    "name_ar": "غولييلمو فيكاريو",
+    "no": "25"
+   },
+   {
+    "name_en": "Jhon Lucumí",
+    "name_ar": "جون لوكومي",
+    "no": "26"
+   },
+   {
+    "name_en": "Nick Woltemade",
+    "name_ar": "نيك فولتماده",
+    "no": "27"
+   },
+   {
+    "name_en": "Pape Matar Sarr",
+    "name_ar": "باب ماتار سار",
+    "no": "29"
+   }
+  ],
+  "ليفربول": [
+   {
+    "name_en": "Alisson Becker",
+    "name_ar": "أليسون بيكر",
+    "no": "1"
+   },
+   {
+    "name_en": "Joe Gomez",
+    "name_ar": "جو غوميز",
+    "no": "2"
+   },
+   {
+    "name_en": "Wataru Endo",
+    "name_ar": "واتارو إندو",
+    "no": "3"
+   },
+   {
+    "name_en": "Virgil van Dijk",
+    "name_ar": "فيرجيل فان دايك",
+    "no": "4"
+   },
+   {
+    "name_en": "Jérémy Jacquet",
+    "name_ar": "جيريمي جاكيه",
+    "no": "5"
+   },
+   {
+    "name_en": "Milos Kerkez",
+    "name_ar": "ميلوس كيركيز",
+    "no": "6"
+   },
+   {
+    "name_en": "Florian Wirtz",
+    "name_ar": "فلوريان فيرتز",
+    "no": "7"
+   },
+   {
+    "name_en": "Dominik Szoboszlai",
+    "name_ar": "دومينيك سوبوسلاي",
+    "no": "8"
+   },
+   {
+    "name_en": "Alexander Isak",
+    "name_ar": "ألكسندر إيساك",
+    "no": "9"
+   },
+   {
+    "name_en": "Alexis Mac Allister",
+    "name_ar": "ألكسيس ماك أليستير",
+    "no": "10"
+   },
+   {
+    "name_en": "Conor Bradley",
+    "name_ar": "كونور برادلي",
+    "no": "12"
+   },
+   {
+    "name_en": "Federico Chiesa",
+    "name_ar": "فيديريكو كييزا",
+    "no": "14"
+   },
+   {
+    "name_en": "Giovanni Leoni",
+    "name_ar": "جيوفاني ليوني",
+    "no": "15"
+   },
+   {
+    "name_en": "Cody Gakpo",
+    "name_ar": "كودي خاكبو",
+    "no": "18"
+   },
+   {
+    "name_en": "Kostas Tsimikas",
+    "name_ar": "كوستاس تسيميكاس",
+    "no": "21"
+   },
+   {
+    "name_en": "Hugo Ekitike",
+    "name_ar": "هيغو إيكيتيكي",
+    "no": "22"
+   },
+   {
+    "name_en": "Giorgi Mamardashvili",
+    "name_ar": "جيورجي مامارداشفيلي",
+    "no": "25"
+   },
+   {
+    "name_en": "Freddie Woodman",
+    "name_ar": "فريدري ودمان",
+    "no": "28"
+   },
+   {
+    "name_en": "Bradley Barcola",
+    "name_ar": "برادلي باركولا",
+    "no": "29"
+   },
+   {
+    "name_en": "Jeremie Frimpong",
+    "name_ar": "جيريمي فريمبونغ",
+    "no": "30"
+   },
+   {
+    "name_en": "Ronald Araújo",
+    "name_ar": "رونالد أراوخو",
+    "no": "33"
+   },
+   {
+    "name_en": "Ryan Gravenberch",
+    "name_ar": "ريان خرافنبيرخ",
+    "no": "38"
+   },
+   {
+    "name_en": "Trey Nyoni",
+    "name_ar": "تري نيوني",
+    "no": "42"
+   },
+   {
+    "name_en": "Vítězslav Jaroš",
+    "name_ar": "فيتيزسلاف ياروش",
+    "no": "56"
+   },
+   {
+    "name_en": "Rio Ngumoha",
+    "name_ar": "ريو نجوموها",
+    "no": "73"
+   },
+   {
+    "name_en": "Harvey Elliott",
+    "name_ar": "هارفي إليوت",
+    "no": "19"
+   },
+   {
+    "name_en": "Calvin Ramsay",
+    "name_ar": "كالفين رامزي",
+    "no": "47"
+   }
+  ],
+  "مانشستر سيتي": [
+   {
+    "name_en": "Gianluigi Donnarumma",
+    "name_ar": "جانلويجي دوناروما",
+    "no": "1"
+   },
+   {
+    "name_en": "Rúben Dias",
+    "name_ar": "روبن دياز",
+    "no": "3"
+   },
+   {
+    "name_en": "Elliot Anderson",
+    "name_ar": "إليوت أندرسون",
+    "no": "5"
+   },
+   {
+    "name_en": "Marc Guéhi",
+    "name_ar": "مارك غيهي",
+    "no": "6"
+   },
+   {
+    "name_en": "Iliman Ndiaye",
+    "name_ar": "إليمان ندياي",
+    "no": "7"
+   },
+   {
+    "name_en": "Mateo Kovačić",
+    "name_ar": "ماتيو كوفاتشيتش",
+    "no": "8"
+   },
+   {
+    "name_en": "Erling Haaland",
+    "name_ar": "إيرلينغ هالاند",
+    "no": "9"
+   },
+   {
+    "name_en": "Rayan Cherki",
+    "name_ar": "ريان شرقي",
+    "no": "10"
+   },
+   {
+    "name_en": "Jérémy Doku",
+    "name_ar": "جيريمي دوكو",
+    "no": "11"
+   },
+   {
+    "name_en": "Marcus Bettinelli",
+    "name_ar": "ماركوس بتينلي",
+    "no": "13"
+   },
+   {
+    "name_en": "Enzo Fernández",
+    "name_ar": "إينزو فرنانديز",
+    "no": "17"
+   },
+   {
+    "name_en": "Rayan Aït-Nouri",
+    "name_ar": "ريان آيت نوري",
+    "no": "21"
+   },
+   {
+    "name_en": "Vitor Reis",
+    "name_ar": "فيتور ريس",
+    "no": "22"
+   },
+   {
+    "name_en": "Joško Gvardiol",
+    "name_ar": "يوشكو غفارديول",
+    "no": "24"
+   },
+   {
+    "name_en": "Matheus Nunes",
+    "name_ar": "ماتيوس نونيز",
+    "no": "27"
+   },
+   {
+    "name_en": "Gerónimo Rulli",
+    "name_ar": "جيرونيمو رولي",
+    "no": "28"
+   },
+   {
+    "name_en": "Ayyoub Bouaddi",
+    "name_ar": "أيوب بوعدي",
+    "no": "32"
+   },
+   {
+    "name_en": "Nico O'Reilly",
+    "name_ar": "نيكو أوريلي",
+    "no": "33"
+   },
+   {
+    "name_en": "Antoine Semenyo",
+    "name_ar": "أنطوان سيمينيو",
+    "no": "42"
+   },
+   {
+    "name_en": "Abdukodir Khusanov",
+    "name_ar": "عبد القادر خوسانوف",
+    "no": "45"
+   },
+   {
+    "name_en": "Phil Foden",
+    "name_ar": "فيل فودين",
+    "no": "47"
+   },
+   {
+    "name_en": "Rico Lewis",
+    "name_ar": "ريكو لويس",
+    "no": "82"
+   },
+   {
+    "name_en": "Jack Grealish",
+    "name_ar": "جاك غريليش",
+    "no": "18"
+   },
+   {
+    "name_en": "Claudio Echeverri",
+    "name_ar": "كلاوديو إتشيفيري",
+    "no": "30"
+   },
+   {
+    "name_en": "Sverre Nypan",
+    "name_ar": "سفير نيبان",
+    "no": "41"
+   },
+   {
+    "name_en": "Kalvin Phillips",
+    "name_ar": "كالفين فيليبس",
+    "no": "44"
+   },
+   {
+    "name_en": "Omar Marmoush",
+    "name_ar": "عمر مرموش",
+    "no": null
+   }
+  ],
+  "مانشستر يونايتد": [
+   {
+    "name_en": "Senne Lammens",
+    "name_ar": "سيني لامنس",
+    "no": "1"
+   },
+   {
+    "name_en": "Diogo Dalot",
+    "name_ar": "ديوغو دالوت",
+    "no": "2"
+   },
+   {
+    "name_en": "Noussair Mazraoui",
+    "name_ar": "نصير مزراوي",
+    "no": "3"
+   },
+   {
+    "name_en": "Matthijs de Ligt",
+    "name_ar": "ماتيس دي ليخت",
+    "no": "4"
+   },
+   {
+    "name_en": "Harry Maguire",
+    "name_ar": "هاري ماغواير",
+    "no": "5"
+   },
+   {
+    "name_en": "Lisandro Martínez",
+    "name_ar": "ليساندرو مارتينيز",
+    "no": "6"
+   },
+   {
+    "name_en": "Mason Mount",
+    "name_ar": "ماسون ماونت",
+    "no": "7"
+   },
+   {
+    "name_en": "Bruno Fernandes",
+    "name_ar": "برونو فيرنانديز",
+    "no": "8"
+   },
+   {
+    "name_en": "Marcus Rashford",
+    "name_ar": "ماركوس راشفورد",
+    "no": "9"
+   },
+   {
+    "name_en": "Matheus Cunha",
+    "name_ar": "ماتيوس كونيا",
+    "no": "10"
+   },
+   {
+    "name_en": "Joshua Zirkzee",
+    "name_ar": "جوشوا زيركزي",
+    "no": "11"
+   },
+   {
+    "name_en": "Karl Darlow",
+    "name_ar": "كارل دارلو",
+    "no": "12"
+   },
+   {
+    "name_en": "Patrick Dorgu",
+    "name_ar": "باتريك دورغو",
+    "no": "13"
+   },
+   {
+    "name_en": "Leny Yoro",
+    "name_ar": "ليني يورو",
+    "no": "15"
+   },
+   {
+    "name_en": "Amad Diallo",
+    "name_ar": "أماد ديالو",
+    "no": "16"
+   },
+   {
+    "name_en": "Andrey Santos",
+    "name_ar": "أندري سانتوس",
+    "no": "17"
+   },
+   {
+    "name_en": "Youri Tielemans",
+    "name_ar": "يوري تيليمانس",
+    "no": "18"
+   },
+   {
+    "name_en": "Bryan Mbeumo",
+    "name_ar": "بريان مبويمو",
+    "no": "19"
+   },
+   {
+    "name_en": "Carlos Baleba",
+    "name_ar": "كارلوس باليبا",
+    "no": "20"
+   },
+   {
+    "name_en": "Tom Heaton",
+    "name_ar": "توم هيتون",
+    "no": "22"
+   },
+   {
+    "name_en": "Luke Shaw",
+    "name_ar": "لوك شاو",
+    "no": "23"
+   },
+   {
+    "name_en": "Ayden Heaven",
+    "name_ar": "آيدن هيفن",
+    "no": "26"
+   },
+   {
+    "name_en": "Benjamin Šeško",
+    "name_ar": "بينجامين سيسكو",
+    "no": "30"
+   },
+   {
+    "name_en": "Kobbie Mainoo",
+    "name_ar": "كوبي ماينو",
+    "no": "37"
+   },
+   {
+    "name_en": "Tyler Fletcher",
+    "name_ar": "تايلر فلتشر",
+    "no": "39"
+   },
+   {
+    "name_en": "Harry Amass",
+    "name_ar": "هاري أماس",
+    "no": "41"
+   },
+   {
+    "name_en": "André Onana",
+    "name_ar": "أندريه أونانا",
+    "no": "24"
+   },
+   {
+    "name_en": "Altay Bayındır",
+    "name_ar": "ألتاي بايندير",
+    "no": null
+   }
+  ],
+  "ريال مدريد": [
+   {
+    "name_en": "Thibaut Courtois",
+    "name_ar": "تيبو كورتوا",
+    "no": "1"
+   },
+   {
+    "name_en": "Éder Militão",
+    "name_ar": "إيدر ميليتاو",
+    "no": "3"
+   },
+   {
+    "name_en": "Dean Huijsen",
+    "name_ar": "دين هاوسن",
+    "no": "4"
+   },
+   {
+    "name_en": "Jude Bellingham",
+    "name_ar": "جود بيلينغهام",
+    "no": "5"
+   },
+   {
+    "name_en": "Eduardo Camavinga",
+    "name_ar": "إدواردو كامافينغا",
+    "no": "6"
+   },
+   {
+    "name_en": "Vinícius Júnior",
+    "name_ar": "فينيسيوس جونيور",
+    "no": "7"
+   },
+   {
+    "name_en": "Federico Valverde",
+    "name_ar": "فيديريكو فالفيردي",
+    "no": "8"
+   },
+   {
+    "name_en": "Endrick",
+    "name_ar": "إندريك",
+    "no": "9"
+   },
+   {
+    "name_en": "Kylian Mbappé",
+    "name_ar": "كيليان مبابي",
+    "no": "10"
+   },
+   {
+    "name_en": "Rodrygo",
+    "name_ar": "رودريغو",
+    "no": "11"
+   },
+   {
+    "name_en": "Trent Alexander-Arnold",
+    "name_ar": "ترنت ألكسندر-أرنولد",
+    "no": "12"
+   },
+   {
+    "name_en": "Andriy Lunin",
+    "name_ar": "أندري لونين",
+    "no": "13"
+   },
+   {
+    "name_en": "Aurélien Tchouaméni",
+    "name_ar": "أوريلين تشواميني",
+    "no": "14"
+   },
+   {
+    "name_en": "Arda Güler",
+    "name_ar": "أردا غولر",
+    "no": "15"
+   },
+   {
+    "name_en": "Ibrahima Konaté",
+    "name_ar": "إبراهيما كوناتي",
+    "no": "16"
+   },
+   {
+    "name_en": "Marc Cucurella",
+    "name_ar": "مارك كوكورييا",
+    "no": "17"
+   },
+   {
+    "name_en": "Álvaro Carreras",
+    "name_ar": "ألفارو كاريراس",
+    "no": "18"
+   },
+   {
+    "name_en": "Carlos Espí",
+    "name_ar": "كارلوس إسبي",
+    "no": "19"
+   },
+   {
+    "name_en": "Bernardo Silva",
+    "name_ar": "برناردو سيلفا",
+    "no": "20"
+   },
+   {
+    "name_en": "Brahim Díaz",
+    "name_ar": "إبراهيم دياز",
+    "no": "21"
+   },
+   {
+    "name_en": "Antonio Rüdiger",
+    "name_ar": "أنطونيو روديغر",
+    "no": "22"
+   },
+   {
+    "name_en": "Ferland Mendy",
+    "name_ar": "فيرلاند ميندي",
+    "no": "23"
+   },
+   {
+    "name_en": "Denzel Dumfries",
+    "name_ar": "دنزل دومفريس",
+    "no": "24"
+   },
+   {
+    "name_en": "Yan Diomande",
+    "name_ar": "يان ديوماندي",
+    "no": "25"
+   },
+   {
+    "name_en": "Thiago Pitarch",
+    "name_ar": "تياغو بيتارش",
+    "no": "27"
+   }
+  ],
+  "باريس سان جيرمان": [
+   {
+    "name_en": "Achraf Hakimi",
+    "name_ar": "أشرف حكيمي",
+    "no": "2"
+   },
+   {
+    "name_en": "Lucas Beraldo",
+    "name_ar": "لوكاس بيرالدو",
+    "no": "4"
+   },
+   {
+    "name_en": "Marquinhos",
+    "name_ar": "ماركينيوس",
+    "no": "5"
+   },
+   {
+    "name_en": "Illia Zabarnyi",
+    "name_ar": "إيليا زابارني",
+    "no": "6"
+   },
+   {
+    "name_en": "Khvicha Kvaratskhelia",
+    "name_ar": "خفيتشا كفاراتسخيليا",
+    "no": "7"
+   },
+   {
+    "name_en": "Fabián Ruiz",
+    "name_ar": "فابيان رويز",
+    "no": "8"
+   },
+   {
+    "name_en": "Ferran Torres",
+    "name_ar": "فيران توريس",
+    "no": "9"
+   },
+   {
+    "name_en": "Ousmane Dembélé",
+    "name_ar": "عثمان ديمبيلي",
+    "no": "10"
+   },
+   {
+    "name_en": "Maghnes Akliouche",
+    "name_ar": "ماغنيس أكليوش",
+    "no": "11"
+   },
+   {
+    "name_en": "Lucas Digne",
+    "name_ar": "لوكا دين",
+    "no": "12"
+   },
+   {
+    "name_en": "Désiré Doué",
+    "name_ar": "ديزيري دوي",
+    "no": "14"
+   },
+   {
+    "name_en": "Alessandro Longoni",
+    "name_ar": "أليساندرو لونغوني",
+    "no": "16"
+   },
+   {
+    "name_en": "Vitinha",
+    "name_ar": "فيتينيا",
+    "no": "17"
+   },
+   {
+    "name_en": "Lucas Hernandez",
+    "name_ar": "لوكاس هيرنانديز",
+    "no": "21"
+   },
+   {
+    "name_en": "Mika Godts",
+    "name_ar": "ميكا غوتس",
+    "no": "22"
+   },
+   {
+    "name_en": "Senny Mayulu",
+    "name_ar": "سيني مايولو",
+    "no": "24"
+   },
+   {
+    "name_en": "Dro Fernández",
+    "name_ar": "درو فرنانديز",
+    "no": "27"
+   },
+   {
+    "name_en": "Lucas Chevalier",
+    "name_ar": "لوكاس شوفالييه",
+    "no": "30"
+   },
+   {
+    "name_en": "Warren Zaïre-Emery",
+    "name_ar": "وارن زائير إيمري",
+    "no": "33"
+   },
+   {
+    "name_en": "Matvey Safonov",
+    "name_ar": "ماتفي سافونوف",
+    "no": "39"
+   },
+   {
+    "name_en": "Quentin Ndjantou",
+    "name_ar": "كوانتين ندجانتو",
+    "no": "47"
+   },
+   {
+    "name_en": "Willian Pacho",
+    "name_ar": "ويليان باتشو",
+    "no": "51"
+   },
+   {
+    "name_en": "João Neves",
+    "name_ar": "جواو نيفيز",
+    "no": "87"
+   }
+  ]
+ }
+}
