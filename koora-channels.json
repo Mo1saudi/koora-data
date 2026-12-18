@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:00:00+02:00",
+ "updated": "2026-12-18T17:10:00+02:00",
  "channels": [
   {
    "name": "أون سبورت",
@@ -479,6 +479,54 @@
    ]
   },
   {
+   "name": "SSC 1",
+   "logo": "https://i.imgur.com/dM7GQXG.png",
+   "group": "عربي رياضي",
+   "urls": []
+  },
+  {
+   "name": "SSC 2",
+   "logo": "https://i.imgur.com/Sl53pct.png",
+   "group": "عربي رياضي",
+   "urls": []
+  },
+  {
+   "name": "SSC 3",
+   "logo": "https://i.imgur.com/z1EwDKw.png",
+   "group": "عربي رياضي",
+   "urls": []
+  },
+  {
+   "name": "SSC 4",
+   "logo": "https://i.imgur.com/EqxaaET.png",
+   "group": "عربي رياضي",
+   "urls": []
+  },
+  {
+   "name": "SSC 5",
+   "logo": "https://i.imgur.com/gzf7t8S.png",
+   "group": "عربي رياضي",
+   "urls": []
+  },
+  {
+   "name": "SSC Extra 1",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/a/af/Saudi_Sports_Company_logo_20210721.png",
+   "group": "عربي رياضي",
+   "urls": []
+  },
+  {
+   "name": "SSC Extra 2",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/a/af/Saudi_Sports_Company_logo_20210721.png",
+   "group": "عربي رياضي",
+   "urls": []
+  },
+  {
+   "name": "SSC Extra 3",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/a/af/Saudi_Sports_Company_logo_20210721.png",
+   "group": "عربي رياضي",
+   "urls": []
+  },
+  {
    "name": "العراقية الرياضية",
    "logo": "https://i.imgur.com/DrrlxTO.png",
    "group": "عربي رياضي",
@@ -490,25 +538,29 @@
    "name": "KSA Sports 1",
    "logo": "https://i.imgur.com/ONKNOAp.png",
    "group": "عربي رياضي",
-   "urls": []
+   "urls": [],
+   "note": "مش ناقلة ماتشات دلوقتي — الناقل الرسمي بقى SSC"
   },
   {
    "name": "KSA Sports 2",
    "logo": "https://i.imgur.com/v8ULLqg.png",
    "group": "عربي رياضي",
-   "urls": []
+   "urls": [],
+   "note": "مش ناقلة ماتشات دلوقتي — الناقل الرسمي بقى SSC"
   },
   {
    "name": "KSA Sports 3",
    "logo": "https://i.imgur.com/BXfCvez.png",
    "group": "عربي رياضي",
-   "urls": []
+   "urls": [],
+   "note": "مش ناقلة ماتشات دلوقتي — الناقل الرسمي بقى SSC"
   },
   {
    "name": "KSA Sports 4",
    "logo": "https://i.imgur.com/TNZEKP6.png",
    "group": "عربي رياضي",
-   "urls": []
+   "urls": [],
+   "note": "مش ناقلة ماتشات دلوقتي — الناقل الرسمي بقى SSC"
   },
   {
    "name": "Bahrain Sports 1",

@@ -1,0 +1,109 @@
+{
+ "updated": "2026-12-18T17:10:00+02:00",
+ "source": "الناقلون الرسميون: beIN SPORTS (حصري الشرق الأوسط للدوريات الأوروبية ودوري أبطال أفريقيا)، SSC (السعودية: الدوري وكأس الملك وأبطال آسيا)، أون سبورت (الدوري المصري)",
+ "map": {
+  "egy.1": [
+   "أون سبورت"
+  ],
+  "ksa.1": [
+   "SSC 1",
+   "SSC 2",
+   "SSC 3",
+   "SSC 4",
+   "SSC 5",
+   "SSC Extra 1",
+   "SSC Extra 2",
+   "SSC Extra 3"
+  ],
+  "ksa.kings.cup": [
+   "SSC 1",
+   "SSC 2",
+   "SSC 3",
+   "SSC 4",
+   "SSC 5",
+   "SSC Extra 1",
+   "SSC Extra 2",
+   "SSC Extra 3"
+  ],
+  "afc.champions": [
+   "SSC 1",
+   "SSC 2",
+   "SSC 3",
+   "SSC 4",
+   "SSC 5",
+   "SSC Extra 1",
+   "SSC Extra 2",
+   "SSC Extra 3",
+   "بي إن سبورت"
+  ],
+  "afc.cup": [
+   "SSC 1",
+   "SSC 2",
+   "SSC 3",
+   "SSC 4",
+   "SSC 5",
+   "SSC Extra 1",
+   "SSC Extra 2",
+   "SSC Extra 3",
+   "بي إن سبورت"
+  ],
+  "afc.champions_qual": [
+   "SSC 1",
+   "SSC 2",
+   "SSC 3",
+   "SSC 4",
+   "SSC 5",
+   "SSC Extra 1",
+   "SSC Extra 2",
+   "SSC Extra 3",
+   "بي إن سبورت"
+  ],
+  "afc.cup_qual": [
+   "SSC 1",
+   "SSC 2",
+   "SSC 3",
+   "SSC 4",
+   "SSC 5",
+   "SSC Extra 1",
+   "SSC Extra 2",
+   "SSC Extra 3",
+   "بي إن سبورت"
+  ],
+  "uefa.champions": [
+   "بي إن سبورت"
+  ],
+  "uefa.europa": [
+   "بي إن سبورت"
+  ],
+  "uefa.europa.conf": [
+   "بي إن سبورت"
+  ],
+  "uefa.champions_qual": [
+   "بي إن سبورت"
+  ],
+  "uefa.europa_qual": [
+   "بي إن سبورت"
+  ],
+  "eng.1": [
+   "بي إن سبورت"
+  ],
+  "esp.1": [
+   "بي إن سبورت"
+  ],
+  "ita.1": [
+   "بي إن سبورت"
+  ],
+  "ger.1": [
+   "بي إن سبورت"
+  ],
+  "fra.1": [
+   "بي إن سبورت"
+  ],
+  "caf.champions": [
+   "بي إن سبورت"
+  ],
+  "caf.confed": [
+   "بي إن سبورت"
+  ]
+ }
+}
