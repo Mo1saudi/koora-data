@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:00:00Z",
+ "updated": "2026-12-18T17:15:00+02:00",
  "source": "ESPN public soccer catalog",
  "count": 220,
  "leagues": [
@@ -117,7 +117,7 @@
    "nameEn": "Saudi King's Cup",
    "country": "",
    "region": "آسيا",
-   "logo": "",
+   "logo": "https://r2.thesportsdb.com/images/media/league/badge/bej7om1754244351.png",
    "teams": 32,
    "type": "كأس",
    "women": false,
