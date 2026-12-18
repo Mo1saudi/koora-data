@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:15:00+02:00",
+ "updated": "2026-12-18T17:00:00Z",
  "source": "ESPN public soccer catalog",
  "count": 220,
  "leagues": [
@@ -117,11 +117,12 @@
    "nameEn": "Saudi King's Cup",
    "country": "",
    "region": "آسيا",
-   "logo": "https://r2.thesportsdb.com/images/media/league/badge/bej7om1754244351.png",
+   "logo": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
    "teams": 32,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "done"
   },
   {
    "slug": "afc.cupq",
@@ -189,11 +190,12 @@
    "nameEn": "AFC Women's Asian Cup",
    "country": "",
    "region": "آسيا",
-   "logo": "",
+   "logo": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
    "teams": 12,
    "type": "كأس",
    "women": true,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "done"
   },
   {
    "slug": "aus.1",
@@ -249,11 +251,12 @@
    "nameEn": "AFC Champions League Elite Qualifying",
    "country": "",
    "region": "آسيا",
-   "logo": "",
+   "logo": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
    "teams": 8,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "done"
   },
   {
    "slug": "afc.cup_qual",
@@ -261,11 +264,12 @@
    "nameEn": "AFC Champions League Two Qualifying",
    "country": "",
    "region": "آسيا",
-   "logo": "",
+   "logo": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
    "teams": 6,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "done"
   },
   {
    "slug": "afc.saff.championship",
@@ -285,11 +289,12 @@
    "nameEn": "Chinese Super League Promotion/Relegation Playoffs",
    "country": "",
    "region": "آسيا",
-   "logo": "",
+   "logo": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
    "teams": 4,
    "type": "دوري",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "done"
   },
   {
    "slug": "jpn.world_challenge",
@@ -357,11 +362,12 @@
    "nameEn": "African Nations Championship",
    "country": "",
    "region": "أفريقيا",
-   "logo": "",
+   "logo": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
    "teams": 19,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "done"
   },
   {
    "slug": "caf.w.nations",
@@ -369,11 +375,12 @@
    "nameEn": "Women's Africa Cup of Nations",
    "country": "",
    "region": "أفريقيا",
-   "logo": "",
+   "logo": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
    "teams": 16,
    "type": "كأس",
    "women": true,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "done"
   },
   {
    "slug": "rsa.1",
@@ -393,11 +400,12 @@
    "nameEn": "COSAFA Cup",
    "country": "",
    "region": "أفريقيا",
-   "logo": "",
+   "logo": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
    "teams": 14,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "done"
   },
   {
    "slug": "bra.copa_do_brazil",
@@ -585,11 +593,12 @@
    "nameEn": "Copa Bolivia",
    "country": "Bolivia",
    "region": "أمريكا الجنوبية",
-   "logo": "",
+   "logo": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
    "teams": 16,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "done"
   },
   {
    "slug": "bra.camp.paulista",
@@ -717,11 +726,12 @@
    "nameEn": "Copa América Femenina",
    "country": "",
    "region": "أمريكا الجنوبية",
-   "logo": "",
+   "logo": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
    "teams": 10,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "done"
   },
   {
    "slug": "arg.supercopa.internacional",
@@ -733,7 +743,8 @@
    "teams": 2,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "arg.supercopa",
@@ -757,7 +768,8 @@
    "teams": 2,
    "type": "دوري",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "bol.ply.rel",
@@ -769,7 +781,8 @@
    "teams": 2,
    "type": "دوري",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "bra.supercopa_do_brazil",
@@ -781,7 +794,8 @@
    "teams": 2,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "chi.1.promotion.relegation",
@@ -793,7 +807,8 @@
    "teams": 2,
    "type": "دوري",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "chi.super_cup",
@@ -841,7 +856,8 @@
    "teams": 2,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "uru.2",
@@ -853,7 +869,8 @@
    "teams": 0,
    "type": "دوري",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "usa.ncaa.w.1",
@@ -913,7 +930,8 @@
    "teams": 42,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "concacaf.leagues.cup",
@@ -973,7 +991,8 @@
    "teams": 20,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "mex.1",
@@ -997,7 +1016,8 @@
    "teams": 18,
    "type": "دوري",
    "women": true,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "usa.usl.l1",
@@ -1057,7 +1077,8 @@
    "teams": 14,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "concacaf.w.gold",
@@ -1069,7 +1090,8 @@
    "teams": 12,
    "type": "كأس",
    "women": true,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "gua.1",
@@ -1117,7 +1139,8 @@
    "teams": 10,
    "type": "كأس",
    "women": true,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "crc.1",
@@ -1177,7 +1200,8 @@
    "teams": 8,
    "type": "دوري",
    "women": true,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "can.w.nsl",
@@ -1189,7 +1213,8 @@
    "teams": 6,
    "type": "دوري",
    "women": true,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "concacaf.confederations_playoff",
@@ -1237,7 +1262,8 @@
    "teams": 650,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "fra.coupe_de_france",
@@ -1261,7 +1287,8 @@
    "teams": 153,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "por.taca.portugal",
@@ -1273,7 +1300,8 @@
    "teams": 146,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "esp.copa_del_rey",
@@ -1309,7 +1337,8 @@
    "teams": 122,
    "type": "كأس",
    "women": true,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "ned.cup",
@@ -1369,7 +1398,8 @@
    "teams": 65,
    "type": "كأس",
    "women": true,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "ger.dfb_pokal",
@@ -1393,7 +1423,8 @@
    "teams": 58,
    "type": "كأس",
    "women": true,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "uefa.nations",
@@ -1417,7 +1448,8 @@
    "teams": 54,
    "type": "كأس",
    "women": true,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "uefa.champions_qual",
@@ -1429,7 +1461,8 @@
    "teams": 52,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "uefa.europa_qual",
@@ -1441,7 +1474,8 @@
    "teams": 52,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "uefa.euro_u21_qual",
@@ -1453,7 +1487,8 @@
    "teams": 51,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "sco.challenge",
@@ -1473,11 +1508,12 @@
    "nameEn": "Spanish Copa de la Reina",
    "country": "Spain",
    "region": "أوروبا",
-   "logo": "",
+   "logo": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
    "teams": 48,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "done"
   },
   {
    "slug": "ita.coppa_italia",
@@ -1521,11 +1557,12 @@
    "nameEn": "Scottish Cup Qualifying",
    "country": "Scotland",
    "region": "أوروبا",
-   "logo": "",
+   "logo": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
    "teams": 45,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "done"
   },
   {
    "slug": "uefa.w.europa",
@@ -1533,11 +1570,12 @@
    "nameEn": "UEFA Women's Europa Cup",
    "country": "",
    "region": "أوروبا",
-   "logo": "",
+   "logo": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
    "teams": 44,
    "type": "كأس",
    "women": true,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "done"
   },
   {
    "slug": "uefa.europa.conf",
@@ -1629,11 +1667,12 @@
    "nameEn": "English WSL Players Cup",
    "country": "England",
    "region": "أوروبا",
-   "logo": "",
+   "logo": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
    "teams": 23,
    "type": "كأس",
    "women": true,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "done"
   },
   {
    "slug": "esp.2",
@@ -1773,11 +1812,12 @@
    "nameEn": "Spanish Liga F",
    "country": "Spain",
    "region": "أوروبا",
-   "logo": "",
+   "logo": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
    "teams": 16,
    "type": "دوري",
    "women": true,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "done"
   },
   {
    "slug": "nor.1",
@@ -1881,11 +1921,12 @@
    "nameEn": "French Première Ligue",
    "country": "",
    "region": "أوروبا",
-   "logo": "",
+   "logo": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
    "teams": 12,
    "type": "دوري",
    "women": true,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "done"
   },
   {
    "slug": "sco.1",
@@ -1905,11 +1946,12 @@
    "nameEn": "Dutch Tweede Divisie Promotion/Relegation Playoffs",
    "country": "Netherlands",
    "region": "أوروبا",
-   "logo": "",
+   "logo": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
    "teams": 10,
    "type": "دوري",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "done"
   },
   {
    "slug": "ned.w.1",
@@ -1965,11 +2007,12 @@
    "nameEn": "Norwegian Eliteserien Promotion/Relegation Playoffs",
    "country": "Norway",
    "region": "أوروبا",
-   "logo": "",
+   "logo": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
    "teams": 5,
    "type": "دوري",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "done"
   },
   {
    "slug": "esp.super_cup",
@@ -1989,11 +2032,12 @@
    "nameEn": "French Ligue 1 Promotion/Relegation Playoffs",
    "country": "France",
    "region": "أوروبا",
-   "logo": "",
+   "logo": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
    "teams": 4,
    "type": "دوري",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "done"
   },
   {
    "slug": "rus.1.promotion.relegation",
@@ -2001,11 +2045,12 @@
    "nameEn": "Russian Premier League Relegation/Promotion Playoffs",
    "country": "Russia",
    "region": "أوروبا",
-   "logo": "",
+   "logo": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
    "teams": 4,
    "type": "دوري",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "done"
   },
   {
    "slug": "sco.1.promotion.relegation",
@@ -2017,7 +2062,8 @@
    "teams": 4,
    "type": "دوري",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "sco.2.promotion.relegation",
@@ -2029,7 +2075,8 @@
    "teams": 4,
    "type": "دوري",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "swe.1.promotion.relegation",
@@ -2041,7 +2088,8 @@
    "teams": 3,
    "type": "دوري",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "bel.promotion.relegation",
@@ -2053,7 +2101,8 @@
    "teams": 2,
    "type": "دوري",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "eng.charity",
@@ -2077,7 +2126,8 @@
    "teams": 2,
    "type": "دوري",
    "women": true,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "esp.joan_gamper",
@@ -2113,7 +2163,8 @@
    "teams": 2,
    "type": "دوري",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "ger.playoff.relegation",
@@ -2173,7 +2224,8 @@
    "teams": 2,
    "type": "دوري",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "uefa.super_cup",
@@ -2197,7 +2249,8 @@
    "teams": 1115,
    "type": "دوري",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "fifa.friendly",
@@ -2257,7 +2310,8 @@
    "teams": 53,
    "type": "كأس",
    "women": true,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "fifa.world",
@@ -2305,7 +2359,8 @@
    "teams": 34,
    "type": "دوري",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "fifa.cwc",
@@ -2365,7 +2420,8 @@
    "teams": 24,
    "type": "كأس",
    "women": true,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "fifa.olympics",
@@ -2425,7 +2481,8 @@
    "teams": 8,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "fifa.w.champions_cup",
@@ -2437,7 +2494,8 @@
    "teams": 8,
    "type": "كأس",
    "women": true,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "fifa.w.concacaf.olympicsq",
@@ -2461,7 +2519,8 @@
    "teams": 8,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "fifa.intercontinental_cup",
@@ -2473,7 +2532,8 @@
    "teams": 6,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "fifa.wcq.ply",
@@ -2485,7 +2545,8 @@
    "teams": 6,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "fifa.wwcq.ply",
@@ -2497,7 +2558,8 @@
    "teams": 6,
    "type": "كأس",
    "women": true,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "fifa.conmebol.olympicsq",
@@ -2521,7 +2583,8 @@
    "teams": 4,
    "type": "دوري",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "global.arnold.clark_cup",
@@ -2533,7 +2596,8 @@
    "teams": 4,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "global.pinatar_cup",
@@ -2545,7 +2609,8 @@
    "teams": 4,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "nonfifa",
@@ -2557,7 +2622,8 @@
    "teams": 4,
    "type": "دوري",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "fifa.intercontinental.cup",
@@ -2605,7 +2671,8 @@
    "teams": 2,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "global.finalissima",
@@ -2617,7 +2684,8 @@
    "teams": 2,
    "type": "كأس",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "global.u20.intercontinental_cup",
@@ -2629,7 +2697,8 @@
    "teams": 2,
    "type": "دوري",
    "women": false,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   },
   {
    "slug": "global.w.finalissima",
@@ -2641,7 +2710,8 @@
    "teams": 2,
    "type": "كأس",
    "women": true,
-   "priority": 5
+   "priority": 5,
+   "logoLookup": "error"
   }
  ]
 }
