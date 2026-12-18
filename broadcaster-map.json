@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:25:00+02:00",
+ "updated": "2026-12-18T19:05:00+02:00",
  "source": "الناقلون الرسميون: beIN SPORTS (حصري الشرق الأوسط للدوريات الأوروبية ودوري أبطال أفريقيا)، SSC (السعودية: الدوري وكأس الملك وأبطال آسيا)، أون سبورت (الدوري المصري) | كورة بلس: بث مجاني لمباريات الدوري المصري على منصاتها (koraplus.com/livestreams ويوتيوب)",
  "map": {
   "egy.1": [
@@ -11,7 +11,8 @@
   ],
   "ksa.1": [
    "SSC 1",
-   "SSC 2"
+   "SSC 2",
+   "SSC Extra 1"
   ],
   "ksa.kings.cup": [
    "SSC 1",
@@ -19,40 +20,23 @@
   ],
   "afc.champions": [
    "SSC 1",
-   "بي إن سبورت"
+   "SSC 2",
+   "بي إن سبورت 1"
   ],
   "afc.cup": [
    "SSC 1",
    "SSC 2",
-   "SSC 3",
-   "SSC 4",
-   "SSC 5",
    "SSC Extra 1",
    "SSC Extra 2",
-   "SSC Extra 3",
-   "بي إن سبورت"
+   "SSC Extra 3"
   ],
   "afc.champions_qual": [
    "SSC 1",
-   "SSC 2",
-   "SSC 3",
-   "SSC 4",
-   "SSC 5",
-   "SSC Extra 1",
-   "SSC Extra 2",
-   "SSC Extra 3",
-   "بي إن سبورت"
+   "SSC 2"
   ],
   "afc.cup_qual": [
    "SSC 1",
-   "SSC 2",
-   "SSC 3",
-   "SSC 4",
-   "SSC 5",
-   "SSC Extra 1",
-   "SSC Extra 2",
-   "SSC Extra 3",
-   "بي إن سبورت"
+   "SSC Extra 1"
   ],
   "uefa.champions": [
    "بي إن سبورت 1",
@@ -115,6 +99,10 @@
   ],
   "fifa.worldq.caf": [
    "بي إن سبورت 1"
+  ],
+  "ksa.super_cup": [
+   "SSC 1",
+   "SSC 2"
   ]
  },
  "channels": {
@@ -520,5 +508,23 @@
  ],
  "note": "مفيش مصدر مجاني بيدي القناة الناقلة لكل ماتش بالرقم؛ الصحافة الرياضية بتنشرها لكل ماتش على حدة (أمثلة: توتنهام×أرسنال على بي إن 1، إيفرتون×فولهام على بي إن 5، الهلال×ضمك على SSC 1). الـmap هنا على مستوى البطولة.",
  "match_channels_note": "«أون تايم سبورتس» هو الاسم الرسمي لشبكة أون سبورت (تصحيح من محمد). كووورة/عرب كووورة بيدوا اسم الشبكة صح لكل ماتش، بس مش بيحددوا أنهي قناة (الأساسية / ماكس / بلس) — التفصيل ده من maspero.eg في صفحة «مواجهات اليوم والقنوات الناقلة». level=channel يعني القناة بالظبط، level=network يعني اسم الشبكة بس. الجولة 11 كلها level=channel (10/10). الجولة 12 لسه level=network لأن أرقام القنوات بتتنشر يوم الماتش نفسه (22–24 ديسمبر).",
- "africa_note": "البطولات الأفريقية موجودة في ESPN (caf.champions, caf.confed, caf.nations, caf.nations_qual) وكلها على beIN Sports في مصر. مفيش بطولة أفريقية في ملف الدوري المصري."
+ "africa_note": "البطولات الأفريقية موجودة في ESPN (caf.champions, caf.confed, caf.nations, caf.nations_qual) وكلها على beIN Sports في مصر. مفيش بطولة أفريقية في ملف الدوري المصري.",
+ "sources": {
+  "ksa.1": "SSC (ssc.sa) — الناقل الرسمي للدوري السعودي",
+  "ksa.kings.cup": "SSC — كأس خادم الحرمين الشريفين",
+  "ksa.super_cup": "SSC — كأس السوبر السعودي (مضاف استعدادًا، مش في leagues.json لسه)",
+  "afc.champions": "SSC + beIN — دوري أبطال آسيا للنخبة",
+  "afc.cup": "SSC وSSC Extra — دوري أبطال آسيا 2",
+  "afc.champions_qual": "SSC — تصفيات أبطال آسيا",
+  "afc.cup_qual": "SSC — تصفيات أبطال آسيا 2",
+  "egy.1": "أون سبورت (maspero.eg) — الناقل الرسمي",
+  "caf.champions": "beIN Sports (cafonline.com + يلا كورة)",
+  "caf.confed": "beIN Sports (مصراوي)",
+  "caf.nations": "beIN Sports (بيان beIN الرسمي 15 ديسمبر 2025)",
+  "caf.nations_qual": "beIN Sports",
+  "caf.championship": "beIN Sports",
+  "fifa.worldq.caf": "beIN Sports",
+  "eng.1": "beIN Sports (حقوق MENA حتى 2028)",
+  "uefa.champions": "beIN Sports"
+ }
 }
