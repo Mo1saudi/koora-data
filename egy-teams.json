@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:55:00+02:00",
+ "updated": "2026-12-18T18:12:00+02:00",
  "source": "TheSportsDB (idLeague 4829 — Egyptian Premier League)",
  "league": "egy.1",
  "count": 20,
@@ -9,121 +9,142 @@
    "name_ar": "الأهلي",
    "name_en": "Al Ahly",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/x8753q1751421890.png",
-   "tsdb_id": "138995"
+   "tsdb_id": "138995",
+   "name_pitchapi": "Al Ahly SC"
   },
   {
    "name_ar": "الزمالك",
    "name_en": "Zamalek",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png",
-   "tsdb_id": "138997"
+   "tsdb_id": "138997",
+   "name_pitchapi": "Zamalek SC"
   },
   {
    "name_ar": "بيراميدز",
    "name_en": "Pyramids",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/8liy611607352549.png",
-   "tsdb_id": "139838"
+   "tsdb_id": "139838",
+   "name_pitchapi": "Pyramids FC"
   },
   {
    "name_ar": "سيراميكا كليوباترا",
    "name_en": "Ceramica Cleopatra",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/xy4shs1751422167.png",
-   "tsdb_id": "140795"
+   "tsdb_id": "140795",
+   "name_pitchapi": "Ceramica Cleopatra"
   },
   {
    "name_ar": "الاتحاد السكندري",
    "name_en": "Al Ittihad Alexandria",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/bqnmfm1786058466.png",
-   "tsdb_id": "139839"
+   "tsdb_id": "139839",
+   "name_pitchapi": "Al Ittihad Alexandria"
   },
   {
    "name_ar": "زد",
    "name_en": "ZED",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/dfpdle1729784943.png",
-   "tsdb_id": "139852"
+   "tsdb_id": "139852",
+   "name_pitchapi": "ZED FC"
   },
   {
    "name_ar": "مودرن سبورت",
    "name_en": "Modern Sport",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/larnky1729784569.png",
-   "tsdb_id": "144160"
+   "tsdb_id": "144160",
+   "name_pitchapi": "Modern Sport FC"
   },
   {
    "name_ar": "المقاولون العرب",
    "name_en": "Al-Mokawloon al-Arab",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/gi170k1589807275.png",
-   "tsdb_id": "139837"
+   "tsdb_id": "139837",
+   "name_pitchapi": "Al Mokawloon Al Arab"
   },
   {
    "name_ar": "البنك الأهلي",
    "name_en": "National Bank of Egypt",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/p0j65z1614891546.png",
-   "tsdb_id": "140796"
+   "tsdb_id": "140796",
+   "name_pitchapi": "National Bank"
   },
   {
    "name_ar": "سموحة",
    "name_en": "Smouha",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/qq4pkd1589807413.png",
-   "tsdb_id": "139840"
+   "tsdb_id": "139840",
+   "name_pitchapi": "Smouha SC"
   },
   {
    "name_ar": "المصري",
    "name_en": "Al Masry",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/3aw86h1589807260.png",
-   "tsdb_id": "139844"
+   "tsdb_id": "139844",
+   "name_pitchapi": "Al Masry SC"
   },
   {
    "name_ar": "إنبي",
    "name_en": "ENPPI",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/m6p9ml1787512639.png",
-   "tsdb_id": "139841"
+   "tsdb_id": "139841",
+   "name_pitchapi": "Al Sharkeyah-ENPPI"
   },
   {
    "name_ar": "غزل المحلة",
    "name_en": "Ghazl El Mahalla",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/18f9091786058467.png",
-   "tsdb_id": "140794"
+   "tsdb_id": "140794",
+   "name_pitchapi": "Ghazl Al Mahalla"
   },
   {
    "name_ar": "وادي دجلة",
    "name_en": "Wadi Degla",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/2rchzz1589807440.png",
-   "tsdb_id": "139850"
+   "tsdb_id": "139850",
+   "name_pitchapi": "Wadi Degla FC"
   },
   {
    "name_ar": "طلائع الجيش",
    "name_en": "Tala'ea El Gaish",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/a4scm31589807423.png",
-   "tsdb_id": "139848"
+   "tsdb_id": "139848",
+   "name_pitchapi": "Tala'ea El Gaish"
   },
   {
    "name_ar": "القناة",
    "name_en": "El Qanah",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/9amngv1786057661.png",
-   "tsdb_id": "156494"
+   "tsdb_id": "156494",
+   "name_pitchapi": "Olympic El Qanah FC"
   },
   {
    "name_ar": "أبو قير للأسمدة",
    "name_en": "Abou Qir Fertilizers",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/i7rxde1786059556.png",
-   "tsdb_id": "156496"
+   "tsdb_id": "156496",
+   "name_pitchapi": "Abo Qir Semad"
   },
   {
    "name_ar": "بتروجيت",
    "name_en": "Petrojet",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/gy9ge11729783347.png",
-   "tsdb_id": "149410"
+   "tsdb_id": "149410",
+   "name_pitchapi": "Suez Petrojet"
   },
   {
    "name_ar": "بترول أسيوط",
    "name_en": "Asyut Petroleum",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/kkohuv1786057778.png",
-   "tsdb_id": "156495"
+   "tsdb_id": "156495",
+   "name_pitchapi": "Asyut Petroleum"
   },
   {
    "name_ar": "الجونة",
    "name_en": "El Gouna",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/6vdj631589807310.png",
-   "tsdb_id": "139845"
+   "tsdb_id": "139845",
+   "name_pitchapi": "El Gouna FC"
   }
- ]
+ ],
+ "note": "name_pitchapi = الاسم الإنجليزي بالحرف زي ما بييجي من pitchapi في التطبيق."
 }
