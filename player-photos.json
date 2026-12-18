@@ -1,0 +1,4350 @@
+{
+ "updated": "2026-12-18T19:28:00+02:00",
+ "source": "Wikimedia Commons — صور بترخيص حر بس (CC BY / CC BY-SA / CC0 / Public domain). مفيش صور من مواقع تانية في الملف ده.",
+ "count": 640,
+ "commons_free": 250,
+ "no_photo": 390,
+ "note": "كل صورة معاها license وartist — لازم يظهرا في التطبيق (شرط CC BY وCC BY-SA).",
+ "players": [
+  {
+   "name_en": "Abdallah Bakri",
+   "name_ar": "عبدالله بكري",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Abdallah Bostangy",
+   "name_ar": "عبدالله بستانجي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Abdallah El Said",
+   "name_ar": "عبد الله السعيد",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/da/Abdallah_Said.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 3.0",
+   "artist": "Кирилл Венедиктов"
+  },
+  {
+   "name_en": "Abdallah Nasib",
+   "name_ar": "عبد الله نصيب",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Abdallah_Nasib.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 4.0",
+   "artist": "M.Sadegh Nikgostar"
+  },
+  {
+   "name_en": "Abdallah Said",
+   "name_ar": "عبد الله السعيد",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/da/Abdallah_Said.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 3.0",
+   "artist": "Кирилл Венедиктов"
+  },
+  {
+   "name_en": "Abdallah Yaisien",
+   "name_ar": "عبد الله ياسين",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Abdel Rahman El Banouby",
+   "name_ar": "عبدالرحمن البانوبي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Abdel Rahman Ramadan",
+   "name_ar": "عبد الرحمن رمضان",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Abdelaziz Ahmed",
+   "name_ar": "عبد العزيز أحمد",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Abdelkabir El Ouadi",
+   "name_ar": "عبد الكبير الوادي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Abdelkabir_Ouadi_14-04-2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 2.0",
+   "artist": "mustapha ennaimi"
+  },
+  {
+   "name_en": "Abdelkafi Ragab",
+   "name_ar": "عبد الكافي رجب",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Abdelmonem Tamer",
+   "name_ar": "عبد المنعم تامر",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Abdelrahman El Khamisi",
+   "name_ar": "عبد الرحمن الخميسي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/48/Khamisi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "Public domain",
+   "artist": "The original uploader was Classic 971 at Arabic Wikipedia."
+  },
+  {
+   "name_en": "Abdelrahman Magdy",
+   "name_ar": "عبد الرحمن مجدي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Abdelrahman Medhat",
+   "name_ar": "عبدالرحمن مدحت",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Abdelrahman Rashdan",
+   "name_ar": "عبد الرحمن رشدان",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/51/Rashdan_33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 3.0",
+   "artist": "Al Ahly TV"
+  },
+  {
+   "name_en": "Abdo Gouda",
+   "name_ar": "عبد الرحمن رضا جودة",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Abdo Keshkesh",
+   "name_ar": "عبد الرحمن عيسى كشكش",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Abdukodir Khusanov",
+   "name_ar": "عبد القادر خوسانوف",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/53/Abdukodir_Khusanov_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "olympic.uz"
+  },
+  {
+   "name_en": "Abdullah Adil",
+   "name_ar": "عبد الله عادل",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Achraf Bencharki",
+   "name_ar": "أشرف بن شرقي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Bencharki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Goharleone"
+  },
+  {
+   "name_en": "Achraf Dari",
+   "name_ar": "أشرف داري",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Achraf Hakimi",
+   "name_ar": "أشرف حكيمي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/36/Achraf_Hakimi_Morocco_v_Norway_7_June_2026-32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Adam Kaied",
+   "name_ar": "آدم كايد",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Adham Hamed",
+   "name_ar": "أدهم حامد",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Adham Nabil",
+   "name_ar": "أدهم نبيل",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Adrien Rabiot",
+   "name_ar": "أدريان رابيو",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/62/Adrien_Rabiot_France_v_Senegal_16_June_2026-253.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Ahmad Abdulal",
+   "name_ar": "أحمد عبد العال",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Abdin",
+   "name_ar": "أحمد عابدين",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Abdin_41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 3.0",
+   "artist": "Al Ahly TV"
+  },
+  {
+   "name_en": "Ahmed Adel",
+   "name_ar": "احمد عادل ميسي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Afifi",
+   "name_ar": "أحمد عفيفي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Alaa",
+   "name_ar": "أحمد علاء",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Ali",
+   "name_ar": "احمد علي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Arabi",
+   "name_ar": "أحمد عربي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Atef",
+   "name_ar": "أحمد عاطف",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Ayman Mansour",
+   "name_ar": "أحمد أيمن منصور",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Bahbah",
+   "name_ar": "أحمد بحبح",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Belia",
+   "name_ar": "أحمد بلية",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Dahroug",
+   "name_ar": "أحمد دحروج",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Eid",
+   "name_ar": "أحمد عيد",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/ab/%D8%A3%D8%AD%D9%85%D8%AF_%D8%B9%D9%8A%D8%AF.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 3.0",
+   "artist": "Akhbar El yom TV"
+  },
+  {
+   "name_en": "Ahmed El Saghiri",
+   "name_ar": "أحمد الصغيري",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed El Sheikh",
+   "name_ar": "أحمد الشيخ",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed El Shenawy",
+   "name_ar": "أحمد الشناوي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/75/Ahmed_El-Shenawy_.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Saiflee100"
+  },
+  {
+   "name_en": "Ahmed El Shimi",
+   "name_ar": "احمد الشيمى",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Esho",
+   "name_ar": "أحمد عبد الرحيم إيشو",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Farouk",
+   "name_ar": "أحمد فاروق",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Fathy",
+   "name_ar": "أحمد فتحي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Fatouh",
+   "name_ar": "أحمد أبو الفتوح",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Fawzy",
+   "name_ar": "أحمد فوزي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Gamal",
+   "name_ar": "أحمد جمال",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Hamdi",
+   "name_ar": "أحمد حمدي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d5/%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF_%D8%AD%D9%85%D8%AF%D9%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author"
+  },
+  {
+   "name_en": "Ahmed Hamzawi",
+   "name_ar": "أحمد حمزاوي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Hossam",
+   "name_ar": "أحمد حسام",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Jafeli",
+   "name_ar": "أحمد الجفالي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Juffali",
+   "name_ar": "أحمد الجفالي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Khaled",
+   "name_ar": "كباكا",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Khodary",
+   "name_ar": "أحمد خضري",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Nabil Koka",
+   "name_ar": "أحمد نبيل كوكا",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/8/87/Egypt_vs._Morocco_2024_Summer_Olympics_men%27s_association_football_02_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "MFonzatti"
+  },
+  {
+   "name_en": "Ahmed Qasem",
+   "name_ar": "أحمد قاسم",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Rabie",
+   "name_ar": "أحمد ربيع عطية",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Ramadan",
+   "name_ar": "أحمد رمضان",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Reda",
+   "name_ar": "أحمد رضا",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%A3%D8%AD%D9%85%D8%AF_%D8%B1%D8%B6%D8%A7_%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D9%84%D9%8A.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "Public domain",
+   "artist": "غير معروف"
+  },
+  {
+   "name_en": "Ahmed Reda Hashem",
+   "name_ar": "أحمد رضا",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%A3%D8%AD%D9%85%D8%AF_%D8%B1%D8%B6%D8%A7_%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D9%84%D9%8A.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "Public domain",
+   "artist": "غير معروف"
+  },
+  {
+   "name_en": "Ahmed Refaat",
+   "name_ar": "أحمد رفعت",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Safwat",
+   "name_ar": "أحمد صفوت",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Said",
+   "name_ar": "أحمد سعيد (أوكا)",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Samir",
+   "name_ar": "أحمد سمير",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Samy",
+   "name_ar": "أحمد سامي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Sayed Gharib",
+   "name_ar": "أحمد سيد غريب",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Sherif",
+   "name_ar": "أحمد شريف",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Shokry",
+   "name_ar": "أحمد شكري",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Subhi",
+   "name_ar": "أحمد صبحي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Tarek",
+   "name_ar": "أحمد طارق",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Tawfik",
+   "name_ar": "أحمد توفيق",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Yasser Rayyan",
+   "name_ar": "أحمد ياسر ريان",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Yassin",
+   "name_ar": "أحمد ياسين",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Yehia",
+   "name_ar": "أحمد يحيى",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Yousef",
+   "name_ar": "أحمد يوسف",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Youssef",
+   "name_ar": "أحمد يوسف",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Zaki",
+   "name_ar": "أحمد زكي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ahmed Zola",
+   "name_ar": "أحمد عبدالرحمن زولا",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Akram Tawfik",
+   "name_ar": "أكرم توفيق",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Akram_Tawfik_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 3.0",
+   "artist": "Al Ahly TV"
+  },
+  {
+   "name_en": "Al Mokawloon Al Arab SC",
+   "name_ar": "المقاولون العرب",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Alaa Ali",
+   "name_ar": "علاء علي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Alabi Salam",
+   "name_ar": "ألابي فلورين سلام",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Alejandro Balde",
+   "name_ar": "أليخاندرو بالدي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/93/Esapana-inglaterra-74_%2848899354493%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 2.0",
+   "artist": "Pedro  Semitiel from Cehegín, España"
+  },
+  {
+   "name_en": "Alessandro Bastoni",
+   "name_ar": "أليساندرو باستوني",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/65/Norway_Italy_-_June_2025_A_36_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 4.0",
+   "artist": "MichaelEmilio"
+  },
+  {
+   "name_en": "Alessandro Longoni",
+   "name_ar": "أليساندرو لونغوني",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Alexander Isak",
+   "name_ar": "ألكسندر إيساك",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/32/Alexander_Isak_-_Sweden_-_Greece21_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Mikael Hervestad"
+  },
+  {
+   "name_en": "Alexis Mac Allister",
+   "name_ar": "ألكسيس ماك أليستير",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/db/Alexis_Mac_Allister_Argentina_v_Spain_19_July_2026-162_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Alexis Saelemaekers",
+   "name_ar": "ألكسيس سايليمايكرس",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/74/Alexis_Saelemaekers_USMNT_v_Belgium_Mar_28_2026-13_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Ali El Gabry",
+   "name_ar": "علي الجابري",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ali El Zahdi",
+   "name_ar": "علي الزاهدي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ali Elfil",
+   "name_ar": "علي الفيل",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ali Fawzi",
+   "name_ar": "علي فوزي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ali Gabr",
+   "name_ar": "علي جبر",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Ali_Gabr_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 3.0",
+   "artist": "Анна Нэсси"
+  },
+  {
+   "name_en": "Ali Mahmoud",
+   "name_ar": "علي محمود",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/%D8%B9%D9%84%D9%8A_%D9%85%D8%AD%D9%85%D9%88%D8%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "Public domain",
+   "artist": "علي محمود"
+  },
+  {
+   "name_en": "Ali Mahran",
+   "name_ar": "علي مهران",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ali Zazaa",
+   "name_ar": "علي زعزع",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Alisson Becker",
+   "name_ar": "أليسون بيكر",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Alisson_Becker_Brazil_V_Morocco_13_June_2026-117_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Allan Kyambadde",
+   "name_ar": "ألان كيامبادي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Alphonso Davies",
+   "name_ar": "ألفونسو ديفيز",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/27/Alphonso_Davies_Canada_v_Qatar_18_June_2026-007_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Altay Bayındır",
+   "name_ar": "ألتاي بايندير",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Altay_Bayindir_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "-"
+  },
+  {
+   "name_en": "Amad Diallo",
+   "name_ar": "أماد ديالو",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Amad_Diallo_Cote_D%27Ivoire_v_Ecuador_14_June_2026-256_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Amara Keita",
+   "name_ar": "أمارا كيتا",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Amer Mohamed",
+   "name_ar": "عامر عامر",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Amr Barakat",
+   "name_ar": "عمرو بركات",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Amr El Gazar",
+   "name_ar": "عمرو الجزار",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Amr Hossam",
+   "name_ar": "عمرو حسام",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Amr Nasser",
+   "name_ar": "عمرو ناصر",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Amro Tarek",
+   "name_ar": "عمرو طارق",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Andrea Cambiaso",
+   "name_ar": "أندريا كامبياسو",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/3e/2026_Men%27s_European_Volleyball_Championship_-_Italy_vs_Finland_-_Torino%2C_Palavela%2C_23.09.2026_-_446_-_Andrea_Cambiaso_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "Original:  Dispe / Author:  Danyele"
+  },
+  {
+   "name_en": "Andreas Christensen",
+   "name_ar": "أندرياس كريستنسن",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Andreas_Christensen_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 3.0",
+   "artist": "Антон Зайцев"
+  },
+  {
+   "name_en": "Andrey Santos",
+   "name_ar": "أندري سانتوس",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Andre_Santos_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 2.0",
+   "artist": "Ronnie Macdonald from Chelmsford, United Kingdom.\n\nOriginal uploader was Fijipeace at [http://en.wikipedia.org en-wikipedia."
+  },
+  {
+   "name_en": "Andriy Lunin",
+   "name_ar": "أندري لونين",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Andriy_Lunin%2C_Real_Madrid%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 2.0",
+   "artist": "Fotografías Archimadrid.es"
+  },
+  {
+   "name_en": "André Onana",
+   "name_ar": "أندريه أونانا",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/67/Andr%C3%A9_Onana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Franco237"
+  },
+  {
+   "name_en": "Andy Diouf",
+   "name_ar": "أندي ضيوف",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/51/Andy_Diouf_ASSE_RCL_2425.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "Paté kroute"
+  },
+  {
+   "name_en": "Ange-Yoan Bonny",
+   "name_ar": "أنجي يوان بوني",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/de/Ange-Yoan_Bonny_Cote_D%27Ivoire_v_Ecuador_14_June_2026-54.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Antoine Semenyo",
+   "name_ar": "أنطوان سيمينيو",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/51/Antoine_Semenyo_England_v_Ghana_23_June_2026-209_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Antonio Rüdiger",
+   "name_ar": "أنطونيو روديغر",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Antonio_Rudiger_Ecuador_v_Germany_25_June_2026-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Aqtay Abdallah",
+   "name_ar": "أقطاي عبد الله",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Arabi Badr",
+   "name_ar": "العربي بدر",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Arda Güler",
+   "name_ar": "أردا غولر",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/26/Derbide_Fenerbah%C3%A7e_Yedek_Oyuncu_Arda_G%C3%BCler_%282021-22_S%C3%BCper_Lig_-_Cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 3.0",
+   "artist": "beIN SPORTS Türkiye"
+  },
+  {
+   "name_en": "Ardon Jashari",
+   "name_ar": "أردون جاشاري",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Arkadiusz Milik",
+   "name_ar": "أركاديوش ميليك",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Lens_-_Marseille_%2803-02-2021%29_44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "Supporterhéninois"
+  },
+  {
+   "name_en": "Arnold Eba",
+   "name_ar": "ارنولد ايبا",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Aurélien Tchouaméni",
+   "name_ar": "أوريلين تشواميني",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Aurelien_Tchouameni_France_v_Senegal_16_June_2026-447_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Austin Amutu",
+   "name_ar": "أوستين أموتو",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ayden Heaven",
+   "name_ar": "آيدن هيفن",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ayden_Heaven_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 4.0",
+   "artist": "AFC Bournemouth"
+  },
+  {
+   "name_en": "Ayman Amir Abdelaziz",
+   "name_ar": "أيمن أمير عبد العزيز",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Aymen Sfaxi",
+   "name_ar": "أيمن الصفاقسي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ayyoub Bouaddi",
+   "name_ar": "أيوب بوعدي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Ayyoub_Bouaddi_Morocco_v_Norway_7_June_2026-71_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Bader Mousa",
+   "name_ar": "بدر موسى",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Bahaa Magdy",
+   "name_ar": "بهاء مجدي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Bara Sapoko Ndiaye",
+   "name_ar": "بارا سابوكو ندياي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/41/Bara_Ndiaye_France_v_Senegal_16_June_2026-229_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Barakat Haggag",
+   "name_ar": "بركات حجاج",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Basem Ali",
+   "name_ar": "باسم علي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Benjamin Pavard",
+   "name_ar": "بنجامين بافار",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Benjamin_Pavard_20180709.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 3.0",
+   "artist": "Кирилл Венедиктов"
+  },
+  {
+   "name_en": "Benjamin Šeško",
+   "name_ar": "بينجامين سيسكو",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e9/FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_%282023-05-28%29_38_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Werner100359"
+  },
+  {
+   "name_en": "Bernardo Silva",
+   "name_ar": "برناردو سيلفا",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Bernardo_Silva_Croatia_v_Portugal_2_July_2026-238.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Bradley Barcola",
+   "name_ar": "برادلي باركولا",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Brahim Díaz",
+   "name_ar": "إبراهيم دياز",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/90/Brahim_Diaz_Morocco_v_Norway_7_June_2026-36_%28cropped_3-4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Brian Fariñas",
+   "name_ar": "بريان فاريناس",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Bruno Fernandes",
+   "name_ar": "برونو فيرنانديز",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Bruno_Fernandes_USMNT_v_Portugal_Mar_31_2026-27_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Bruno Guimarães",
+   "name_ar": "برونو غيمارايش",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/70/Bruno_Guimaraes_Brazil_V_Morocco_13_June_2026-78_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Bryan Mbeumo",
+   "name_ar": "بريان مبويمو",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/78/Bryan_Mbeumo_00-02-31.18.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 3.0",
+   "artist": "AFC Bournemouth"
+  },
+  {
+   "name_en": "Bukayo Saka",
+   "name_ar": "بوكايو ساكا",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Bukayo_Saka_England_v_Ghana_23_June_2026-057_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Calvin Ramsay",
+   "name_ar": "كالفين رامزي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Carlo Pinsoglio",
+   "name_ar": "كارلو بنسوليو",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Carlos Baleba",
+   "name_ar": "كارلوس باليبا",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Carlos Espí",
+   "name_ar": "كارلوس إسبي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Chico Banza",
+   "name_ar": "شيكو بانزا",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Christian Pulisic",
+   "name_ar": "كريستيان بوليسيك",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/71/Christian_Pulisic_USMNT_v_Belgium_Mar_28_2026-73_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Christos Tzolis",
+   "name_ar": "كريستوس تزوليس",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Sweden_-_Greece22_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Mikael Hervestad"
+  },
+  {
+   "name_en": "Claudio Echeverri",
+   "name_ar": "كلاوديو إتشيفيري",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Claudio_Echeverri_in_2017_vs_Juventus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 3.0",
+   "artist": "Venice Champions Trophy 2017"
+  },
+  {
+   "name_en": "Cody Gakpo",
+   "name_ar": "كودي خاكبو",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/15/Cody_Gakpo_Liverpool_FC_20261103_%281%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "User:Zafer"
+  },
+  {
+   "name_en": "Conor Bradley",
+   "name_ar": "كونور برادلي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Conor_Bradley_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 4.0",
+   "artist": "Biser Todorov"
+  },
+  {
+   "name_en": "Cristhian Mosquera",
+   "name_ar": "كريستيان موسكيرا",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/53/2_Cristhian_Mosquera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Chensiyuan"
+  },
+  {
+   "name_en": "Dani Olmo",
+   "name_ar": "داني أولمو",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/8/83/Dani_Olmo_France_v_Spain_7.24.26-176_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Daniele Rugani",
+   "name_ar": "دانييلي روغاني",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Norway_Italy_-_June_2025_A_27_%28Daniele_Rugani%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 4.0",
+   "artist": "MichaelEmilio"
+  },
+  {
+   "name_en": "David Raya",
+   "name_ar": "دافيد رايا",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/8/8a/David_Raya_Argentina_v_Spain_19_July_2026-003_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "David Simukonda",
+   "name_ar": "ديفيد سيموكوندا",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Dayot Upamecano",
+   "name_ar": "دايوت أوباميكانو",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Dayot_Upamecano_France_v_Senegal_16_June_2026-402_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Dean Huijsen",
+   "name_ar": "دين هاوسن",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Dean_Huijsen_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 3.0",
+   "artist": "AFC Bournemouth"
+  },
+  {
+   "name_en": "Declan Rice",
+   "name_ar": "ديكلان رايس",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Declan_Rice_England_v_Ghana_23_June_2026-150.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Dejan Meleg",
+   "name_ar": "ديان ميليج",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Denzel Dumfries",
+   "name_ar": "دنزل دومفريس",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Edison_ndreca_inter_egnati_%28cropped_Denzel_Dumfries%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Erjonallaraj"
+  },
+  {
+   "name_en": "Diego Moreira",
+   "name_ar": "دييغو موريرا",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Diego_Moreira_Belgium_v_USA_6_July_2026-157.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Diogo Dalot",
+   "name_ar": "ديوغو دالوت",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Diogo_Dalot_USMNT_v_Portugal_Mar_31_2026-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Djed Spence",
+   "name_ar": "جد سبينس",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Djed_Spence_England_v_Ghana_23_June_2026-022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Dominik Livaković",
+   "name_ar": "دومينيك ليفاكوفيتش",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Dominik_Livakovic_Croatia_v_Portugal_2_July_2026-063.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Dominik Szoboszlai",
+   "name_ar": "دومينيك سوبوسلاي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/52/Dominik_Szoboszlai_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "Timmy96"
+  },
+  {
+   "name_en": "Douglas Luiz",
+   "name_ar": "دوجلاس لويز سواريس",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Douglas_Luiz_April_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "MintyGel"
+  },
+  {
+   "name_en": "Dro Fernández",
+   "name_ar": "درو فرنانديز",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Désiré Doué",
+   "name_ar": "ديزيري دوي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Desire_Doue_France_v_Norway_26_June_26-032.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Eberechi Eze",
+   "name_ar": "إيبيريتشي إيزي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Eberechi_Eze_England_v_Ghana_23_June_2026-039.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Edon Zhegrova",
+   "name_ar": "إيدون زيغروفا",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Zhegrova_asselosc_2425_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "Paté kroute"
+  },
+  {
+   "name_en": "Eduardo Camavinga",
+   "name_ar": "إدواردو كامافينغا",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/05/Ofrenda_de_la_Liga_y_la_Champions-13-L.Mill%C3%A1n_%2852109790215%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 2.0",
+   "artist": "Fotografías Archimadrid.es"
+  },
+  {
+   "name_en": "El Hany Soliman",
+   "name_ar": "الهاني سليمان",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "El Mahdy Soliman",
+   "name_ar": "مهدي سليمان",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "El Sayed Osama",
+   "name_ar": "السيد أسامة",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "El Sayed Salem",
+   "name_ar": "السيد سالم",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Elliot Anderson",
+   "name_ar": "إليوت أندرسون",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/52/Elliot_Anderson_England_v_Ghana_23_June_2026-059_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Elyes Jelassi",
+   "name_ar": "إلياس الجلاصي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/be/Ely%C3%A8s_Jlassi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bahbouhe"
+  },
+  {
+   "name_en": "Emad El Sayed",
+   "name_ar": "عماد السيد",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Emam Ashour",
+   "name_ar": "إمام عاشور",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/8/82/Emam_Ashour_Argentina_v_Egypt_7_July_2026-099.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Endrick",
+   "name_ar": "إندريك",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Team_Brazil_at_2026_FIFA_World_Cup_by_YantsImages_%28Endrick%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "YantsImages"
+  },
+  {
+   "name_en": "Enzo Fernández",
+   "name_ar": "إينزو فرنانديز",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/10/Enzo_Fernandez_Argentina_v_Spain_19_July_2026-050_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Eric Traoré",
+   "name_ar": "إيريك تراوري",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Erling Haaland",
+   "name_ar": "إيرلينغ هالاند",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Erling_Braut_Haaland_Norway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 4.0",
+   "artist": "Jahrenvisuals"
+  },
+  {
+   "name_en": "Essam Tharwat",
+   "name_ar": "عصام ثروت",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ethan Nwaneri",
+   "name_ar": "إيثان نوانيري",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Ethan_Nwaneri.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 3.0",
+   "artist": "WorldWide1z"
+  },
+  {
+   "name_en": "Ewerton Paixao Da Silva",
+   "name_ar": "إيفرتون دا سيلفا",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Eyad El Askalany",
+   "name_ar": "إياد العسقلاني",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ezri Konsa",
+   "name_ar": "إزري كونسا",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Ezri_Konsa_England_v_Panama_27_June_26-259_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Fabián Ruiz",
+   "name_ar": "فابيان رويز",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Fady Farid",
+   "name_ar": "فادي فريد",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Fady Nagah",
+   "name_ar": "فادي نجاح",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Fagrie Lakay",
+   "name_ar": "فاجري لاكاي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Fakhreddine Ben Youssef",
+   "name_ar": "فخر الدين بن يوسف",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Fares Hatem",
+   "name_ar": "فارس حاتم",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Farid Shawky",
+   "name_ar": "فريد شوقي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Federico Chiesa",
+   "name_ar": "فيديريكو كييزا",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Federico Dimarco",
+   "name_ar": "فيديريكو ديماركو",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Federico Gatti",
+   "name_ar": "فيديريكو غاتي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Federico Valverde",
+   "name_ar": "فيديريكو فالفيردي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ferland Mendy",
+   "name_ar": "فيرلاند ميندي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Fermín López",
+   "name_ar": "فيرمين لوبيز",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ferran Torres",
+   "name_ar": "فيران توريس",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Fikayo Tomori",
+   "name_ar": "فيكايو توموري",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Fiston Mayele",
+   "name_ar": "فيستون كالالا مايلي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Florian Wirtz",
+   "name_ar": "فلوريان فيرتز",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Francisco Conceição",
+   "name_ar": "فرانسيسكو كونسيساو",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Franck Boli",
+   "name_ar": "فرانك بولي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Freddie Woodman",
+   "name_ar": "فريدري ودمان",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Frenkie de Jong",
+   "name_ar": "فرينكي دي يونغ",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Gabriel Jesus",
+   "name_ar": "غابرييل جيسوس",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Gabriel Magalhães",
+   "name_ar": "غابرييل ماغالهايس",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Gerónimo Rulli",
+   "name_ar": "جيرونيمو رولي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Geronimo_Rulli_Argentina_v_Spain_19_July_2026-267_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Ghanam Mohamed",
+   "name_ar": "غنام محمد",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Gianluigi Donnarumma",
+   "name_ar": "جانلويجي دوناروما",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Norway_Italy_-_June_2025_A_17_%28Gianluigi_Donnarumma%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 4.0",
+   "artist": "MichaelEmilio"
+  },
+  {
+   "name_en": "Giorgi Mamardashvili",
+   "name_ar": "جيورجي مامارداشفيلي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Liverpool_Players_04012026_%285%29_-_Mamardashvili.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "Timmy96"
+  },
+  {
+   "name_en": "Giovanni Leoni",
+   "name_ar": "جيوفاني ليوني",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Presidente_Leone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "Attribution",
+   "artist": "Unknown authorUnknown author"
+  },
+  {
+   "name_en": "Gonçalo Ramos",
+   "name_ar": "غونسالو راموس",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Greisha",
+   "name_ar": "محمد جريشة",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Guglielmo Vicario",
+   "name_ar": "غولييلمو فيكاريو",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Hadji Barry",
+   "name_ar": "حاجي باري",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Hady Reyad",
+   "name_ar": "هادي رياض",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Hafiz Ibrahim",
+   "name_ar": "حافظ إبراهيم",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/29/Hafez_Ibrahim.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author"
+  },
+  {
+   "name_en": "Haissem Hassan",
+   "name_ar": "هيثم حسن",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Hakan Çalhanoğlu",
+   "name_ar": "خاقان جال خان أوغلي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d7/AUT_vs._TUR_2016-03-29_%28342%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 3.0",
+   "artist": "Steindy (talk) 10:15, 11 April 2016 (UTC)"
+  },
+  {
+   "name_en": "Hamdi Marcelo",
+   "name_ar": "حمدي المتولي مارسيلو",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Hamdy Alaa",
+   "name_ar": "حمدي علاء",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Hamdy Fathy",
+   "name_ar": "حمدي فتحي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/57/Hamdy_Fathy_Argentina_v_Egypt_7_July_2026-220.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Hamed Mohamed Mahmoud Hamdan",
+   "name_ar": "حامد حمدان",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Hamza Abdelkarim",
+   "name_ar": "حمزة عبد الكريم",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/13/Hamza_Abdelkarim_Argentina_v_Egypt_7_July_2026-005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Hamza Alaa",
+   "name_ar": "حمزة علاء",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Egypt_vs._Morocco_2024_Summer_Olympics_men%27s_association_football_02_%28cropped3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "MFonzatti"
+  },
+  {
+   "name_en": "Harry Amass",
+   "name_ar": "هاري أماس",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Harry Kane",
+   "name_ar": "هاري كين",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Harry Maguire",
+   "name_ar": "هاري ماغواير",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Harvey Elliott",
+   "name_ar": "هارفي إليوت",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Hasan Tarek",
+   "name_ar": "حسن طارق",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Hazem Abosena",
+   "name_ar": "حازم ابو سنة",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Hazem Gamal",
+   "name_ar": "حازم جمال",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Henrikh Mkhitaryan",
+   "name_ar": "هنريخ مخيتاريان",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Himid Mao",
+   "name_ar": "حميد ماو",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Hossam Abdelmaguid",
+   "name_ar": "حسام عبد المجيد",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Hossam Arafat",
+   "name_ar": "حسام عرفات",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Hossam Ashraf",
+   "name_ar": "حسام أشرف",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Hossam Greisha",
+   "name_ar": "حسام جريشة",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Hossam Hassan",
+   "name_ar": "حسام حسن",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Hossam_Hassan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 3.0",
+   "artist": "Al AHLY TV"
+  },
+  {
+   "name_en": "Hugo Ekitike",
+   "name_ar": "هيغو إيكيتيكي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Hussein El Sayed",
+   "name_ar": "حسين السيد",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Hussein El Shahat",
+   "name_ar": "حسين الشحات",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c6/El_Shahat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 4.0",
+   "artist": "Mokhtar JR"
+  },
+  {
+   "name_en": "Ibrahim Adel",
+   "name_ar": "إبراهيم عادل",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/32/Ibrahim_Adel_Argentina_v_Egypt_7_July_2026-019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Ibrahim El Bahnasi",
+   "name_ar": "إبراهيم البهنسي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ibrahim Hassan",
+   "name_ar": "إبراهيم حسن",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ibrahim Salah",
+   "name_ar": "إبراهيم صلاح",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ibrahim Samy",
+   "name_ar": "إبراهيم سامي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ibrahima Konaté",
+   "name_ar": "إبراهيما كوناتي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Ibrahima_Konate_France_v_Senegal_16_June_2026-516_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Ibrahima Koné",
+   "name_ar": "إبراهيما كونيه",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Iliman Ndiaye",
+   "name_ar": "إليمان ندياي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Iliman_Ndiaye_France_v_Senegal_16_June_2026-243.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Illan Meslier",
+   "name_ar": "إيلان ميلييه",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/20/Illan_Meslier_13092025_%2810%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "Timmy96"
+  },
+  {
+   "name_en": "Illia Zabarnyi",
+   "name_ar": "إيليا زابارني",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Illya_Zabarnyi_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 3.0",
+   "artist": "AFC Bournemouth"
+  },
+  {
+   "name_en": "Islam Abou Salima",
+   "name_ar": "إسلام أبو سليمة",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Islam Gaber",
+   "name_ar": "إسلام جابر",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Islam Halima",
+   "name_ar": "إسلام حليمة",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Islam Issa",
+   "name_ar": "إسلام عيسى",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/da/Eslam_Eissa_20170114.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "Wenflou"
+  },
+  {
+   "name_en": "Islam Mohareb",
+   "name_ar": "إسلام محارب",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Islam Reisha",
+   "name_ar": "اسلام ريشا",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Islam Roshdi",
+   "name_ar": "إسلام رشدي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Islam Tarek",
+   "name_ar": "إسلام طارق",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ismael Saibari",
+   "name_ar": "إسماعيل صيباري",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/46/Ismael_Saibari_Brazil_V_Morocco_13_June_2026-152.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Ismail Ashraf",
+   "name_ar": "إسماعيل أشرف",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ismaïl Ouro-Agoro",
+   "name_ar": "إسماعيل أورو أجورو",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ivan Provedel",
+   "name_ar": "إيفان بروفيديل",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Jack Grealish",
+   "name_ar": "جاك غريليش",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a4/ManCity20240722-017_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Hameltion"
+  },
+  {
+   "name_en": "Jamal Musiala",
+   "name_ar": "جمال موسيالا",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/44/Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Jeremie Frimpong",
+   "name_ar": "جيريمي فريمبونغ",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Jeremie_Frimpong_04012026_%283%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "Timmy96"
+  },
+  {
+   "name_en": "Jesse Bisiwu",
+   "name_ar": "جيسي بيسيوو",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Jhon Lucumí",
+   "name_ar": "جون لوكومي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Jhon_Lucum%C3%AD_September_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Werner100359"
+  },
+  {
+   "name_en": "Joan Garcia",
+   "name_ar": "جوان غارسيا",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b0/P20260719DT-1994_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "Public domain",
+   "artist": "The White House"
+  },
+  {
+   "name_en": "Joe Gomez",
+   "name_ar": "جو غوميز",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "John Okoye Ebuka",
+   "name_ar": "جون أوكويي إيبوكا",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "John Stones",
+   "name_ar": "جون ستونز",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/76/John_Stones_England_v_Ghana_23_June_2026-038.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Jonas Urbig",
+   "name_ar": "يوناس أوربيغ",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Jonathan Ngwem",
+   "name_ar": "جوناثان نغويم",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Jonathan Tah",
+   "name_ar": "يوناتان تاه",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Josep Martínez",
+   "name_ar": "جوسيب مارتينيز",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/8/84/Josep_Martinez_in_Wembley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Byxelized"
+  },
+  {
+   "name_en": "Joshua Kimmich",
+   "name_ar": "يوزوا كيميش",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Joshua Zirkzee",
+   "name_ar": "جوشوا زيركزي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Joshua_Zirkzee_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Sven Mandel"
+  },
+  {
+   "name_en": "Josip Stanišić",
+   "name_ar": "جوسيب ستانيشيتش",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/8/84/Josip_Stanisic_Croatia_v_Portugal_2_July_2026-022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "João Cancelo",
+   "name_ar": "جواو كانسيلو",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/90/Joao_Cancelo_Croatia_v_Portugal_2_July_2026-220.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "João Neves",
+   "name_ar": "جواو نيفيز",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Joao_Neves_Croatia_v_Portugal_2_July_2026-102_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Joško Gvardiol",
+   "name_ar": "يوشكو غفارديول",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Jude Bellingham",
+   "name_ar": "جود بيلينغهام",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/23/Jude_Bellingham_England_v_Ghana_23_June_2026-061_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Jules Koundé",
+   "name_ar": "جول كوندي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Jules_Kounde_France_v_Senegal_16_June_2026-449_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Junior Ajayi",
+   "name_ar": "جونيور أجاي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/15/Ajayi_JR_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 3.0",
+   "artist": "Telecom Egypt"
+  },
+  {
+   "name_en": "Jurriën Timber",
+   "name_ar": "جوراين تيمبير",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/9f/JURRIEN_TIMBER.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 2.0",
+   "artist": "Carlo Bruil Fotografie"
+  },
+  {
+   "name_en": "Jérémie Boga",
+   "name_ar": "جيريمي بوجا",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/45/Entrainement_SRFC_Dinan_20150902_-_J%C3%A9r%C3%A9mie_Boga_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "S. Plaine"
+  },
+  {
+   "name_en": "Jérémy Doku",
+   "name_ar": "جيريمي دوكو",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/06/J%C3%A9r%C3%A9my_Doku_USMNT_v_Belgium_Mar_28_2026-27_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Jérémy Jacquet",
+   "name_ar": "جيريمي جاكيه",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Jacquet_asse_srfc_2425.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "Paté kroute"
+  },
+  {
+   "name_en": "Kai Havertz",
+   "name_ar": "كاي هافيرتس",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/76/Kai_Havertz_Ecuador_v_Germany_25_June_2026-118.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Kalvin Phillips",
+   "name_ar": "كالفين فيليبس",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Kamal Aboul-Fetouh",
+   "name_ar": "كمال ابو الفتوح",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Kamel Kaboria",
+   "name_ar": "كامل كابوريا",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Kamil Grabara",
+   "name_ar": "كاميل غرابارا",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Kamil_Grabara_FC_K%C3%B8benhavn_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Thomas Dahlstrøm Nielsen"
+  },
+  {
+   "name_en": "Karim Adeyemi",
+   "name_ar": "كريم أديمي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/da/FC_Salzburg_gegen_FC_Bayern_M%C3%BCnchen_%28Championsleague_Achtelfinale_Hinspiel_16._Februar_2022%29_63.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Werner100359"
+  },
+  {
+   "name_en": "Karim Bambo",
+   "name_ar": "كريم بامبو",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a0/%D9%83%D8%B1%D9%8A%D9%85-%D8%A8%D8%A7%D9%85%D8%A8%D9%88.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "El-Ahly.com"
+  },
+  {
+   "name_en": "Karim El Debes",
+   "name_ar": "كريم الدبيس",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Egypt_vs._Morocco_2024_Summer_Olympics_men%27s_association_football_02_%28cropped5%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "MFonzatti"
+  },
+  {
+   "name_en": "Karim El Deeb",
+   "name_ar": "كريم الديب",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Karim El Eraki",
+   "name_ar": "كريم العراقي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Karim_al-Iraqi%2C_Fujairah_TV_-_May_13%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 3.0",
+   "artist": "Fujairah TV - تلفزيون الفجيرة"
+  },
+  {
+   "name_en": "Karim Emad",
+   "name_ar": "كريم عماد",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Karim Fouad",
+   "name_ar": "كريم فؤاد",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Karim_Fouad_28.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 4.0",
+   "artist": "Mohammad Amin Ansari"
+  },
+  {
+   "name_en": "Karim Hafez",
+   "name_ar": "كريم حافظ",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Karim_Hafez_Argentina_v_Egypt_7_July_2026-203.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Karim Tarek",
+   "name_ar": "كريم طارق",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Karim Walid",
+   "name_ar": "كريم نيدفيد",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Karl Darlow",
+   "name_ar": "كارل دارلو",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Kenan Yıldız",
+   "name_ar": "كنان يلدز",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Kenan_Y%C4%B1ld%C4%B1z_in_the_international_match_%28March_2025%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "Attribution",
+   "artist": "Original:  mlsz.hu – the official website of the Hungarian Football Federation / Derivative work:  Danyele"
+  },
+  {
+   "name_en": "Kepa Arrizabalaga",
+   "name_ar": "كيبا أريزابالاغا",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/8/89/Kepa_Arrizabalaga_2021_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 3.0",
+   "artist": "Vyacheslav Evdokimov"
+  },
+  {
+   "name_en": "Kerim Alajbegović",
+   "name_ar": "كريم ألايبغوفيتش",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/61/Jahresbeginnfeier_FC_RB_Salzburg_%282026-01-25_RB_Arena%29_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Werner100359"
+  },
+  {
+   "name_en": "Khaled Abdelaal",
+   "name_ar": "خالد عبد العال",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Khaled Abdelfattah",
+   "name_ar": "خالد عبد الفتاح",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/8/80/Khaled_Abdel_Fatah_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "Mokhtar JR"
+  },
+  {
+   "name_en": "Khaled Aboziada",
+   "name_ar": "خالد أبو زيادة",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Khaled El Ghandour",
+   "name_ar": "خالد متولي الغندور",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Khaled Kamar",
+   "name_ar": "خالد قمر",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Khaled Mosaad",
+   "name_ar": "خالد مسعد",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Khaled Reda",
+   "name_ar": "خالد رضا",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Khaled Sobhi",
+   "name_ar": "خالد صبحي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Khaled Stouhi",
+   "name_ar": "خالد سطوحي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Khaled Waleed",
+   "name_ar": "خالد وليد",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Khvicha Kvaratskhelia",
+   "name_ar": "خفيتشا كفاراتسخيليا",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Kvaratskhelia_asse_psg_2425.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "Paté kroute"
+  },
+  {
+   "name_en": "Khéphren Thuram",
+   "name_ar": "كيفرين تورام",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Lens_-_Nice_%2823-01-2021%29_36_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "Supporterhéninois"
+  },
+  {
+   "name_en": "Kobbie Mainoo",
+   "name_ar": "كوبي ماينو",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Kobbie_Mainoo_England_v_Panama_27_June_26-052.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Koni De Winter",
+   "name_ar": "كوني دي وينتر",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/36/Koni_De_Winter_USMNT_v_Belgium_Mar_28_2026-36_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Konrad Laimer",
+   "name_ar": "كونراد لايمر",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2137_by_Stepro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Steffen Prößdorf"
+  },
+  {
+   "name_en": "Kostas Tsimikas",
+   "name_ar": "كوستاس تسيميكاس",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7f/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2184_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Steffen Prößdorf"
+  },
+  {
+   "name_en": "Kylian Mbappé",
+   "name_ar": "كيليان مبابي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/95/Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Lamine Yamal",
+   "name_ar": "لامين جمال",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/13/Lamine_Yamal_France_v_Spain_7.24.26-142.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Lautaro Martínez",
+   "name_ar": "لاوتارو مارتينيز",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Lautaro_Martinez_Argentina_v_Spain_19_July_2026-049_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Lennart Karl",
+   "name_ar": "لينارت كارل",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Leny Yoro",
+   "name_ar": "ليني يورو",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a2/RC_Lens_-_Lille_OSC_%2808-10-2023%29_12_%28cropped1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "Supporterhéninois"
+  },
+  {
+   "name_en": "Lisandro Martínez",
+   "name_ar": "ليساندرو مارتينيز",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Lisandro_Martinez_Argentina_v_Egypt_7_July_2026-343_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Lloyd Kelly",
+   "name_ar": "لويد كيلي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/46/Lloyd_Kelly_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 3.0",
+   "artist": "AFC Bournemouth"
+  },
+  {
+   "name_en": "Louay Wael",
+   "name_ar": "لؤي وائل",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Lucas Beraldo",
+   "name_ar": "لوكاس بيرالدو",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Beraldo_asse_psg_2425.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "Paté kroute"
+  },
+  {
+   "name_en": "Lucas Chevalier",
+   "name_ar": "لوكاس شوفالييه",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/01/Lucas_Chevalier_ASSE_losc_2425.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "Paté kroute"
+  },
+  {
+   "name_en": "Lucas Digne",
+   "name_ar": "لوكا دين",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/21/Lucas_Digne_France_v_Norway_26_June_26-043.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Lucas Hernandez",
+   "name_ar": "لوكاس هيرنانديز",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/27/Lucas_Hernandez_France_v_Senegal_16_June_2026-281.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Luis Hinestroza",
+   "name_ar": "لويس هينستروزا",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Luka Modrić",
+   "name_ar": "لوكا مودريتش",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/8/80/Luka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Luke Shaw",
+   "name_ar": "لوك شاو",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Luke_Shaw%2C_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 4.0",
+   "artist": "Bennyglo"
+  },
+  {
+   "name_en": "Maata Magassa",
+   "name_ar": "ماتا ماجاسا",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mabululu",
+   "name_ar": "مابولولو",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Maged Hany",
+   "name_ar": "ماجد هاني",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Maghnes Akliouche",
+   "name_ar": "ماغنيس أكليوش",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Maghnes_Akliouche_France_v_Senegal_16_June_2026-512.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Mahdy Soliman",
+   "name_ar": "مهدي سليمان",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mahmoud Abdel Aati",
+   "name_ar": "محمود عبد العاطي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mahmoud Abdel Aziz",
+   "name_ar": "محمود عبد العزيز",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Mahmoud_Abdel_Aziz_%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D8%B1_%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Essam Azouz"
+  },
+  {
+   "name_en": "Mahmoud Abdelaziz",
+   "name_ar": "محمود عبد العزيز",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Mahmoud_Abdel_Aziz_%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D8%B1_%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Essam Azouz"
+  },
+  {
+   "name_en": "Mahmoud Abou El Saoud",
+   "name_ar": "محمود أبو السعود",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mahmoud Adel",
+   "name_ar": "محمود عادل",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mahmoud Al Sayed",
+   "name_ar": "محمود السيد",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mahmoud Alaa",
+   "name_ar": "محمود علاء",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b8/%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D8%B9%D9%84%D8%A7%D8%A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 3.0",
+   "artist": "Sentago Ahmed Mostafa"
+  },
+  {
+   "name_en": "Mahmoud Bentayg",
+   "name_ar": "محمود بنتايك",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mahmoud Diasty",
+   "name_ar": "محمود دياسطي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mahmoud El Badry",
+   "name_ar": "محمود البدري",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mahmoud El Shenawy",
+   "name_ar": "محمود الشناوي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mahmoud El Zanfaly",
+   "name_ar": "محمود الزنفلي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mahmoud El-Wensh",
+   "name_ar": "محمود حمدي الونش",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f8/%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D8%AD%D9%85%D8%AF%D9%8A_%D8%A7%D9%84%D9%88%D9%86%D8%B4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "crop: HazemGMoriginal: Fabrice.NGON"
+  },
+  {
+   "name_en": "Mahmoud Emad",
+   "name_ar": "محمود عماد",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mahmoud Gad",
+   "name_ar": "محمود جاد",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mahmoud Gehad",
+   "name_ar": "محمود جهاد",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mahmoud Genish",
+   "name_ar": "محمود جنش",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/8/84/Genesh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 3.0",
+   "artist": "ZamalekOn"
+  },
+  {
+   "name_en": "Mahmoud Hamdy",
+   "name_ar": "محمود الونش",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mahmoud Hassouna",
+   "name_ar": "محمود حسونة",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mahmoud Hersha",
+   "name_ar": "محمد حرشة",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mahmoud Kaoud",
+   "name_ar": "محمود قاعود",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mahmoud Mamdouh",
+   "name_ar": "محمود ممدوح",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mahmoud Marei",
+   "name_ar": "محمود مرعي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mahmoud Okal",
+   "name_ar": "محمود علي عوكل",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mahmoud Ouka",
+   "name_ar": "محمود اوكا",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mahmoud Rizk",
+   "name_ar": "محمود رزق",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mahmoud Saber",
+   "name_ar": "محمود صابر",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Mahmoud_Saber_Argentina_v_Egypt_7_July_2026-013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Mahmoud Salah",
+   "name_ar": "محمود صلاح",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mahmoud Shabana",
+   "name_ar": "محمود شبانة",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mahmoud Tobah",
+   "name_ar": "محمود توبة",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mahmoud Wahid",
+   "name_ar": "محمود وحيد",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mahmoud Zalaka",
+   "name_ar": "محمود عبد الحفيظ زلاكة",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Malek Baayou",
+   "name_ar": "مالك بعيو",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Malek_Baayou_in_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Mokhtar Hmima"
+  },
+  {
+   "name_en": "Mamadou Bah",
+   "name_ar": "سولاهانا مامادو باه",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mamadou Niass",
+   "name_ar": "مامادو نديوكو نياس",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Manuel Akanji",
+   "name_ar": "مانويل أكانجي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b3/2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2792_%28Manuel_Akanji%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Steffen Prößdorf"
+  },
+  {
+   "name_en": "Manuel Locatelli",
+   "name_ar": "مانويل لوكاتيلي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7d/FC_Zenit_Saint_Petersburg_vs._Juventus%2C_20_October_2021_34_%28Manuel_Locatelli%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 3.0",
+   "artist": "Kirill Venediktov"
+  },
+  {
+   "name_en": "Manuel Neuer",
+   "name_ar": "مانويل نوير",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Marc Bernal",
+   "name_ar": "مارك بيرنال",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Marc_Bernal_%282025%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 3.0",
+   "artist": "Unknown authorUnknown author"
+  },
+  {
+   "name_en": "Marc Cucurella",
+   "name_ar": "مارك كوكورييا",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Marc_Cucurella_Argentina_v_Spain_19_July_2026-064_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Marc Guéhi",
+   "name_ar": "مارك غيهي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Marc_Guehi_England_v_Panama_27_June_26-182.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Marcus Bettinelli",
+   "name_ar": "ماركوس بتينلي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Marcus_Bettinelli_12-04-2014_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 3.0",
+   "artist": "Mattythewhite"
+  },
+  {
+   "name_en": "Marcus Rashford",
+   "name_ar": "ماركوس راشفورد",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/54/Marcus_Rashford_England_v_Ghana_23_June_2026-073.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Marcus Thuram",
+   "name_ar": "ماركوس تورام",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Marcus_Thuram_France_v_Senegal_16_June_2026-261_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Mario Gila",
+   "name_ar": "ماريو غيلا",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/77/Mario_Ghella.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "Public domain",
+   "artist": ""
+  },
+  {
+   "name_en": "Marouane Sahraoui",
+   "name_ar": "مروان الصحراوي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Marquinhos",
+   "name_ar": "ماركينيوس",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Marquinhos_Brazil_V_Morocco_13_June_2026-153_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Martin Ødegaard",
+   "name_ar": "مارتين أوديغارد",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/13/Martin_Odegaard_France_v_Norway_26_June_26-014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Martín Zubimendi",
+   "name_ar": "مارتن زوبيميندي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Martin_Zubimendi_Argentina_v_Spain_19_July_2026-012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Marwan Attia",
+   "name_ar": "مروان عطية",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/69/Marwan_Attia_Argentina_v_Egypt_7_July_2026-247.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Marwan Dawoud",
+   "name_ar": "مروان داود",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Marwan Hamdy",
+   "name_ar": "مروان حمدي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Marwan Mohsen",
+   "name_ar": "مروان محسن",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/04/Marwan_Mohsen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 3.0",
+   "artist": "Кирилл Венедиктов"
+  },
+  {
+   "name_en": "Mason Mount",
+   "name_ar": "ماسون ماونت",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/90/Mason_Mount_-_2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Voltmetro"
+  },
+  {
+   "name_en": "Mateo Kovačić",
+   "name_ar": "ماتيو كوفاتشيتش",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/98/Mateo_Kovacic_Croatia_v_Portugal_2_July_2026-132.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Matheus Cunha",
+   "name_ar": "ماتيوس كونيا",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/31/Matheus_Cunha_Brazil_V_Morocco_13_June_2026-178_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Matheus Nunes",
+   "name_ar": "ماتيوس نونيز",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Matheus_Nunes_USMNT_v_Portugal_Mar_31_2026-21_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Matteo Gabbia",
+   "name_ar": "ماتيو غابيا",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/72/Matteo_Gabbia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "SonoGrazy"
+  },
+  {
+   "name_en": "Matthijs de Ligt",
+   "name_ar": "ماتيس دي ليخت",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c9/2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_Matthijs_de_Ligt_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Derivative work:  MajorPrince"
+  },
+  {
+   "name_en": "Matvey Safonov",
+   "name_ar": "ماتفي سافونوف",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Safonov_asse_psg_2425.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "Paté kroute"
+  },
+  {
+   "name_en": "Mazen Osama",
+   "name_ar": "مازن اسامة",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Michael Olise",
+   "name_ar": "مايكل أوليسه",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/04/Michael_Olise_France_v_Senegal_16_June_2026-307_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Mido Gaber",
+   "name_ar": "ميدو جابر",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mido Mostafa",
+   "name_ar": "مصطفى ميدو",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mika Godts",
+   "name_ar": "ميكا غوتس",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mike Maignan",
+   "name_ar": "مايك مينيان",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Mike_Maignan_France_v_Norway_26_June_26-132_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Mikel Merino",
+   "name_ar": "ميكل ميرينو",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Milad Termanini",
+   "name_ar": "ميلاد ترمانيني",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Milos Kerkez",
+   "name_ar": "ميلوس كيركيز",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Moamen Mahmoud",
+   "name_ar": "مؤمن محمود",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Moamen Sherif",
+   "name_ar": "مؤمن شريف",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Moaz El Henawy",
+   "name_ar": "معاذ الحناوي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Moaz Ibrahim",
+   "name_ar": "معاذ إبراهيم",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mody Shalata",
+   "name_ar": "مودي شلاطة",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohab Samy",
+   "name_ar": "مهاب سامي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Abdallah El Hadad",
+   "name_ar": "محمد عبدالله",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Abdel Fatah",
+   "name_ar": "محمد عبد الفتاح",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Abdel Monsef",
+   "name_ar": "محمد عبد المنصف",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Abdel Razek",
+   "name_ar": "محمد بازوكا",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Abdelaati",
+   "name_ar": "محمد عبد العاطي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Anti-armor_soldiers-_Mohammed_Abdel-Atty_%26_Ibrahim_Abdel-Aal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author"
+  },
+  {
+   "name_en": "Mohamed Abdelmonem",
+   "name_ar": "محمد عبد المنعم",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Abdelrahim",
+   "name_ar": "محمد عبد الرحيم",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Abou Gabal",
+   "name_ar": "محمد أبو جبل",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/42/Gabaski.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Fabrice.NGON"
+  },
+  {
+   "name_en": "Mohamed Alaa",
+   "name_ar": "محمد علاء",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Ali Okasha",
+   "name_ar": "محمد علي عكاشة",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Antar",
+   "name_ar": "محمد عنتر",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Ashraf",
+   "name_ar": "محمد أشرف",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/03/Ashraf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Nayeemm"
+  },
+  {
+   "name_en": "Mohamed Awad",
+   "name_ar": "محمد عواد",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Awad (Egyptian footballer)",
+   "name_ar": "محمد عواد",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Bassam",
+   "name_ar": "محمد بسام",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Chibi",
+   "name_ar": "محمد الشيبي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Mohamed_Chibi_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 2.0",
+   "artist": "mustapha ennaimi from casablanca, maroc"
+  },
+  {
+   "name_en": "Mohamed Diab",
+   "name_ar": "محمد دياب",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Dodo",
+   "name_ar": "محمد دودو",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed El Gabbas",
+   "name_ar": "محمد الجباس",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed El Sayed",
+   "name_ar": "محمد السيد",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Mohammed_Al_Sayed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 2.0",
+   "artist": "Mohan"
+  },
+  {
+   "name_en": "Mohamed El Shenawy",
+   "name_ar": "محمد الشناوي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Mohamed_El_Shenawy_Argentina_v_Egypt_7_July_2026-015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Mohamed Farag",
+   "name_ar": "محمد فرج",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Farouk",
+   "name_ar": "محمد فاروق",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Fathallah",
+   "name_ar": "محمد فتح الله كماتشو",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Hamdi",
+   "name_ar": "محمد حمدي زكي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Hamdy",
+   "name_ar": "محمد حمدي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Hany",
+   "name_ar": "محمد هاني",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Mohamed_Hany_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Mohamed Helal",
+   "name_ar": "محمد هلال",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Ibrahim",
+   "name_ar": "محمد إبراهيم",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Ismail",
+   "name_ar": "محمد إسماعيل",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Khalifa",
+   "name_ar": "محمد خليفة",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Magdy",
+   "name_ar": "محمد مجدي أفشة",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Naguib",
+   "name_ar": "محمد نجيب",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/70/Mohamed_Naguib1952.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "Public domain",
+   "artist": "Ashkroft Bombai"
+  },
+  {
+   "name_en": "Mohamed Nasef",
+   "name_ar": "محمد ناصف",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Raafat",
+   "name_ar": "محمد رأفت",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Reda",
+   "name_ar": "محمد رضا بوبو",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Rizk",
+   "name_ar": "محمد رزق",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Sadek",
+   "name_ar": "محمد صادق",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/dc/General_Mohamed_Ahmed_Sadek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "Public domain",
+   "artist": "Egyptian Government"
+  },
+  {
+   "name_en": "Mohamed Salah",
+   "name_ar": "محمد صلاح",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Mohamed Salem",
+   "name_ar": "محمد سالم",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Seha",
+   "name_ar": "محمد سيحا",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Shaaban",
+   "name_ar": "محمد شعبان",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Shehata",
+   "name_ar": "محمد شحاته",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Sherif",
+   "name_ar": "محمد شريف",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Mohamed_Sherif.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 3.0",
+   "artist": "Al AHLY TV"
+  },
+  {
+   "name_en": "Mohamed Shokry",
+   "name_ar": "محمد شكري",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohamed Sobhy",
+   "name_ar": "محمد صبحي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Mohamed_Sobhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 2.0",
+   "artist": "daly3d abd"
+  },
+  {
+   "name_en": "Mohamed Zaalouk",
+   "name_ar": "محمد زعلوك",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohammed El-Gabbas",
+   "name_ar": "دودو الجباس",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohammed Saleh",
+   "name_ar": "محمد صالح",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohanad Lasheen",
+   "name_ar": "مهند لاشين",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mohanad Lashin",
+   "name_ar": "مهند لاشين",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Momen Rady",
+   "name_ar": "مؤمن راضي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Monsef Bakrar",
+   "name_ar": "منصف بقرار",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Moro Salifu",
+   "name_ar": "مورو ساليفو",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mostafa El Badry",
+   "name_ar": "مصطفى البدري",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mostafa El Zenary",
+   "name_ar": "مصطفى الزناري",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mostafa Fathi",
+   "name_ar": "مصطفى فتحي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mostafa Gamal",
+   "name_ar": "مصطفى جمال",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mostafa Hamada",
+   "name_ar": "مصطفي حمادة",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mostafa Ibrahim",
+   "name_ar": "مصطفى إبراهيم",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mostafa Kalosha",
+   "name_ar": "مصطفى كالوشا",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mostafa Mahmoud",
+   "name_ar": "مصطفى محمود",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mostafa Saad",
+   "name_ar": "مصطفى سعد ميسي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mostafa Sadafa",
+   "name_ar": "مصطفى صدفة",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mostafa Shobeir",
+   "name_ar": "مصطفى شوبير",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mostafa Soltan",
+   "name_ar": "مصطفى سلطان",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Mostafa Zico",
+   "name_ar": "مصطفى زيكو",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/54/Mostafa_Ziko_Argentina_v_Egypt_7_July_2026-100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Mostafa Ziko",
+   "name_ar": "مصطفى زيكو",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/54/Mostafa_Ziko_Argentina_v_Egypt_7_July_2026-100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Moussa Diawara",
+   "name_ar": "موسى دياوارا",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Musab Al-Battat",
+   "name_ar": "مصعب البطاط",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Myles Lewis-Skelly",
+   "name_ar": "مايلز لويس سكيلي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/70/Myles_Lewis-Skelly_2026_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Chensiyuan"
+  },
+  {
+   "name_en": "Nabil Emad",
+   "name_ar": "نبيل عماد",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Nadhir Benbouali",
+   "name_ar": "نذير بن بوعلي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Nasser Maher",
+   "name_ar": "ناصر ماهر",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Nasser Mansi",
+   "name_ar": "ناصر منسي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Nejc Gradišar",
+   "name_ar": "نيتس غراديشار",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Nick Woltemade",
+   "name_ar": "نيك فولتماده",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Nico O'Reilly",
+   "name_ar": "نيكو أوريلي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Nicolò Barella",
+   "name_ar": "نيكولو باريلا",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Noni Madueke",
+   "name_ar": "نوني مادويكي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Nour Alaa",
+   "name_ar": "نور علاء",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Nour El Sayed",
+   "name_ar": "نور السيد",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Noussair Mazraoui",
+   "name_ar": "نصير مزراوي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Oday Dabbagh",
+   "name_ar": "عدي دباغ",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Odeh Fakhoury",
+   "name_ar": "عودة الفاخوري",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Omar Abdulaziz",
+   "name_ar": "عمر عبد العزيز",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Omar El Saaiy",
+   "name_ar": "عمر الساعي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Omar El Said",
+   "name_ar": "عمر السعيد",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Omar Faraj",
+   "name_ar": "عمر فرج",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Omar Fayed",
+   "name_ar": "عمر فايد",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Omar Gaber",
+   "name_ar": "عمر جابر",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/70/Zen-Baz16_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 3.0",
+   "artist": "Вячеслав Евдокимов"
+  },
+  {
+   "name_en": "Omar Marmoush",
+   "name_ar": "عمر مرموش",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Omar Moawad",
+   "name_ar": "عمر سيد معوض",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Omar Salah",
+   "name_ar": "عمر صلاح",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Omari Hutchinson",
+   "name_ar": "أوماري هاتشينسون",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/94/Omari_Hutchinson%2C_Ipswich_Town.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "James Cracknell"
+  },
+  {
+   "name_en": "Osama Faisal",
+   "name_ar": "أسامة فيصل",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Egypt_vs._Morocco_2024_Summer_Olympics_men%27s_association_football_02_%28cropped1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "MFonzatti"
+  },
+  {
+   "name_en": "Osama Galal",
+   "name_ar": "أسامة جلال",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ousmane Dembélé",
+   "name_ar": "عثمان ديمبيلي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Ousmane_Dembele_France_v_Senegal_16_June_2026-341_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Pape Matar Sarr",
+   "name_ar": "باب ماتار سار",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Pape_Matar_Sarr_France_v_Senegal_16_June_2026-227.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Patrick Dorgu",
+   "name_ar": "باتريك دورغو",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/01/Patrick_Dorgu_Como-Lecce_30_Dec_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "Fra Casa"
+  },
+  {
+   "name_en": "Pau Cubarsí",
+   "name_ar": "باو كوبارسي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/77/Pau_Cubarsi_Argentina_v_Spain_19_July_2026-181_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Paulin Voavy",
+   "name_ar": "بولان فوافي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/22/Paulin_Voavy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Pouthoux"
+  },
+  {
+   "name_en": "Pedri",
+   "name_ar": "بيدري",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Pedri_France_v_Spain_7.24.26-245.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Pervis Estupiñán",
+   "name_ar": "بيرفس إستوبينان",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/54/Pervis_Estupinan_Cote_D%27Ivoire_v_Ecuador_14_June_2026-73.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Petar Sučić",
+   "name_ar": "بيتر سوتشيتش",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/09/Petar_Sucic_Croatia_v_Portugal_2_July_2026-190_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Phil Foden",
+   "name_ar": "فيل فودين",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Piero Hincapié",
+   "name_ar": "بييرو هينكابي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/19/Piero_Hincapie_Cote_D%27Ivoire_v_Ecuador_14_June_2026-247_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Pierre Kalulu",
+   "name_ar": "بيير كالولو",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/72/PierreKalulu2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Werner100359"
+  },
+  {
+   "name_en": "Pietro Terracciano",
+   "name_ar": "بيترو تيراكيانو",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Piotr Zieliński",
+   "name_ar": "بيوتر زيلينسكي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/df/Piotr_Zielinski_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 3.0",
+   "artist": "Екатерина Лаут"
+  },
+  {
+   "name_en": "Quentin Ndjantou",
+   "name_ar": "كوانتين ندجانتو",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Rafaat Khalil",
+   "name_ar": "رأفت خليل",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Raffaele Di Gennaro",
+   "name_ar": "رافاييل دي جينارو",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ramadan Sobhi",
+   "name_ar": "رمضان صبحي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ramy Rabia",
+   "name_ar": "رامي ربيعة",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Ramy_Rabia_Argentina_v_Egypt_7_July_2026-223.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Ramzy Khaled",
+   "name_ar": "رمزي خالد",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Randal Kolo Muani",
+   "name_ar": "راندال كولو مواني",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Randal_Kolo_Muani_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "Supporterhéninois"
+  },
+  {
+   "name_en": "Raphinha",
+   "name_ar": "رافينيا",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Raphinha_Brazil_V_Morocco_13_June_2026-133_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Rayan Aït-Nouri",
+   "name_ar": "ريان آيت نوري",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Rayan_A%C3%AFt-Nouri_playing_for_Algeria_in_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 4.0",
+   "artist": "Anneprudence"
+  },
+  {
+   "name_en": "Rayan Cherki",
+   "name_ar": "ريان شرقي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/97/Rayan_Cherki_France_v_Norway_26_June_26-114.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Razack Cissé",
+   "name_ar": "رزاق سيسيه",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Reda El-Weshi",
+   "name_ar": "رضا الويشي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Reda Salah",
+   "name_ar": "رضا صلاح",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Reda Slim",
+   "name_ar": "رضا سليم",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Reda_Slim_20220810_6_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 2.0",
+   "artist": "Astro medya  Org. Ltd. ŞTİ."
+  },
+  {
+   "name_en": "Riccardo Calafiori",
+   "name_ar": "ريكاردو كالافيوري",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e2/2024_Emirates_Cup_-_Riccardo_Calafiori_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "Timmy96"
+  },
+  {
+   "name_en": "Rico Lewis",
+   "name_ar": "ريكو لويس",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/0f/ManCity20240722-027.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Hameltion"
+  },
+  {
+   "name_en": "Rio Ngumoha",
+   "name_ar": "ريو نجوموها",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/8/89/Rio_Ngumoha_04012026_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "Timmy96"
+  },
+  {
+   "name_en": "Rodri",
+   "name_ar": "رودري",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Rodri_Argentina_v_Spain_19_July_2026-187_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Rodrygo",
+   "name_ar": "رودريغو",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/05/Rodrygo_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 2.0",
+   "artist": "Junta de Andalucía"
+  },
+  {
+   "name_en": "Ronald Araújo",
+   "name_ar": "رونالد أراوخو",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/3f/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "Werner100359"
+  },
+  {
+   "name_en": "Roony Bardghji",
+   "name_ar": "روني بردغجي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/96/Roony_Bardghji%2C_Vejle_Boldklub_-_FC_K%C3%B8benhavn%2C_29._July_2023_-_opvarmning_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Thomas Dahlstrøm Nielsen"
+  },
+  {
+   "name_en": "Ruben Loftus-Cheek",
+   "name_ar": "روبن لوفتوس-تشيك",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/98/Ruben_Loftus-Cheek_2018-06-13_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 3.0",
+   "artist": "Кирилл Венедиктов"
+  },
+  {
+   "name_en": "Rudolf Mensah",
+   "name_ar": "رودلف منساه",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ryan Gravenberch",
+   "name_ar": "ريان خرافنبيرخ",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/3e/2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3342_by_Stepro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "crop by Sepguilherme"
+  },
+  {
+   "name_en": "Rúben Dias",
+   "name_ar": "روبن دياز",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Ruben_Dias_Croatia_v_Portugal_2_July_2026-228_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Saad Samir",
+   "name_ar": "سعد سمير",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Saber El Shimi",
+   "name_ar": "صابر الشيمي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Sabri Raheel",
+   "name_ar": "صبري رحيل",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Sacha Boey",
+   "name_ar": "ساشا بوي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Lens_-_Dijon_%2821-02-2021%29_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "Supporterhéninois"
+  },
+  {
+   "name_en": "Salah Mohsen",
+   "name_ar": "صلاح محسن",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Sameh Ibrahim",
+   "name_ar": "سامح إبراهيم",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Samir Mohamed",
+   "name_ar": "سمير محمد",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Samir_Mohamed_99.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 3.0",
+   "artist": "Al Ahly TV"
+  },
+  {
+   "name_en": "Samuel Chukwueze",
+   "name_ar": "صامويل تشوكويزي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Samu_Chukwueze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 3.0",
+   "artist": "Антон Зайцев"
+  },
+  {
+   "name_en": "Saïdou Simporé",
+   "name_ar": "سعيدو سيمبوري",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Seif Gaafar",
+   "name_ar": "سيف جعفر",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Seif Oufa",
+   "name_ar": "سيف أوفا",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Seif Teka",
+   "name_ar": "سيف تقا",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/da/Entra%C3%AEnement_RC_Lens_-_2_juillet_2019_60.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "Supporterhéninois"
+  },
+  {
+   "name_en": "Seifeddine Jaziri",
+   "name_ar": "سيف الدين الجزيري",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Senne Lammens",
+   "name_ar": "سيني لامنس",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/df/Senne_Lammens_USMNT_v_Belgium_Mar_28_2026-98_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Senny Mayulu",
+   "name_ar": "سيني مايولو",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/65/Match_Football_Paris_SG_x_AS_Saint_%C3%89tienne_Stade_Parc_Princes_-_Paris_XVI_%28FR75%29_-_2025-01-12_-_65.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "SonoGrazy"
+  },
+  {
+   "name_en": "Serge Gnabry",
+   "name_ar": "سيرج غنابري",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/55/Serge_Gnabry_WC2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "حسین ظهروند"
+  },
+  {
+   "name_en": "Shady Maher",
+   "name_ar": "شادي ماهر",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Sharkia",
+   "name_ar": "محمد أحمد شرقية",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Sherif Ashraf",
+   "name_ar": "شريف أشرف",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/33/%D8%B4%D8%B1%D9%8A%D9%81_%D8%A3%D8%B4%D8%B1%D9%81.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 3.0",
+   "artist": "FilGoal"
+  },
+  {
+   "name_en": "Sherif Dabo",
+   "name_ar": "شريف دابو",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Sherif Ekramy",
+   "name_ar": "شريف إكرامي",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Sherif_Ekramy_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "Public domain",
+   "artist": "Knurftendans"
+  },
+  {
+   "name_en": "Shimelis Bekele",
+   "name_ar": "شيمليس بيكيلي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Sobhi Soliman",
+   "name_ar": "صبحي سليمان",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Soufiane Benjdida",
+   "name_ar": "سفيان بنجديدة",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Strahinja Pavlović",
+   "name_ar": "ستراهينيا بافلوفيتش",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/05/FC_Red_Bull_Salzburg_gegen_SK_Austria_Klagenfurt_%282024-03-03%29_57.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Werner100359"
+  },
+  {
+   "name_en": "Sven Ulreich",
+   "name_ar": "زفن أولرايش",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a7/2022_Sven_Ulreich_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Steffen Prößdorf"
+  },
+  {
+   "name_en": "Sverre Nypan",
+   "name_ar": "سفير نيبان",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/de/Str%C3%B8msgodset_v_Rosenborg_BK%2C_29_March_2025_%2848%29_%28Sverre_Nypan%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Ssu"
+  },
+  {
+   "name_en": "Taher Mohamed",
+   "name_ar": "طاهر محمد طاهر",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Taher_Mohamed_VS_C.F._Monterrey_in_2021_FIFA_Club_World_Cup_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 4.0",
+   "artist": "Mohammad Amin Ansari"
+  },
+  {
+   "name_en": "Tarek Alaa",
+   "name_ar": "طارق علاء",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Tarek Mohamed",
+   "name_ar": "طارق محمد",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Tarek Taha",
+   "name_ar": "طارق طه",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Tawfik Mohamed",
+   "name_ar": "توفيق محمد",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Teun Koopmeiners",
+   "name_ar": "تيون كووبميينيرز",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/61/Teun_Koopmeiners_Manchester_United_v_Atalanta_BC%2C_20_October_2021_%2812%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Ardfern"
+  },
+  {
+   "name_en": "Thiago Pitarch",
+   "name_ar": "تياغو بيتارش",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Thibaut Courtois",
+   "name_ar": "تيبو كورتوا",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Thibaut_Courtois_Belgium_v_USA_6_July_2026-076_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Tom Bischof",
+   "name_ar": "توم بيشوف",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Tom Heaton",
+   "name_ar": "توم هيتون",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Tom_Heaton_playing_for_Burnley_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Kelvin Stuttard"
+  },
+  {
+   "name_en": "Trent Alexander-Arnold",
+   "name_ar": "ترنت ألكسندر-أرنولد",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Trent_Alexander-Arnold_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 3.0",
+   "artist": "Антон Зайцев"
+  },
+  {
+   "name_en": "Trey Nyoni",
+   "name_ar": "تري نيوني",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Trey_Nyoni_04012026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC0",
+   "artist": "Timmy96"
+  },
+  {
+   "name_en": "Tyler Fletcher",
+   "name_ar": "تايلر فلتشر",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/17/Tyler_Fletcher_Scotland_v_Bolivia_6_June_2026-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 4.0",
+   "artist": "Bryan Berlin"
+  },
+  {
+   "name_en": "Vasilios Bouzas",
+   "name_ar": "فاسيليوس بوزاس",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Viktor Gyökeres",
+   "name_ar": "فكتور غيوكيريس",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Vinícius Júnior",
+   "name_ar": "فينيسيوس جونيور",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Virgil van Dijk",
+   "name_ar": "فيرجيل فان دايك",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Vitinha",
+   "name_ar": "فيتينيا",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Vitor Reis",
+   "name_ar": "فيتور ريس",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Vítězslav Jaroš",
+   "name_ar": "فيتيزسلاف ياروش",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Walid El Karti",
+   "name_ar": "وليد الكرتي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Warren Zaïre-Emery",
+   "name_ar": "وارن زائير إيمري",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Wataru Endo",
+   "name_ar": "واتارو إندو",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Weston McKennie",
+   "name_ar": "وستون مكيني",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "William Saliba",
+   "name_ar": "وليم صليبا",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Willian Pacho",
+   "name_ar": "ويليان باتشو",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Wojciech Szczęsny",
+   "name_ar": "فويتشيك شتشيسني",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Xavi Espart",
+   "name_ar": "تشافي إسبارت",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Yan Diomande",
+   "name_ar": "يان ديوماندي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Yasser Ibrahim",
+   "name_ar": "ياسر إبراهيم",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Yassin Marei",
+   "name_ar": "ياسين مرعي",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Youri Tielemans",
+   "name_ar": "يوري تيليمانس",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Youssef Ibrahim Mesho",
+   "name_ar": "يوسف ميشو",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Youssef Ibrahim Obama",
+   "name_ar": "يوسف إبراهيم أوباما",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Youssef Osama",
+   "name_ar": "يوسف أسامة نبيه",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Youssef Wael",
+   "name_ar": "يوسف وائل",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Yunus Musah",
+   "name_ar": "يونس موسى",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Zeki Çelik",
+   "name_ar": "زكي شيليك",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Zeki_%C3%A7elik_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY-SA 3.0",
+   "artist": "soccer.ru"
+  },
+  {
+   "name_en": "Ziad Askar",
+   "name_ar": "زياد عسكر",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ziad Farag",
+   "name_ar": "زياد فرج",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ziad Haytham",
+   "name_ar": "زياد هيثم",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ziad Kamal",
+   "name_ar": "زياد كمال",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Ziad Tarek",
+   "name_ar": "زياد طارق",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/28/Zeyad_Tarek_45.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 4.0",
+   "artist": "Mohammad Amin Ansari"
+  },
+  {
+   "name_en": "Zizo",
+   "name_ar": "زيزو",
+   "photo": null,
+   "source": null
+  },
+  {
+   "name_en": "Álvaro Carreras",
+   "name_ar": "ألفارو كاريراس",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/62/%C3%81lvaroCarreras.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 3.0",
+   "artist": "Sport Lisboa e Benfica"
+  },
+  {
+   "name_en": "Éder Militão",
+   "name_ar": "إيدر ميليتاو",
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/38/Eder_Militao_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "license": "CC BY 3.0",
+   "artist": "Real Madrid"
+  }
+ ]
+}
