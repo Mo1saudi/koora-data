@@ -146,5 +146,14 @@
    "name_pitchapi": "El Gouna FC"
   }
  ],
- "note": "name_pitchapi = الاسم الإنجليزي بالحرف زي ما بييجي من pitchapi في التطبيق."
+ "note": "name_pitchapi = الاسم الإنجليزي بالحرف زي ما بييجي من pitchapi في التطبيق.",
+ "national_teams": [
+  {
+   "name_ar": "منتخب مصر",
+   "name_en": "Egypt",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/uheyzo1742102234.png",
+   "tsdb_id": "136138",
+   "note": "شعار الاتحاد المصري لكرة القدم — اتأكدت منه بصريًا وHTTP 200"
+  }
+ ]
 }

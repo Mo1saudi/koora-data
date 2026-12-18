@@ -625,6 +625,7 @@
   "Tom Heaton": "توم هيتون",
   "Trent Alexander-Arnold": "ترنت ألكسندر-أرنولد",
   "Trey Nyoni": "تري نيوني",
+  "Trezeguet": "محمود حسن تريزيجيه",
   "Tyler Fletcher": "تايلر فلتشر",
   "Vasilios Bouzas": "فاسيليوس بوزاس",
   "Viktor Gyökeres": "فكتور غيوكيريس",
@@ -3889,6 +3890,15 @@
    {
     "name_en": "Mohamed Abdelmoneim",
     "name_ar": "محمد عبد المنعم"
+   },
+   {
+    "name_en": "Trezeguet",
+    "name_ar": "محمود حسن تريزيجيه",
+    "aliases": [
+     "Trézéguet",
+     "Mahmoud Hassan",
+     "Mahmoud Hassan Trezeguet"
+    ]
    }
   ]
  },
@@ -3913,5 +3923,9 @@
   "وادي دجلة": "28/32",
   "زد": "28/36",
   "الزمالك": "32/35"
+ },
+ "aliases": {
+  "Trézéguet": "Trezeguet",
+  "Mahmoud Hassan": "Trezeguet"
  }
 }
