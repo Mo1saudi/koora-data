@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T19:52:00+02:00",
- "source": "wikimedia_commons (صفحة اللاعب نفسه) + yallakora (صفحة قائمة النادي — الاسم والنادي مؤكدين)",
+ "updated": "2026-12-18T19:56:00+02:00",
+ "source": "wikimedia_commons (صفحة اللاعب) + filgoal.com/persons (صفحة اللاعب: الاسم والنادي والمركز) + yallakora (صفحة قائمة النادي)",
  "count": 652,
- "with_photo": 270,
+ "with_photo": 423,
  "wikimedia": 254,
  "yallakora": 48,
- "no_photo": 382,
+ "no_photo": 229,
  "note": "source وsource_url وlicense للاستخدام الداخلي فقط — التطبيق مش بيعرضهم.",
  "players": [
   {
@@ -20,10 +20,11 @@
   {
    "name_en": "Abdallah Bostangy",
    "name_ar": "عبدالله بستانجي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/241230.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/241230/%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%84%D9%87-%D8%A8%D9%88%D8%B3%D8%AA%D9%86%D8%AC%D9%8A",
+   "license": "غير محدد",
+   "team": "زد"
   },
   {
    "name_en": "Abdallah El Said",
@@ -36,10 +37,10 @@
   {
    "name_en": "Abdallah Nasib",
    "name_ar": "عبد الله نصيب",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Abdallah_Nasib.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "source_url": "https://ar.wikipedia.org/wiki/عبد_الله_نصيب",
+   "license": "غير محدد"
   },
   {
    "name_en": "Abdallah Said",
@@ -60,10 +61,11 @@
   {
    "name_en": "Abdel Rahman El Banouby",
    "name_ar": "عبدالرحمن البانوبي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/221778.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/221778/%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86-%D8%A7%D9%84%D8%A8%D8%A7%D9%86%D9%88%D8%A8%D9%8A",
+   "license": "غير محدد",
+   "team": "زد"
   },
   {
    "name_en": "Abdel Rahman Ramadan",
@@ -76,10 +78,11 @@
   {
    "name_en": "Abdelaziz Ahmed",
    "name_ar": "عبد العزيز أحمد",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/247964.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/247964/%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A3%D8%AD%D9%85%D8%AF",
+   "license": "غير محدد",
+   "team": "بترول أسيوط"
   },
   {
    "name_en": "Abdelkabir El Ouadi",
@@ -92,42 +95,47 @@
   {
    "name_en": "Abdelkafi Ragab",
    "name_ar": "عبد الكافي رجب",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/101945.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/101945/%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%83%D8%A7%D9%81%D9%8A-%D8%B1%D8%AC%D8%A8",
+   "license": "غير محدد",
+   "team": "بتروجيت"
   },
   {
    "name_en": "Abdelmonem Tamer",
    "name_ar": "عبد المنعم تامر",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/244345.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/244345/%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%85%D9%86%D8%B9%D9%85-%D8%AA%D8%A7%D9%85%D8%B1",
+   "license": "غير محدد",
+   "team": "زد"
   },
   {
    "name_en": "Abdelrahman El Khamisi",
    "name_ar": "عبد الرحمن الخميسي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/223751.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/223751/%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3%D9%8A",
+   "license": "غير محدد",
+   "team": "بترول أسيوط"
   },
   {
    "name_en": "Abdelrahman Magdy",
    "name_ar": "عبد الرحمن مجدي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/115859.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/115859/%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86-%D9%85%D8%AC%D8%AF%D9%8A",
+   "license": "غير محدد",
+   "team": "بيراميدز"
   },
   {
    "name_en": "Abdelrahman Medhat",
    "name_ar": "عبدالرحمن مدحت",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/248760.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/248760/%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86-%D9%85%D8%AF%D8%AD%D8%AA",
+   "license": "غير محدد",
+   "team": "بترول أسيوط"
   },
   {
    "name_en": "Abdelrahman Rashdan",
@@ -148,10 +156,11 @@
   {
    "name_en": "Abdo Keshkesh",
    "name_ar": "عبد الرحمن عيسى كشكش",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/236509.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/236509/%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86-%D8%B9%D9%8A%D8%B3%D9%89-%D9%83%D8%B4%D9%83%D8%B4",
+   "license": "غير محدد",
+   "team": "بترول أسيوط"
   },
   {
    "name_en": "Abdukodir Khusanov",
@@ -206,18 +215,20 @@
   {
    "name_en": "Adham Hamed",
    "name_ar": "أدهم حامد",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/222564.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/222564/%D8%A3%D8%AF%D9%87%D9%85-%D8%AD%D8%A7%D9%85%D8%AF",
+   "license": "غير محدد",
+   "team": "بتروجيت"
   },
   {
    "name_en": "Adham Nabil",
    "name_ar": "أدهم نبيل",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/244314.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/244314/%D8%A3%D8%AF%D9%87%D9%85-%D9%86%D8%A8%D9%8A%D9%84",
+   "license": "غير محدد",
+   "team": "مودرن سبورت"
   },
   {
    "name_en": "Adrien Rabiot",
@@ -295,10 +306,11 @@
   {
    "name_en": "Ahmed Arabi",
    "name_ar": "أحمد عربي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/238757.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/238757/%D8%A3%D8%AD%D9%85%D8%AF-%D8%B9%D8%B1%D8%A8%D9%8A",
+   "license": "غير محدد",
+   "team": "بترول أسيوط"
   },
   {
    "name_en": "Ahmed Atef",
@@ -320,42 +332,47 @@
   {
    "name_en": "Ahmed Bahbah",
    "name_ar": "أحمد بحبح",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/117518.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/117518/%D8%A3%D8%AD%D9%85%D8%AF-%D8%A8%D8%AD%D8%A8%D8%AD",
+   "license": "غير محدد",
+   "team": "بتروجيت"
   },
   {
    "name_en": "Ahmed Belia",
    "name_ar": "أحمد بلية",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/198675.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/198675/%D8%A3%D8%AD%D9%85%D8%AF-%D8%A8%D9%84%D9%8A%D8%A9",
+   "license": "غير محدد",
+   "team": "الجونة"
   },
   {
    "name_en": "Ahmed Dahroug",
    "name_ar": "أحمد دحروج",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/135994.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/135994/%D8%A3%D8%AD%D9%85%D8%AF-%D8%AF%D8%AD%D8%B1%D9%88%D8%AC",
+   "license": "غير محدد",
+   "team": "وادي دجلة"
   },
   {
    "name_en": "Ahmed Eid",
    "name_ar": "أحمد عيد",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/157430.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/157430/%D8%A3%D8%AD%D9%85%D8%AF-%D8%B9%D9%8A%D8%AF",
+   "license": "غير محدد",
+   "team": "الأهلي"
   },
   {
    "name_en": "Ahmed El Saghiri",
    "name_ar": "أحمد الصغيري",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/135515.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/135515/%D8%A3%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1%D9%8A",
+   "license": "غير محدد",
+   "team": "زد"
   },
   {
    "name_en": "Ahmed El Sheikh",
@@ -376,10 +393,11 @@
   {
    "name_en": "Ahmed El Shimi",
    "name_ar": "احمد الشيمى",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/31990.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/31990/%D8%A3%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B4%D9%8A%D9%85%D9%8A",
+   "license": "غير محدد",
+   "team": "وادي دجلة"
   },
   {
    "name_en": "Ahmed Esho",
@@ -417,18 +435,20 @@
   {
    "name_en": "Ahmed Fawzy",
    "name_ar": "أحمد فوزي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/222799.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/222799/%D8%A3%D8%AD%D9%85%D8%AF-%D9%81%D9%88%D8%B2%D9%8A",
+   "license": "غير محدد",
+   "team": "بيراميدز"
   },
   {
    "name_en": "Ahmed Gamal",
    "name_ar": "أحمد جمال",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/249405.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/249405/%D8%A3%D8%AD%D9%85%D8%AF-%D8%AC%D9%85%D8%A7%D9%84",
+   "license": "غير محدد",
+   "team": "بترول أسيوط"
   },
   {
    "name_en": "Ahmed Hamdi",
@@ -441,10 +461,11 @@
   {
    "name_en": "Ahmed Hamzawi",
    "name_ar": "أحمد حمزاوي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/136485.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/136485/%D8%A3%D8%AD%D9%85%D8%AF-%D8%AD%D9%85%D8%B2%D8%A7%D9%88%D9%8A",
+   "license": "غير محدد",
+   "team": "بترول أسيوط"
   },
   {
    "name_en": "Ahmed Hossam",
@@ -458,18 +479,20 @@
   {
    "name_en": "Ahmed Jafeli",
    "name_ar": "أحمد الجفالي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/237211.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/237211/%D8%A3%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%AC%D9%81%D8%A7%D9%84%D9%8A",
+   "license": "غير محدد",
+   "team": "الزمالك"
   },
   {
    "name_en": "Ahmed Juffali",
    "name_ar": "أحمد الجفالي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/237211.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/237211/%D8%A3%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%AC%D9%81%D8%A7%D9%84%D9%8A",
+   "license": "غير محدد",
+   "team": "الزمالك"
   },
   {
    "name_en": "Ahmed Khaled",
@@ -482,10 +505,11 @@
   {
    "name_en": "Ahmed Khodary",
    "name_ar": "أحمد خضري",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/246540.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/246540/%D8%A3%D8%AD%D9%85%D8%AF-%D8%AE%D8%B6%D8%B1%D9%8A",
+   "license": "غير محدد",
+   "team": "الزمالك"
   },
   {
    "name_en": "Ahmed Nabil Koka",
@@ -514,42 +538,47 @@
   {
    "name_en": "Ahmed Ramadan",
    "name_ar": "أحمد رمضان",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/25079.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/25079/%D8%A3%D8%AD%D9%85%D8%AF-%D8%B1%D9%85%D8%B6%D8%A7%D9%86",
+   "license": "غير محدد",
+   "team": "سيراميكا كليوباترا"
   },
   {
    "name_en": "Ahmed Reda",
    "name_ar": "أحمد رضا",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/10955.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/10955/%D8%A3%D8%AD%D9%85%D8%AF-%D8%B1%D8%B6%D8%A7",
+   "license": "غير محدد",
+   "team": "الأهلي"
   },
   {
    "name_en": "Ahmed Reda Hashem",
    "name_ar": "أحمد رضا",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/10955.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/10955/%D8%A3%D8%AD%D9%85%D8%AF-%D8%B1%D8%B6%D8%A7",
+   "license": "غير محدد",
+   "team": "الأهلي"
   },
   {
    "name_en": "Ahmed Refaat",
    "name_ar": "أحمد رفعت",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/132044.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/132044/%D8%A3%D8%AD%D9%85%D8%AF-%D8%B1%D9%81%D8%B9%D8%AA",
+   "license": "غير محدد",
+   "team": "وادي دجلة"
   },
   {
    "name_en": "Ahmed Safwat",
    "name_ar": "أحمد صفوت",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/246305.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/246305/%D8%A3%D8%AD%D9%85%D8%AF-%D8%B5%D9%81%D9%88%D8%AA",
+   "license": "غير محدد",
+   "team": "الزمالك"
   },
   {
    "name_en": "Ahmed Said",
@@ -613,10 +642,11 @@
   {
    "name_en": "Ahmed Tarek",
    "name_ar": "أحمد طارق",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/244814.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/244814/%D8%A3%D8%AD%D9%85%D8%AF-%D8%B7%D8%A7%D8%B1%D9%82",
+   "license": "غير محدد",
+   "team": "طلائع الجيش"
   },
   {
    "name_en": "Ahmed Tawfik",
@@ -670,10 +700,11 @@
   {
    "name_en": "Ahmed Zaki",
    "name_ar": "أحمد زكي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/243955.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/243955/%D8%A3%D8%AD%D9%85%D8%AF-%D8%B2%D9%83%D9%8A",
+   "license": "غير محدد",
+   "team": "الجونة"
   },
   {
    "name_en": "Ahmed Zola",
@@ -710,10 +741,11 @@
   {
    "name_en": "Alabi Salam",
    "name_ar": "ألابي فلورين سلام",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/247967.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/247967/%D8%A3%D9%84%D8%A7%D8%A8%D9%8A-%D9%81%D9%84%D9%88%D8%B1%D9%8A%D9%86-%D8%B3%D9%84%D8%A7%D9%85",
+   "license": "غير محدد",
+   "team": "بترول أسيوط"
   },
   {
    "name_en": "Alejandro Balde",
@@ -766,26 +798,29 @@
   {
    "name_en": "Ali El Gabry",
    "name_ar": "علي الجابري",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/235791.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/235791/%D8%B9%D9%84%D9%8A-%D8%A7%D9%84%D8%AC%D8%A7%D8%A8%D8%B1%D9%8A",
+   "license": "غير محدد",
+   "team": "الاتحاد السكندري"
   },
   {
    "name_en": "Ali El Zahdi",
    "name_ar": "علي الزاهدي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/114815.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/114815/%D8%B9%D9%84%D9%8A-%D8%A7%D9%84%D8%B2%D8%A7%D9%87%D8%AF%D9%8A",
+   "license": "غير محدد",
+   "team": "الجونة"
   },
   {
    "name_en": "Ali Elfil",
    "name_ar": "علي الفيل",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/22454.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/22454/%D8%B9%D9%84%D9%8A-%D8%A7%D9%84%D9%81%D9%8A%D9%84",
+   "license": "غير محدد",
+   "team": "القناة"
   },
   {
    "name_en": "Ali Fawzi",
@@ -806,26 +841,29 @@
   {
    "name_en": "Ali Mahmoud",
    "name_ar": "علي محمود",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/222851.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/222851/%D8%B9%D9%84%D9%8A-%D9%85%D8%AD%D9%85%D9%88%D8%AF",
+   "license": "غير محدد",
+   "team": "الأهلي"
   },
   {
    "name_en": "Ali Mahran",
    "name_ar": "علي مهران",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/245959.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/245959/%D8%B9%D9%84%D9%8A-%D9%85%D9%87%D8%B1%D8%A7%D9%86",
+   "license": "غير محدد",
+   "team": "بترول أسيوط"
   },
   {
    "name_en": "Ali Zazaa",
    "name_ar": "علي زعزع",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/221235.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/221235/%D8%B9%D9%84%D9%8A-%D8%B2%D8%B9%D8%B2%D8%B9",
+   "license": "غير محدد",
+   "team": "مودرن سبورت"
   },
   {
    "name_en": "Alisson Becker",
@@ -870,10 +908,11 @@
   {
    "name_en": "Amara Keita",
    "name_ar": "أمارا كيتا",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/244664.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/244664/%D8%A3%D9%85%D8%A7%D8%B1%D8%A7-%D9%83%D9%8A%D8%AA%D8%A7",
+   "license": "غير محدد",
+   "team": "زد"
   },
   {
    "name_en": "Amer Mohamed",
@@ -894,18 +933,20 @@
   {
    "name_en": "Amr El Gazar",
    "name_ar": "عمرو الجزار",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/236528.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/236528/%D8%B9%D9%85%D8%B1%D9%88-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%B1",
+   "license": "غير محدد",
+   "team": "الأهلي"
   },
   {
    "name_en": "Amr Hossam",
    "name_ar": "عمرو حسام",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/27527.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/27527/%D8%B9%D9%85%D8%B1%D9%88-%D8%AD%D8%B3%D8%A7%D9%85",
+   "license": "غير محدد",
+   "team": "وادي دجلة"
   },
   {
    "name_en": "Amr Nasser",
@@ -976,10 +1017,10 @@
   {
    "name_en": "Ange-Yoan Bonny",
    "name_ar": "أنجي يوان بوني",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/de/Ange-Yoan_Bonny_Cote_D%27Ivoire_v_Ecuador_14_June_2026-54.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "source_url": "https://ar.wikipedia.org/wiki/أنجي_يوان_بوني",
+   "license": "غير محدد"
   },
   {
    "name_en": "Antoine Semenyo",
@@ -1000,10 +1041,11 @@
   {
    "name_en": "Aqtay Abdallah",
    "name_ar": "أقطاي عبد الله",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/235450.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/235450/%D8%A3%D9%82%D8%B7%D8%A7%D9%8A-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%84%D9%87",
+   "license": "غير محدد",
+   "team": "الأهلي"
   },
   {
    "name_en": "Arabi Badr",
@@ -1040,10 +1082,11 @@
   {
    "name_en": "Arnold Eba",
    "name_ar": "ارنولد ايبا",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/240306.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/240306/%D8%A3%D8%B1%D9%86%D9%88%D9%84%D8%AF-%D8%A5%D9%8A%D8%A8%D8%A7",
+   "license": "غير محدد",
+   "team": "مودرن سبورت"
   },
   {
    "name_en": "Aurélien Tchouaméni",
@@ -1064,18 +1107,19 @@
   {
    "name_en": "Ayden Heaven",
    "name_ar": "آيدن هيفن",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ayden_Heaven_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "source_url": "https://ar.wikipedia.org/wiki/آيدن_هيفن",
+   "license": "غير محدد"
   },
   {
    "name_en": "Ayman Amir Abdelaziz",
    "name_ar": "أيمن أمير عبد العزيز",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/244279.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/244279/%D8%A3%D9%8A%D9%85%D9%86-%D8%A3%D9%85%D9%8A%D8%B1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2",
+   "license": "غير محدد",
+   "team": "طلائع الجيش"
   },
   {
    "name_en": "Aymen Sfaxi",
@@ -1096,10 +1140,11 @@
   {
    "name_en": "Bader Mousa",
    "name_ar": "بدر موسى",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/210114.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/210114/%D8%A8%D8%AF%D8%B1-%D9%85%D9%88%D8%B3%D9%89",
+   "license": "غير محدد",
+   "team": "بتروجيت"
   },
   {
    "name_en": "Bahaa Magdy",
@@ -1120,10 +1165,11 @@
   {
    "name_en": "Barakat Haggag",
    "name_ar": "بركات حجاج",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/136264.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/136264/%D8%A8%D8%B1%D9%83%D8%A7%D8%AA-%D8%AD%D8%AC%D8%A7%D8%AC",
+   "license": "غير محدد",
+   "team": "بتروجيت"
   },
   {
    "name_en": "Basem Ali",
@@ -1329,10 +1375,11 @@
   {
    "name_en": "David Simukonda",
    "name_ar": "ديفيد سيموكوندا",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/246140.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/246140/%D8%AF%D9%8A%D9%81%D9%8A%D8%AF-%D8%B3%D9%8A%D9%85%D9%88%D9%83%D9%88%D9%86%D8%AF%D8%A7",
+   "license": "غير محدد",
+   "team": "الجونة"
   },
   {
    "name_en": "Dayot Upamecano",
@@ -1482,10 +1529,11 @@
   {
    "name_en": "El Sayed Osama",
    "name_ar": "السيد أسامة",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/246522.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/246522/%D8%A7%D9%84%D8%B3%D9%8A%D8%AF-%D8%A3%D8%B3%D8%A7%D9%85%D8%A9",
+   "license": "غير محدد",
+   "team": "الزمالك"
   },
   {
    "name_en": "El Sayed Salem",
@@ -1563,10 +1611,11 @@
   {
    "name_en": "Essam Tharwat",
    "name_ar": "عصام ثروت",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/23902.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/23902/%D8%B9%D8%B5%D8%A7%D9%85-%D8%AB%D8%B1%D9%88%D8%AA",
+   "license": "غير محدد",
+   "team": "المصري"
   },
   {
    "name_en": "Ethan Nwaneri",
@@ -1579,18 +1628,20 @@
   {
    "name_en": "Ewerton Paixao Da Silva",
    "name_ar": "إيفرتون دا سيلفا",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/243858.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/243858/%D8%A5%D9%8A%D9%81%D8%B1%D8%AA%D9%88%D9%86-%D8%AF%D8%A7-%D8%B3%D9%8A%D9%84%D9%81%D8%A7",
+   "license": "غير محدد",
+   "team": "بيراميدز"
   },
   {
    "name_en": "Eyad El Askalany",
    "name_ar": "إياد العسقلاني",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/223882.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/223882/%D8%A5%D9%8A%D8%A7%D8%AF-%D8%A7%D9%84%D8%B9%D8%B3%D9%82%D9%84%D8%A7%D9%86%D9%8A",
+   "license": "غير محدد",
+   "team": "بيراميدز"
   },
   {
    "name_en": "Ezri Konsa",
@@ -1643,10 +1694,11 @@
   {
    "name_en": "Fares Hatem",
    "name_ar": "فارس حاتم",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/234234.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/234234/%D9%81%D8%A7%D8%B1%D8%B3-%D8%AD%D8%A7%D8%AA%D9%85",
+   "license": "غير محدد",
+   "team": "طلائع الجيش"
   },
   {
    "name_en": "Farid Shawky",
@@ -1747,10 +1799,11 @@
   {
    "name_en": "Franck Boli",
    "name_ar": "فرانك بولي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/135242.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/135242/%D9%81%D8%B1%D8%A7%D9%86%D9%83-%D8%A8%D9%88%D9%84%D9%8A",
+   "license": "غير محدد",
+   "team": "وادي دجلة"
   },
   {
    "name_en": "Freddie Woodman",
@@ -1787,18 +1840,19 @@
   {
    "name_en": "Gerónimo Rulli",
    "name_ar": "جيرونيمو رولي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Geronimo_Rulli_Argentina_v_Spain_19_July_2026-267_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "source_url": "https://ar.wikipedia.org/wiki/جيرونيمو_رولي",
+   "license": "غير محدد"
   },
   {
    "name_en": "Ghanam Mohamed",
    "name_ar": "غنام محمد",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/120173.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/120173/%D8%BA%D9%86%D8%A7%D9%85-%D9%85%D8%AD%D9%85%D8%AF",
+   "license": "غير محدد",
+   "team": "مودرن سبورت"
   },
   {
    "name_en": "Gianluigi Donnarumma",
@@ -1859,18 +1913,20 @@
   {
    "name_en": "Hady Reyad",
    "name_ar": "هادي رياض",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/113494.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/113494/%D9%87%D8%A7%D8%AF%D9%8A-%D8%B1%D9%8A%D8%A7%D8%B6",
+   "license": "غير محدد",
+   "team": "الأهلي"
   },
   {
    "name_en": "Hafiz Ibrahim",
    "name_ar": "حافظ إبراهيم",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/236988.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/236988/%D8%AD%D8%A7%D9%81%D8%B8-%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85",
+   "license": "غير محدد",
+   "team": "القناة"
   },
   {
    "name_en": "Haissem Hassan",
@@ -1996,26 +2052,29 @@
   {
    "name_en": "Hasan Tarek",
    "name_ar": "حسن طارق",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/244227.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/244227/%D8%AD%D8%B3%D9%86-%D8%B7%D8%A7%D8%B1%D9%82",
+   "license": "غير محدد",
+   "team": "بيراميدز"
   },
   {
    "name_en": "Hazem Abosena",
    "name_ar": "حازم ابو سنة",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/238737.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/238737/%D8%AD%D8%A7%D8%B2%D9%85-%D8%A3%D8%A8%D9%88-%D8%B3%D9%86%D8%A9",
+   "license": "غير محدد",
+   "team": "القناة"
   },
   {
    "name_en": "Hazem Gamal",
    "name_ar": "حازم جمال",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/234992.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/234992/%D8%AD%D8%A7%D8%B2%D9%85-%D8%AC%D9%85%D8%A7%D9%84",
+   "license": "غير محدد",
+   "team": "بيراميدز"
   },
   {
    "name_en": "Henrikh Mkhitaryan",
@@ -2069,10 +2128,11 @@
   {
    "name_en": "Hossam Greisha",
    "name_ar": "حسام جريشة",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/235728.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/235728/%D8%AD%D8%B3%D8%A7%D9%85-%D8%AC%D8%B1%D9%8A%D8%B4%D8%A9",
+   "license": "غير محدد",
+   "team": "القناة"
   },
   {
    "name_en": "Hossam Hassan",
@@ -2117,10 +2177,11 @@
   {
    "name_en": "Ibrahim El Bahnasi",
    "name_ar": "إبراهيم البهنسي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/3624.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/3624/%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85-%D8%A7%D9%84%D8%A8%D9%87%D9%86%D8%B3%D9%8A",
+   "license": "غير محدد",
+   "team": "وادي دجلة"
   },
   {
    "name_en": "Ibrahim Hassan",
@@ -2141,10 +2202,11 @@
   {
    "name_en": "Ibrahim Samy",
    "name_ar": "إبراهيم سامي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/234248.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/234248/%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85-%D8%B3%D8%A7%D9%85%D9%8A",
+   "license": "غير محدد",
+   "team": "القناة"
   },
   {
    "name_en": "Ibrahima Konaté",
@@ -2165,10 +2227,10 @@
   {
    "name_en": "Iliman Ndiaye",
    "name_ar": "إليمان ندياي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Iliman_Ndiaye_France_v_Senegal_16_June_2026-243.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "source_url": "https://ar.wikipedia.org/wiki/إليمان_ندياي",
+   "license": "غير محدد"
   },
   {
    "name_en": "Illan Meslier",
@@ -2205,10 +2267,11 @@
   {
    "name_en": "Islam Halima",
    "name_ar": "إسلام حليمة",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/244286.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/244286/%D8%A5%D8%B3%D9%84%D8%A7%D9%85-%D8%AD%D9%84%D9%8A%D9%85%D8%A9",
+   "license": "غير محدد",
+   "team": "القناة"
   },
   {
    "name_en": "Islam Issa",
@@ -2262,18 +2325,20 @@
   {
    "name_en": "Ismail Ashraf",
    "name_ar": "إسماعيل أشرف",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/222022.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/222022/%D8%A5%D8%B3%D9%85%D8%A7%D8%B9%D9%8A%D9%84-%D8%A3%D8%B4%D8%B1%D9%81",
+   "license": "غير محدد",
+   "team": "بترول أسيوط"
   },
   {
    "name_en": "Ismaïl Ouro-Agoro",
    "name_ar": "إسماعيل أورو أجورو",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/244698.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/244698/%D8%A5%D8%B3%D9%85%D8%A7%D8%B9%D9%8A%D9%84-%D8%A3%D9%88%D8%B1%D9%88-%D8%A3%D8%AC%D9%88%D8%B1%D9%88",
+   "license": "غير محدد",
+   "team": "طلائع الجيش"
   },
   {
    "name_en": "Ivan Provedel",
@@ -2302,10 +2367,10 @@
   {
    "name_en": "Jeremie Frimpong",
    "name_ar": "جيريمي فريمبونغ",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Jeremie_Frimpong_04012026_%283%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "source_url": "https://ar.wikipedia.org/wiki/جيريمي_فريمبونغ",
+   "license": "غير محدد"
   },
   {
    "name_en": "Jesse Bisiwu",
@@ -2510,10 +2575,11 @@
   {
    "name_en": "Kamal Aboul-Fetouh",
    "name_ar": "كمال ابو الفتوح",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/188191.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/188191/%D9%83%D9%85%D8%A7%D9%84-%D8%A3%D8%A8%D9%88-%D8%A7%D9%84%D9%81%D8%AA%D9%88%D8%AD",
+   "license": "غير محدد",
+   "team": "وادي دجلة"
   },
   {
    "name_en": "Kamel Kaboria",
@@ -2566,18 +2632,20 @@
   {
    "name_en": "Karim El Eraki",
    "name_ar": "كريم العراقي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/114783.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/114783/%D9%83%D8%B1%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A",
+   "license": "غير محدد",
+   "team": "المصري"
   },
   {
    "name_en": "Karim Emad",
    "name_ar": "كريم عماد",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/235069.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/235069/%D9%83%D8%B1%D9%8A%D9%85-%D8%B9%D9%85%D8%A7%D8%AF",
+   "license": "غير محدد",
+   "team": "بترول أسيوط"
   },
   {
    "name_en": "Karim Fouad",
@@ -2638,18 +2706,19 @@
   {
    "name_en": "Kerim Alajbegović",
    "name_ar": "كريم ألايبغوفيتش",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/61/Jahresbeginnfeier_FC_RB_Salzburg_%282026-01-25_RB_Arena%29_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "source_url": "https://ar.wikipedia.org/wiki/كريم_ألايبغوفيتش",
+   "license": "غير محدد"
   },
   {
    "name_en": "Khaled Abdelaal",
    "name_ar": "خالد عبد العال",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/247123.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/247123/%D8%AE%D8%A7%D9%84%D8%AF-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B9%D8%A7%D9%84",
+   "license": "غير محدد",
+   "team": "بترول أسيوط"
   },
   {
    "name_en": "Khaled Abdelfattah",
@@ -2662,10 +2731,11 @@
   {
    "name_en": "Khaled Aboziada",
    "name_ar": "خالد أبو زيادة",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/136151.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/136151/%D8%AE%D8%A7%D9%84%D8%AF-%D8%A3%D8%A8%D9%88-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9",
+   "license": "غير محدد",
+   "team": "طلائع الجيش"
   },
   {
    "name_en": "Khaled El Ghandour",
@@ -2686,18 +2756,20 @@
   {
    "name_en": "Khaled Mosaad",
    "name_ar": "خالد مسعد",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/240751.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/240751/%D8%AE%D8%A7%D9%84%D8%AF-%D9%85%D8%B3%D8%B9%D8%AF",
+   "license": "غير محدد",
+   "team": "الاتحاد السكندري"
   },
   {
    "name_en": "Khaled Reda",
    "name_ar": "خالد رضا",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/116179.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/116179/%D8%AE%D8%A7%D9%84%D8%AF-%D8%B1%D8%B6%D8%A7",
+   "license": "غير محدد",
+   "team": "مودرن سبورت"
   },
   {
    "name_en": "Khaled Sobhi",
@@ -2710,10 +2782,11 @@
   {
    "name_en": "Khaled Stouhi",
    "name_ar": "خالد سطوحي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/18026.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/18026/%D8%AE%D8%A7%D9%84%D8%AF-%D8%B3%D8%B7%D9%88%D8%AD%D9%8A",
+   "license": "غير محدد",
+   "team": "طلائع الجيش"
   },
   {
    "name_en": "Khaled Waleed",
@@ -2742,18 +2815,18 @@
   {
    "name_en": "Kobbie Mainoo",
    "name_ar": "كوبي ماينو",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Kobbie_Mainoo_England_v_Panama_27_June_26-052.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "source_url": "https://ar.wikipedia.org/wiki/كوبي_ماينو",
+   "license": "غير محدد"
   },
   {
    "name_en": "Koni De Winter",
    "name_ar": "كوني دي وينتر",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/36/Koni_De_Winter_USMNT_v_Belgium_Mar_28_2026-36_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "source_url": "https://ar.wikipedia.org/wiki/كوني_دي_وينتر",
+   "license": "غير محدد"
   },
   {
    "name_en": "Konrad Laimer",
@@ -2830,10 +2903,11 @@
   {
    "name_en": "Louay Wael",
    "name_ar": "لؤي وائل",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/23888.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/23888/%D9%84%D8%A4%D9%8A-%D9%88%D8%A7%D8%A6%D9%84",
+   "license": "غير محدد",
+   "team": "المقاولون العرب"
   },
   {
    "name_en": "Lucas Beraldo",
@@ -2911,18 +2985,19 @@
   {
    "name_en": "Maged Hany",
    "name_ar": "ماجد هاني",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/222861.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/222861/%D9%85%D8%A7%D8%AC%D8%AF-%D9%87%D8%A7%D9%86%D9%8A",
+   "license": "غير محدد",
+   "team": "زد"
   },
   {
    "name_en": "Maghnes Akliouche",
    "name_ar": "ماغنيس أكليوش",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Maghnes_Akliouche_France_v_Senegal_16_June_2026-512.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "source_url": "https://ar.wikipedia.org/wiki/ماغنيس_أكليوش",
+   "license": "غير محدد"
   },
   {
    "name_en": "Mahdy Soliman",
@@ -2961,18 +3036,20 @@
   {
    "name_en": "Mahmoud Abou El Saoud",
    "name_ar": "محمود أبو السعود",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/8788.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/8788/%D9%85%D8%AD%D9%85%D9%88%D8%AF-%D8%A3%D8%A8%D9%88-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF",
+   "license": "غير محدد",
+   "team": "المقاولون العرب"
   },
   {
    "name_en": "Mahmoud Adel",
    "name_ar": "محمود عادل",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/246521.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/246521/%D9%85%D8%AD%D9%85%D9%88%D8%AF-%D8%B9%D8%A7%D8%AF%D9%84",
+   "license": "غير محدد",
+   "team": "وادي دجلة"
   },
   {
    "name_en": "Mahmoud Al Sayed",
@@ -3019,10 +3096,11 @@
   {
    "name_en": "Mahmoud El Shenawy",
    "name_ar": "محمود الشناوي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/240959.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/240959/%D9%85%D8%AD%D9%85%D9%88%D8%AF-%D8%A7%D9%84%D8%B4%D9%86%D8%A7%D9%88%D9%8A",
+   "license": "غير محدد",
+   "team": "الزمالك"
   },
   {
    "name_en": "Mahmoud El Zanfaly",
@@ -3043,18 +3121,20 @@
   {
    "name_en": "Mahmoud Emad",
    "name_ar": "محمود عماد",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/118805.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/118805/%D9%85%D8%AD%D9%85%D9%88%D8%AF-%D8%B9%D9%85%D8%A7%D8%AF",
+   "license": "غير محدد",
+   "team": "الاتحاد السكندري"
   },
   {
    "name_en": "Mahmoud Gad",
    "name_ar": "محمود جاد",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/120716.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/120716/%D9%85%D8%AD%D9%85%D9%88%D8%AF-%D8%AC%D8%A7%D8%AF",
+   "license": "غير محدد",
+   "team": "بيراميدز"
   },
   {
    "name_en": "Mahmoud Gehad",
@@ -3084,10 +3164,11 @@
   {
    "name_en": "Mahmoud Hassouna",
    "name_ar": "محمود حسونة",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/136241.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/136241/%D9%85%D8%AD%D9%85%D9%88%D8%AF-%D8%AD%D8%B3%D9%88%D9%86%D8%A9",
+   "license": "غير محدد",
+   "team": "الجونة"
   },
   {
    "name_en": "Mahmoud Hersha",
@@ -3108,18 +3189,20 @@
   {
    "name_en": "Mahmoud Mamdouh",
    "name_ar": "محمود ممدوح",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/235161.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/235161/%D9%85%D8%AD%D9%85%D9%88%D8%AF-%D9%85%D9%85%D8%AF%D9%88%D8%AD",
+   "license": "غير محدد",
+   "team": "مودرن سبورت"
   },
   {
    "name_en": "Mahmoud Marei",
    "name_ar": "محمود مرعي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/102639.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/102639/%D9%85%D8%AD%D9%85%D9%88%D8%AF-%D9%85%D8%B1%D8%B9%D9%8A",
+   "license": "غير محدد",
+   "team": "بيراميدز"
   },
   {
    "name_en": "Mahmoud Okal",
@@ -3157,10 +3240,11 @@
   {
    "name_en": "Mahmoud Salah",
    "name_ar": "محمود صلاح",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/244158.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/244158/%D9%85%D8%AD%D9%85%D9%88%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD",
+   "license": "غير محدد",
+   "team": "الأهلي"
   },
   {
    "name_en": "Mahmoud Shabana",
@@ -3189,10 +3273,11 @@
   {
    "name_en": "Mahmoud Zalaka",
    "name_ar": "محمود عبد الحفيظ زلاكة",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/221915.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/221915/%D9%85%D8%AD%D9%85%D9%88%D8%AF-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%81%D9%8A%D8%B8-%D8%B2%D9%84%D8%A7%D9%83%D8%A9",
+   "license": "غير محدد",
+   "team": "بيراميدز"
   },
   {
    "name_en": "Malek Baayou",
@@ -3205,10 +3290,11 @@
   {
    "name_en": "Mamadou Bah",
    "name_ar": "سولاهانا مامادو باه",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/247008.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/247008/%D8%B3%D9%88%D9%84%D8%A7%D9%87%D9%85%D8%A7%D9%86%D8%A7-%D9%85%D8%A7%D9%85%D8%A7%D8%AF%D9%88-%D8%A8%D8%A7%D9%87",
+   "license": "غير محدد",
+   "team": "زد"
   },
   {
    "name_en": "Mamadou Niass",
@@ -3221,10 +3307,10 @@
   {
    "name_en": "Manuel Akanji",
    "name_ar": "مانويل أكانجي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b3/2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2792_%28Manuel_Akanji%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "source_url": "https://ar.wikipedia.org/wiki/مانويل_أكانجي",
+   "license": "غير محدد"
   },
   {
    "name_en": "Manuel Locatelli",
@@ -3341,10 +3427,11 @@
   {
    "name_en": "Marwan Dawoud",
    "name_ar": "مروان داود",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/221971.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/221971/%D9%85%D8%B1%D9%88%D8%A7%D9%86-%D8%AF%D8%A7%D9%88%D9%88%D8%AF",
+   "license": "غير محدد",
+   "team": "إنبي"
   },
   {
    "name_en": "Marwan Hamdy",
@@ -3413,18 +3500,19 @@
   {
    "name_en": "Matvey Safonov",
    "name_ar": "ماتفي سافونوف",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Safonov_asse_psg_2425.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "source_url": "https://ar.wikipedia.org/wiki/ماتفي_سافونوف",
+   "license": "غير محدد"
   },
   {
    "name_en": "Mazen Osama",
    "name_ar": "مازن اسامة",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/244269.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/244269/%D9%85%D8%A7%D8%B2%D9%86-%D8%A3%D8%B3%D8%A7%D9%85%D8%A9",
+   "license": "غير محدد",
+   "team": "الاتحاد السكندري"
   },
   {
    "name_en": "Michael Olise",
@@ -3493,18 +3581,20 @@
   {
    "name_en": "Moamen Mahmoud",
    "name_ar": "مؤمن محمود",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/223883.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/223883/%D9%85%D8%A4%D9%85%D9%86-%D9%85%D8%AD%D9%85%D9%88%D8%AF",
+   "license": "غير محدد",
+   "team": "طلائع الجيش"
   },
   {
    "name_en": "Moamen Sherif",
    "name_ar": "مؤمن شريف",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/244072.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/244072/%D9%85%D8%A4%D9%85%D9%86-%D8%B4%D8%B1%D9%8A%D9%81",
+   "license": "غير محدد",
+   "team": "الاتحاد السكندري"
   },
   {
    "name_en": "Moaz El Henawy",
@@ -3517,26 +3607,29 @@
   {
    "name_en": "Moaz Ibrahim",
    "name_ar": "معاذ إبراهيم",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/249338.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/249338/%D9%85%D8%B9%D8%A7%D8%B0-%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85",
+   "license": "غير محدد",
+   "team": "الزمالك"
   },
   {
    "name_en": "Mody Shalata",
    "name_ar": "مودي شلاطة",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/222741.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/222741/%D9%85%D8%AD%D9%85%D9%88%D8%AF-%D8%B4%D9%84%D8%A7%D8%B7%D8%A9",
+   "license": "غير محدد",
+   "team": "القناة"
   },
   {
    "name_en": "Mohab Samy",
    "name_ar": "مهاب سامي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/243127.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/243127/%D9%85%D9%87%D8%A7%D8%A8-%D8%B3%D8%A7%D9%85%D9%8A",
+   "license": "غير محدد",
+   "team": "القناة"
   },
   {
    "name_en": "Mohamed Abdallah El Hadad",
@@ -3582,10 +3675,11 @@
   {
    "name_en": "Mohamed Abdelaati",
    "name_ar": "محمد عبد العاطي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/25927.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/25927/%D9%85%D8%AD%D9%85%D8%AF-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B9%D8%A7%D8%B7%D9%8A",
+   "license": "غير محدد",
+   "team": "وادي دجلة"
   },
   {
    "name_en": "Mohamed Abdelmoneim",
@@ -3606,10 +3700,11 @@
   {
    "name_en": "Mohamed Abdelrahim",
    "name_ar": "محمد عبد الرحيم",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/235405.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/235405/%D9%85%D8%AD%D9%85%D8%AF-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%85",
+   "license": "غير محدد",
+   "team": "وادي دجلة"
   },
   {
    "name_en": "Mohamed Abou Gabal",
@@ -3630,10 +3725,11 @@
   {
    "name_en": "Mohamed Ali Okasha",
    "name_ar": "محمد علي عكاشة",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/238127.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/238127/%D9%85%D8%AD%D9%85%D8%AF-%D8%B9%D9%84%D9%8A-%D8%B9%D9%83%D8%A7%D8%B4%D8%A9",
+   "license": "غير محدد",
+   "team": "بتروجيت"
   },
   {
    "name_en": "Mohamed Antar",
@@ -3647,10 +3743,11 @@
   {
    "name_en": "Mohamed Ashraf",
    "name_ar": "محمد أشرف",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/222073.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/222073/%D9%85%D8%AD%D9%85%D8%AF-%D8%A3%D8%B4%D8%B1%D9%81",
+   "license": "غير محدد",
+   "team": "غزل المحلة"
   },
   {
    "name_en": "Mohamed Awad",
@@ -3673,10 +3770,11 @@
   {
    "name_en": "Mohamed Bassam",
    "name_ar": "محمد بسام",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/18062.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/18062/%D9%85%D8%AD%D9%85%D8%AF-%D8%A8%D8%B3%D8%A7%D9%85",
+   "license": "غير محدد",
+   "team": "سيراميكا كليوباترا"
   },
   {
    "name_en": "Mohamed Chibi",
@@ -3689,10 +3787,11 @@
   {
    "name_en": "Mohamed Diab",
    "name_ar": "محمد دياب",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/135991.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/135991/%D9%85%D8%AD%D9%85%D8%AF-%D8%AF%D9%8A%D8%A7%D8%A8",
+   "license": "غير محدد",
+   "team": "القناة"
   },
   {
    "name_en": "Mohamed Dodo",
@@ -3745,10 +3844,11 @@
   {
    "name_en": "Mohamed Farag",
    "name_ar": "محمد فرج",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/248300.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/248300/%D9%85%D8%AD%D9%85%D8%AF-%D9%81%D8%B1%D8%AC",
+   "license": "غير محدد",
+   "team": "الزمالك"
   },
   {
    "name_en": "Mohamed Farouk",
@@ -3769,10 +3869,11 @@
   {
    "name_en": "Mohamed Hamdi",
    "name_ar": "محمد حمدي زكي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/11222.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/11222/%D9%85%D8%AD%D9%85%D8%AF-%D8%AD%D9%85%D8%AF%D9%8A-%D8%B2%D9%83%D9%8A",
+   "license": "غير محدد",
+   "team": "القناة"
   },
   {
    "name_en": "Mohamed Hamdy",
@@ -3810,10 +3911,11 @@
   {
    "name_en": "Mohamed Ismail",
    "name_ar": "محمد إسماعيل",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/135572.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/135572/%D9%85%D8%AD%D9%85%D8%AF-%D8%A5%D8%B3%D9%85%D8%A7%D8%B9%D9%8A%D9%84",
+   "license": "غير محدد",
+   "team": "الزمالك"
   },
   {
    "name_en": "Mohamed Khalifa",
@@ -3827,10 +3929,11 @@
   {
    "name_en": "Mohamed Magdy",
    "name_ar": "محمد مجدي أفشة",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/29049.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/29049/%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D8%AC%D8%AF%D9%8A-%D8%A3%D9%81%D8%B4%D8%A9",
+   "license": "غير محدد",
+   "team": "الأهلي"
   },
   {
    "name_en": "Mohamed Naguib",
@@ -3851,10 +3954,11 @@
   {
    "name_en": "Mohamed Raafat",
    "name_ar": "محمد رأفت",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/241451.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/241451/%D9%85%D8%AD%D9%85%D8%AF-%D8%B1%D8%A3%D9%81%D8%AA",
+   "license": "غير محدد",
+   "team": "الأهلي"
   },
   {
    "name_en": "Mohamed Reda",
@@ -3875,10 +3979,11 @@
   {
    "name_en": "Mohamed Sadek",
    "name_ar": "محمد صادق",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/18029.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/18029/%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D8%A7%D8%AF%D9%82",
+   "license": "غير محدد",
+   "team": "القناة"
   },
   {
    "name_en": "Mohamed Salah",
@@ -3891,10 +3996,11 @@
   {
    "name_en": "Mohamed Salem",
    "name_ar": "محمد سالم",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/22425.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/22425/%D9%85%D8%AD%D9%85%D8%AF-%D8%B3%D8%A7%D9%84%D9%85",
+   "license": "غير محدد",
+   "team": "المقاولون العرب"
   },
   {
    "name_en": "Mohamed Seha",
@@ -3907,10 +4013,11 @@
   {
    "name_en": "Mohamed Shaaban",
    "name_ar": "محمد شعبان",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/120184.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/120184/%D9%85%D8%AD%D9%85%D8%AF-%D8%B4%D8%B9%D8%A8%D8%A7%D9%86",
+   "license": "غير محدد",
+   "team": "القناة"
   },
   {
    "name_en": "Mohamed Shehata",
@@ -3940,10 +4047,11 @@
   {
    "name_en": "Mohamed Sobhy",
    "name_ar": "محمد صبحي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/18050.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/18050/%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D8%A8%D8%AD%D9%8A",
+   "license": "غير محدد",
+   "team": "الزمالك"
   },
   {
    "name_en": "Mohamed Zaalouk",
@@ -3991,18 +4099,20 @@
   {
    "name_en": "Momen Rady",
    "name_ar": "مؤمن راضي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/135997.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/135997/%D9%85%D8%A4%D9%85%D9%86-%D8%B1%D8%A7%D8%B6%D9%8A",
+   "license": "غير محدد",
+   "team": "القناة"
   },
   {
    "name_en": "Monsef Bakrar",
    "name_ar": "منصف بقرار",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/223026.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/223026/%D9%85%D9%86%D8%B5%D9%81-%D8%A8%D9%82%D8%B1%D8%A7%D8%B1",
+   "license": "غير محدد",
+   "team": "الأهلي"
   },
   {
    "name_en": "Moro Salifu",
@@ -4024,10 +4134,11 @@
   {
    "name_en": "Mostafa El Zenary",
    "name_ar": "مصطفى الزناري",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/119015.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/119015/%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%A7%D9%84%D8%B2%D9%86%D8%A7%D8%B1%D9%8A",
+   "license": "غير محدد",
+   "team": "الزمالك"
   },
   {
    "name_en": "Mostafa Fathi",
@@ -4041,26 +4152,29 @@
   {
    "name_en": "Mostafa Gamal",
    "name_ar": "مصطفى جمال",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/235465.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/235465/%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%AC%D9%85%D8%A7%D9%84",
+   "license": "غير محدد",
+   "team": "مودرن سبورت"
   },
   {
    "name_en": "Mostafa Hamada",
    "name_ar": "مصطفي حمادة",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/245927.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/245927/%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%AD%D9%85%D8%A7%D8%AF%D9%87",
+   "license": "غير محدد",
+   "team": "القناة"
   },
   {
    "name_en": "Mostafa Ibrahim",
    "name_ar": "مصطفى إبراهيم",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/210000.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/210000/%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85",
+   "license": "غير محدد",
+   "team": "الاتحاد السكندري"
   },
   {
    "name_en": "Mostafa Kalosha",
@@ -4073,10 +4187,11 @@
   {
    "name_en": "Mostafa Mahmoud",
    "name_ar": "مصطفى محمود",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/113500.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/113500/%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D9%85%D8%AD%D9%85%D9%88%D8%AF",
+   "license": "غير محدد",
+   "team": "القناة"
   },
   {
    "name_en": "Mostafa Saad",
@@ -4089,26 +4204,29 @@
   {
    "name_en": "Mostafa Sadafa",
    "name_ar": "مصطفى صدفة",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/222001.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/222001/%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%B5%D8%AF%D9%81%D8%A9",
+   "license": "غير محدد",
+   "team": "بترول أسيوط"
   },
   {
    "name_en": "Mostafa Shobeir",
    "name_ar": "مصطفى شوبير",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/133442.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/133442/%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%B4%D9%88%D8%A8%D9%8A%D8%B1",
+   "license": "غير محدد",
+   "team": "الأهلي"
   },
   {
    "name_en": "Mostafa Shoubir",
    "name_ar": "مصطفى شوبير",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/133442.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/133442/%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%B4%D9%88%D8%A8%D9%8A%D8%B1",
+   "license": "غير محدد",
+   "team": "الأهلي"
   },
   {
    "name_en": "Mostafa Soltan",
@@ -4177,10 +4295,11 @@
   {
    "name_en": "Nadhir Benbouali",
    "name_ar": "نذير بن بوعلي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/247492.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/247492/%D9%86%D8%B0%D9%8A%D8%B1-%D8%A8%D9%86-%D8%A8%D9%88%D8%B9%D9%84%D9%8A",
+   "license": "غير محدد",
+   "team": "بيراميدز"
   },
   {
    "name_en": "Nasser Maher",
@@ -4251,10 +4370,11 @@
   {
    "name_en": "Nour El Sayed",
    "name_ar": "نور السيد",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/8682.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/8682/%D9%86%D9%88%D8%B1-%D8%A7%D9%84%D8%B3%D9%8A%D8%AF",
+   "license": "غير محدد",
+   "team": "الجونة"
   },
   {
    "name_en": "Noussair Mazraoui",
@@ -4276,10 +4396,11 @@
   {
    "name_en": "Odeh Fakhoury",
    "name_ar": "عودة الفاخوري",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/246250.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/246250/%D8%B9%D9%88%D8%AF%D8%A9-%D9%81%D8%A7%D8%AE%D9%88%D8%B1%D9%8A",
+   "license": "غير محدد",
+   "team": "بيراميدز"
   },
   {
    "name_en": "Omar Abdulaziz",
@@ -4325,10 +4446,11 @@
   {
    "name_en": "Omar Gaber",
    "name_ar": "عمر جابر",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/10185.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/10185/%D8%B9%D9%85%D8%B1-%D8%AC%D8%A7%D8%A8%D8%B1",
+   "license": "غير محدد",
+   "team": "الزمالك"
   },
   {
    "name_en": "Omar Marmoush",
@@ -4341,10 +4463,11 @@
   {
    "name_en": "Omar Moawad",
    "name_ar": "عمر سيد معوض",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/242951.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/242951/%D8%B9%D9%85%D8%B1-%D8%B3%D9%8A%D8%AF-%D9%85%D8%B9%D9%88%D8%B6",
+   "license": "غير محدد",
+   "team": "الأهلي"
   },
   {
    "name_en": "Omar Salah",
@@ -4399,10 +4522,10 @@
   {
    "name_en": "Patrick Dorgu",
    "name_ar": "باتريك دورغو",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/01/Patrick_Dorgu_Como-Lecce_30_Dec_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "source_url": "https://ar.wikipedia.org/wiki/باتريك_دورغو",
+   "license": "غير محدد"
   },
   {
    "name_en": "Pau Cubarsí",
@@ -4495,10 +4618,11 @@
   {
    "name_en": "Rafaat Khalil",
    "name_ar": "رأفت خليل",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/222816.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/222816/%D8%B1%D8%A3%D9%81%D8%AA-%D8%AE%D9%84%D9%8A%D9%84",
+   "license": "غير محدد",
+   "team": "زد"
   },
   {
    "name_en": "Raffaele Di Gennaro",
@@ -4583,10 +4707,11 @@
   {
    "name_en": "Reda Salah",
    "name_ar": "رضا صلاح",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/209043.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/209043/%D8%B1%D8%B6%D8%A7-%D8%B5%D9%84%D8%A7%D8%AD",
+   "license": "غير محدد",
+   "team": "الجونة"
   },
   {
    "name_en": "Reda Slim",
@@ -4663,10 +4788,11 @@
   {
    "name_en": "Rudolf Mensah",
    "name_ar": "رودلف منساه",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/248210.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/248210/%D8%B1%D9%88%D8%AF%D9%88%D9%84%D9%81-%D9%85%D9%8A%D9%86%D8%B3%D8%A7%D9%87",
+   "license": "غير محدد",
+   "team": "القناة"
   },
   {
    "name_en": "Ryan Gravenberch",
@@ -4695,10 +4821,11 @@
   {
    "name_en": "Saber El Shimi",
    "name_ar": "صابر الشيمي",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/221845.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/221845/%D8%B5%D8%A7%D8%A8%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D9%85%D9%8A",
+   "license": "غير محدد",
+   "team": "الجونة"
   },
   {
    "name_en": "Sabri Raheel",
@@ -4727,10 +4854,11 @@
   {
    "name_en": "Sameh Ibrahim",
    "name_ar": "سامح إبراهيم",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/119053.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/119053/%D8%B3%D8%A7%D9%85%D8%AD-%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85",
+   "license": "غير محدد",
+   "team": "زد"
   },
   {
    "name_en": "Samir Mohamed",
@@ -4767,10 +4895,11 @@
   {
    "name_en": "Seif Oufa",
    "name_ar": "سيف أوفا",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/247894.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/247894/%D8%B3%D9%8A%D9%81-%D8%A3%D9%88%D9%81%D8%A7",
+   "license": "غير محدد",
+   "team": "مودرن سبورت"
   },
   {
    "name_en": "Seif Teka",
@@ -4815,18 +4944,20 @@
   {
    "name_en": "Shady Maher",
    "name_ar": "شادي ماهر",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/222729.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/222729/%D8%B4%D8%A7%D8%AF%D9%8A-%D9%85%D8%A7%D9%87%D8%B1",
+   "license": "غير محدد",
+   "team": "وادي دجلة"
   },
   {
    "name_en": "Sharkia",
    "name_ar": "محمد أحمد شرقية",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/222785.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/222785/%D9%85%D8%AD%D9%85%D8%AF-%D8%A3%D8%AD%D9%85%D8%AF-%D8%B4%D8%B1%D9%82%D9%8A%D8%A9",
+   "license": "غير محدد",
+   "team": "مودرن سبورت"
   },
   {
    "name_en": "Sherif Ashraf",
@@ -4863,18 +4994,20 @@
   {
    "name_en": "Sobhi Soliman",
    "name_ar": "صبحي سليمان",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/220351.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/220351/%D8%B5%D8%A8%D8%AD%D9%8A-%D8%B3%D9%84%D9%8A%D9%85%D8%A7%D9%86",
+   "license": "غير محدد",
+   "team": "الاتحاد السكندري"
   },
   {
    "name_en": "Soufiane Benjdida",
    "name_ar": "سفيان بنجديدة",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/222399.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/222399/%D8%B3%D9%81%D9%8A%D8%A7%D9%86-%D8%A8%D9%86%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
+   "license": "غير محدد",
+   "team": "الأهلي"
   },
   {
    "name_en": "Strahinja Pavlović",
@@ -4895,10 +5028,10 @@
   {
    "name_en": "Sverre Nypan",
    "name_ar": "سفير نيبان",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/de/Str%C3%B8msgodset_v_Rosenborg_BK%2C_29_March_2025_%2848%29_%28Sverre_Nypan%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source": "wikimedia_commons",
+   "source_url": "https://ar.wikipedia.org/wiki/سفير_نيبان",
+   "license": "غير محدد"
   },
   {
    "name_en": "Taher Mohamed",
@@ -4919,10 +5052,11 @@
   {
    "name_en": "Tarek Mohamed",
    "name_ar": "طارق محمد",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/242994.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/242994/%D8%B7%D8%A7%D8%B1%D9%82-%D9%85%D8%AD%D9%85%D8%AF",
+   "license": "غير محدد",
+   "team": "مودرن سبورت"
   },
   {
    "name_en": "Tarek Taha",
@@ -4935,10 +5069,11 @@
   {
    "name_en": "Tawfik Mohamed",
    "name_ar": "توفيق محمد",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/235485.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/235485/%D8%AA%D9%88%D9%81%D9%8A%D9%82-%D9%85%D8%AD%D9%85%D8%AF",
+   "license": "غير محدد",
+   "team": "الأهلي"
   },
   {
    "name_en": "Teun Koopmeiners",
@@ -5187,10 +5322,11 @@
   {
    "name_en": "Youssef Wael",
    "name_ar": "يوسف وائل",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/246304.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/246304/%D9%8A%D9%88%D8%B3%D9%81-%D9%88%D8%A7%D8%A6%D9%84",
+   "license": "غير محدد",
+   "team": "الزمالك"
   },
   {
    "name_en": "Yunus Musah",
@@ -5211,10 +5347,11 @@
   {
    "name_en": "Ziad Askar",
    "name_ar": "زياد عسكر",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/244792.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/244792/%D8%B2%D9%8A%D8%A7%D8%AF-%D8%B9%D8%B3%D9%83%D8%B1",
+   "license": "غير محدد",
+   "team": "الجونة"
   },
   {
    "name_en": "Ziad Farag",
@@ -5227,18 +5364,20 @@
   {
    "name_en": "Ziad Haytham",
    "name_ar": "زياد هيثم",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/244310.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/244310/%D8%B2%D9%8A%D8%A7%D8%AF-%D9%87%D9%8A%D8%AB%D9%85",
+   "license": "غير محدد",
+   "team": "بيراميدز"
   },
   {
    "name_en": "Ziad Kamal",
    "name_ar": "زياد كمال",
-   "photo": null,
-   "source": null,
-   "source_url": null,
-   "license": null
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/156931.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/persons/156931/%D8%B2%D9%8A%D8%A7%D8%AF-%D9%83%D9%85%D8%A7%D9%84",
+   "license": "غير محدد",
+   "team": "إنبي"
   },
   {
    "name_en": "Ziad Tarek",
@@ -5274,235 +5413,56 @@
   }
  ],
  "coverage": {
-  "الأهلي": "23/39",
-  "الاتحاد السكندري": "7/28",
-  "المصري": "2/7",
-  "المقاولون العرب": "0/9",
-  "بترول أسيوط": "3/18",
-  "سيراميكا كليوباترا": "0/13",
-  "إنبي": "0/11",
-  "الجونة": "4/24",
-  "القناة": "5/21",
+  "الأهلي": "34/39",
+  "الاتحاد السكندري": "13/28",
+  "المصري": "3/7",
+  "المقاولون العرب": "3/9",
+  "بترول أسيوط": "15/18",
+  "سيراميكا كليوباترا": "2/13",
+  "إنبي": "2/11",
+  "الجونة": "14/24",
+  "القناة": "19/21",
   "غزل المحلة": "2/8",
-  "مودرن سبورت": "8/33",
+  "مودرن سبورت": "18/33",
   "البنك الأهلي": "4/11",
-  "بتروجيت": "2/15",
-  "بيراميدز": "16/30",
-  "سموحة": "5/9",
-  "طلائع الجيش": "5/20",
-  "وادي دجلة": "9/28",
-  "زد": "4/28",
-  "الزمالك": "19/32",
-  "ميلان": "14/19",
+  "بتروجيت": "9/15",
+  "بيراميدز": "28/30",
+  "سموحة": "6/9",
+  "طلائع الجيش": "11/20",
+  "وادي دجلة": "21/28",
+  "زد": "13/28",
+  "الزمالك": "29/32",
+  "ميلان": "13/19",
   "أرسنال": "18/23",
   "برشلونة": "16/23",
   "بايرن ميونخ": "12/18",
   "إنتر ميلان": "13/18",
   "يوفنتوس": "18/24",
-  "ليفربول": "16/27",
+  "ليفربول": "15/27",
   "مانشستر سيتي": "21/27",
   "مانشستر يونايتد": "22/28",
   "ريال مدريد": "19/25",
   "باريس سان جيرمان": "14/23",
-  "منتخب مصر": "15/26"
+  "منتخب مصر": "17/27"
  },
  "audit": {
-  "rule": "الصورة تتقبل بس لو صفحتها بتقول إن الشخص لاعب كرة (مركز/نادي/جنسية) + بورتريه",
-  "removed_count": 32,
-  "removed": [
-   {
-    "name_en": "Abdallah Nasib",
-    "name_ar": "عبد الله نصيب",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Abdallah_Nasib.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Abdelrahman El Khamisi",
-    "name_ar": "عبد الرحمن الخميسي",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/4/48/Khamisi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Ahmed Eid",
-    "name_ar": "أحمد عيد",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/a/ab/%D8%A3%D8%AD%D9%85%D8%AF_%D8%B9%D9%8A%D8%AF.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Ahmed Hamdi",
-    "name_ar": "أحمد حمدي",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/d/d5/%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF_%D8%AD%D9%85%D8%AF%D9%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Ahmed Reda",
-    "name_ar": "أحمد رضا",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%A3%D8%AD%D9%85%D8%AF_%D8%B1%D8%B6%D8%A7_%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D9%84%D9%8A.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Ahmed Reda Hashem",
-    "name_ar": "أحمد رضا",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%A3%D8%AD%D9%85%D8%AF_%D8%B1%D8%B6%D8%A7_%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D9%84%D9%8A.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Ali Mahmoud",
-    "name_ar": "علي محمود",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/%D8%B9%D9%84%D9%8A_%D9%85%D8%AD%D9%85%D9%88%D8%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Ange-Yoan Bonny",
-    "name_ar": "أنجي يوان بوني",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/d/de/Ange-Yoan_Bonny_Cote_D%27Ivoire_v_Ecuador_14_June_2026-54.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Ayden Heaven",
-    "name_ar": "آيدن هيفن",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ayden_Heaven_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Gerónimo Rulli",
-    "name_ar": "جيرونيمو رولي",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Geronimo_Rulli_Argentina_v_Spain_19_July_2026-267_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Giovanni Leoni",
-    "name_ar": "جيوفاني ليوني",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Presidente_Leone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Hafiz Ibrahim",
-    "name_ar": "حافظ إبراهيم",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/2/29/Hafez_Ibrahim.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Iliman Ndiaye",
-    "name_ar": "إليمان ندياي",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Iliman_Ndiaye_France_v_Senegal_16_June_2026-243.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Jeremie Frimpong",
-    "name_ar": "جيريمي فريمبونغ",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Jeremie_Frimpong_04012026_%283%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Karim El Eraki",
-    "name_ar": "كريم العراقي",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Karim_al-Iraqi%2C_Fujairah_TV_-_May_13%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Kerim Alajbegović",
-    "name_ar": "كريم ألايبغوفيتش",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/6/61/Jahresbeginnfeier_FC_RB_Salzburg_%282026-01-25_RB_Arena%29_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Kobbie Mainoo",
-    "name_ar": "كوبي ماينو",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Kobbie_Mainoo_England_v_Panama_27_June_26-052.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Koni De Winter",
-    "name_ar": "كوني دي وينتر",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/3/36/Koni_De_Winter_USMNT_v_Belgium_Mar_28_2026-36_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Maghnes Akliouche",
-    "name_ar": "ماغنيس أكليوش",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Maghnes_Akliouche_France_v_Senegal_16_June_2026-512.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Mahmoud Abdel Aziz",
-    "name_ar": "محمود عبد العزيز",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Mahmoud_Abdel_Aziz_%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D8%B1_%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Mahmoud Abdelaziz",
-    "name_ar": "محمود عبد العزيز",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Mahmoud_Abdel_Aziz_%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D8%B1_%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Manuel Akanji",
-    "name_ar": "مانويل أكانجي",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/b/b3/2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2792_%28Manuel_Akanji%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Mario Gila",
-    "name_ar": "ماريو غيلا",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/7/77/Mario_Ghella.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Matvey Safonov",
-    "name_ar": "ماتفي سافونوف",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Safonov_asse_psg_2425.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Mohamed Abdelaati",
-    "name_ar": "محمد عبد العاطي",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Anti-armor_soldiers-_Mohammed_Abdel-Atty_%26_Ibrahim_Abdel-Aal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Mohamed Ashraf",
-    "name_ar": "محمد أشرف",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/0/03/Ashraf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Mohamed Naguib",
-    "name_ar": "محمد نجيب",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/7/70/Mohamed_Naguib1952.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Mohamed Sadek",
-    "name_ar": "محمد صادق",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/d/dc/General_Mohamed_Ahmed_Sadek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Mohamed Sobhy",
-    "name_ar": "محمد صبحي",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Mohamed_Sobhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Omar Gaber",
-    "name_ar": "عمر جابر",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/7/70/Zen-Baz16_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Patrick Dorgu",
-    "name_ar": "باتريك دورغو",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/0/01/Patrick_Dorgu_Como-Lecce_30_Dec_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   },
-   {
-    "name_en": "Sverre Nypan",
-    "name_ar": "سفير نيبان",
-    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
-    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/d/de/Str%C3%B8msgodset_v_Rosenborg_BK%2C_29_March_2025_%2848%29_%28Sverre_Nypan%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-   }
+  "rule": "الصورة تتقبل بس لو صفحتها بتقول إن الشخص لاعب كرة (اسم + نادي/مركز) + بورتريه",
+  "removed_permanently": [
+   "Abdelrahman El Khamisi",
+   "Ahmed Eid",
+   "Ahmed Hamdi",
+   "Ahmed Reda",
+   "Ahmed Reda Hashem",
+   "Ali Mahmoud",
+   "Giovanni Leoni",
+   "Hafiz Ibrahim",
+   "Mahmoud Abdel Aziz",
+   "Mahmoud Abdelaziz",
+   "Mario Gila",
+   "Mohamed Ashraf",
+   "Mohamed Naguib",
+   "Mohamed Sadek"
   ],
-  "note": "31 صورة اتشالت لأني مش قدرت أتأكد من صفحتها (ويكيبيديا ردّت 429 قبل ما أتأكد) + عمر جابر (لقطة مباراة مش بورتريه). رجعتها لو تأكدت بعدين."
+  "note": "الأسماء دي صفحاتها على ويكيبيديا مش بتاعة لاعب كرة (أغلبها شخصيات بنفس الاسم) فشيلنا صورها. محمد صبحي وعمر جابر اتحلّوا بصور من في الجول."
  }
 }
