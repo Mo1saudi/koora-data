@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-18T16:50:00+02:00",
+ "updated": "2026-12-18T17:00:00+02:00",
  "channels": [
+  {
+   "name": "أون سبورت",
+   "logo": "https://i.imgur.com/NIMiorz.png",
+   "group": "مصري",
+   "urls": []
+  },
+  {
+   "name": "أون سبورت 2",
+   "logo": "https://i.imgur.com/700xW20.png",
+   "group": "مصري",
+   "urls": []
+  },
+  {
+   "name": "أون سبورت 3",
+   "logo": "https://i.imgur.com/ISOQdOJ.png",
+   "group": "مصري",
+   "urls": []
+  },
   {
    "name": "إكسترا لايف",
    "logo": "https://i.imgur.com/Cv2O0Cj.png",
@@ -184,7 +202,8 @@
    "group": "عربي رياضي",
    "urls": [
     "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/tracks-v1a1/mono.ts.m3u8",
-    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/tracks-v1/index.fmp4.m3u8"
+    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/tracks-v1/index.fmp4.m3u8",
+    "http://27.124.71.27/beIN_Sports_1/index.m3u8"
    ]
   },
   {
@@ -343,13 +362,17 @@
    "name": "بي إن سبورت إنجليزي 2",
    "logo": "https://i.imgur.com/dWNbCyx.png",
    "group": "عربي رياضي",
-   "urls": []
+   "urls": [
+    "http://27.124.71.27/beIN_Sports_2/index.m3u8"
+   ]
   },
   {
    "name": "بي إن سبورت إنجليزي 3",
    "logo": "https://i.imgur.com/7bxQaJI.png",
    "group": "عربي رياضي",
-   "urls": []
+   "urls": [
+    "http://27.124.71.27/beIN_Sports_3/index.m3u8"
+   ]
   },
   {
    "name": "الكأس 1",
@@ -454,6 +477,38 @@
    "urls": [
     "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/tracks-v1a1/mono.ts.m3u8"
    ]
+  },
+  {
+   "name": "العراقية الرياضية",
+   "logo": "https://i.imgur.com/DrrlxTO.png",
+   "group": "عربي رياضي",
+   "urls": [
+    "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8"
+   ]
+  },
+  {
+   "name": "KSA Sports 1",
+   "logo": "https://i.imgur.com/ONKNOAp.png",
+   "group": "عربي رياضي",
+   "urls": []
+  },
+  {
+   "name": "KSA Sports 2",
+   "logo": "https://i.imgur.com/v8ULLqg.png",
+   "group": "عربي رياضي",
+   "urls": []
+  },
+  {
+   "name": "KSA Sports 3",
+   "logo": "https://i.imgur.com/BXfCvez.png",
+   "group": "عربي رياضي",
+   "urls": []
+  },
+  {
+   "name": "KSA Sports 4",
+   "logo": "https://i.imgur.com/TNZEKP6.png",
+   "group": "عربي رياضي",
+   "urls": []
   },
   {
    "name": "Bahrain Sports 1",
