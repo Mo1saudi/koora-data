@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T19:48:00+02:00",
+ "updated": "2026-12-18T19:52:00+02:00",
  "source": "wikimedia_commons (صفحة اللاعب نفسه) + yallakora (صفحة قائمة النادي — الاسم والنادي مؤكدين)",
  "count": 652,
- "with_photo": 302,
+ "with_photo": 270,
  "wikimedia": 254,
  "yallakora": 48,
- "no_photo": 350,
+ "no_photo": 382,
  "note": "source وsource_url وlicense للاستخدام الداخلي فقط — التطبيق مش بيعرضهم.",
  "players": [
   {
@@ -36,10 +36,10 @@
   {
    "name_en": "Abdallah Nasib",
    "name_ar": "عبد الله نصيب",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Abdallah_Nasib.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/عبد_الله_نصيب",
-   "license": "CC BY 4.0"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Abdallah Said",
@@ -108,10 +108,10 @@
   {
    "name_en": "Abdelrahman El Khamisi",
    "name_ar": "عبد الرحمن الخميسي",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/48/Khamisi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/عبد_الرحمن_الخميسي",
-   "license": "Public domain"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Abdelrahman Magdy",
@@ -344,10 +344,10 @@
   {
    "name_en": "Ahmed Eid",
    "name_ar": "أحمد عيد",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/ab/%D8%A3%D8%AD%D9%85%D8%AF_%D8%B9%D9%8A%D8%AF.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/أحمد_عيد",
-   "license": "CC BY 3.0"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Ahmed El Saghiri",
@@ -433,10 +433,10 @@
   {
    "name_en": "Ahmed Hamdi",
    "name_ar": "أحمد حمدي",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d5/%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF_%D8%AD%D9%85%D8%AF%D9%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/أحمد_حمدي",
-   "license": "Public domain"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Ahmed Hamzawi",
@@ -522,18 +522,18 @@
   {
    "name_en": "Ahmed Reda",
    "name_ar": "أحمد رضا",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%A3%D8%AD%D9%85%D8%AF_%D8%B1%D8%B6%D8%A7_%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D9%84%D9%8A.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/أحمد_رضا",
-   "license": "Public domain"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Ahmed Reda Hashem",
    "name_ar": "أحمد رضا",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%A3%D8%AD%D9%85%D8%AF_%D8%B1%D8%B6%D8%A7_%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D9%84%D9%8A.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/أحمد_رضا",
-   "license": "Public domain"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Ahmed Refaat",
@@ -806,10 +806,10 @@
   {
    "name_en": "Ali Mahmoud",
    "name_ar": "علي محمود",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/%D8%B9%D9%84%D9%8A_%D9%85%D8%AD%D9%85%D9%88%D8%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/علي_محمود",
-   "license": "Public domain"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Ali Mahran",
@@ -976,10 +976,10 @@
   {
    "name_en": "Ange-Yoan Bonny",
    "name_ar": "أنجي يوان بوني",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/de/Ange-Yoan_Bonny_Cote_D%27Ivoire_v_Ecuador_14_June_2026-54.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/أنجي_يوان_بوني",
-   "license": "CC BY-SA 4.0"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Antoine Semenyo",
@@ -1064,10 +1064,10 @@
   {
    "name_en": "Ayden Heaven",
    "name_ar": "آيدن هيفن",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ayden_Heaven_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/آيدن_هيفن",
-   "license": "CC BY 4.0"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Ayman Amir Abdelaziz",
@@ -1787,10 +1787,10 @@
   {
    "name_en": "Gerónimo Rulli",
    "name_ar": "جيرونيمو رولي",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Geronimo_Rulli_Argentina_v_Spain_19_July_2026-267_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/جيرونيمو_رولي",
-   "license": "CC BY-SA 4.0"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Ghanam Mohamed",
@@ -1819,10 +1819,10 @@
   {
    "name_en": "Giovanni Leoni",
    "name_ar": "جيوفاني ليوني",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Presidente_Leone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/جيوفاني_ليوني",
-   "license": "Attribution"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Gonçalo Ramos",
@@ -1867,10 +1867,10 @@
   {
    "name_en": "Hafiz Ibrahim",
    "name_ar": "حافظ إبراهيم",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/29/Hafez_Ibrahim.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/حافظ_إبراهيم",
-   "license": "Public domain"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Haissem Hassan",
@@ -2165,10 +2165,10 @@
   {
    "name_en": "Iliman Ndiaye",
    "name_ar": "إليمان ندياي",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Iliman_Ndiaye_France_v_Senegal_16_June_2026-243.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/إليمان_ندياي",
-   "license": "CC BY-SA 4.0"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Illan Meslier",
@@ -2302,10 +2302,10 @@
   {
    "name_en": "Jeremie Frimpong",
    "name_ar": "جيريمي فريمبونغ",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Jeremie_Frimpong_04012026_%283%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/جيريمي_فريمبونغ",
-   "license": "CC0"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Jesse Bisiwu",
@@ -2566,10 +2566,10 @@
   {
    "name_en": "Karim El Eraki",
    "name_ar": "كريم العراقي",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Karim_al-Iraqi%2C_Fujairah_TV_-_May_13%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/كريم_العراقي",
-   "license": "CC BY 3.0"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Karim Emad",
@@ -2638,10 +2638,10 @@
   {
    "name_en": "Kerim Alajbegović",
    "name_ar": "كريم ألايبغوفيتش",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/61/Jahresbeginnfeier_FC_RB_Salzburg_%282026-01-25_RB_Arena%29_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/كريم_ألايبغوفيتش",
-   "license": "CC BY-SA 4.0"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Khaled Abdelaal",
@@ -2742,18 +2742,18 @@
   {
    "name_en": "Kobbie Mainoo",
    "name_ar": "كوبي ماينو",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Kobbie_Mainoo_England_v_Panama_27_June_26-052.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/كوبي_ماينو",
-   "license": "CC BY-SA 4.0"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Koni De Winter",
    "name_ar": "كوني دي وينتر",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/3/36/Koni_De_Winter_USMNT_v_Belgium_Mar_28_2026-36_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/كوني_دي_وينتر",
-   "license": "CC BY-SA 4.0"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Konrad Laimer",
@@ -2919,10 +2919,10 @@
   {
    "name_en": "Maghnes Akliouche",
    "name_ar": "ماغنيس أكليوش",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Maghnes_Akliouche_France_v_Senegal_16_June_2026-512.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/ماغنيس_أكليوش",
-   "license": "CC BY-SA 4.0"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Mahdy Soliman",
@@ -2945,18 +2945,18 @@
   {
    "name_en": "Mahmoud Abdel Aziz",
    "name_ar": "محمود عبد العزيز",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Mahmoud_Abdel_Aziz_%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D8%B1_%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/محمود_عبد_العزيز",
-   "license": "CC BY-SA 4.0"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Mahmoud Abdelaziz",
    "name_ar": "محمود عبد العزيز",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Mahmoud_Abdel_Aziz_%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D8%B1_%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/محمود_عبد_العزيز",
-   "license": "CC BY-SA 4.0"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Mahmoud Abou El Saoud",
@@ -3221,10 +3221,10 @@
   {
    "name_en": "Manuel Akanji",
    "name_ar": "مانويل أكانجي",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b3/2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2792_%28Manuel_Akanji%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/مانويل_أكانجي",
-   "license": "CC BY-SA 4.0"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Manuel Locatelli",
@@ -3293,10 +3293,10 @@
   {
    "name_en": "Mario Gila",
    "name_ar": "ماريو غيلا",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/77/Mario_Ghella.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/ماريو_غيلا",
-   "license": "Public domain"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Marouane Sahraoui",
@@ -3413,10 +3413,10 @@
   {
    "name_en": "Matvey Safonov",
    "name_ar": "ماتفي سافونوف",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Safonov_asse_psg_2425.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/ماتفي_سافونوف",
-   "license": "CC0"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Mazen Osama",
@@ -3582,10 +3582,10 @@
   {
    "name_en": "Mohamed Abdelaati",
    "name_ar": "محمد عبد العاطي",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Anti-armor_soldiers-_Mohammed_Abdel-Atty_%26_Ibrahim_Abdel-Aal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/محمد_عبد_العاطي",
-   "license": "Public domain"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Mohamed Abdelmoneim",
@@ -3647,10 +3647,10 @@
   {
    "name_en": "Mohamed Ashraf",
    "name_ar": "محمد أشرف",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/03/Ashraf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/محمد_أشرف",
-   "license": "CC BY-SA 4.0"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Mohamed Awad",
@@ -3835,10 +3835,10 @@
   {
    "name_en": "Mohamed Naguib",
    "name_ar": "محمد نجيب",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/70/Mohamed_Naguib1952.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/محمد_نجيب",
-   "license": "Public domain"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Mohamed Nasef",
@@ -3875,10 +3875,10 @@
   {
    "name_en": "Mohamed Sadek",
    "name_ar": "محمد صادق",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/dc/General_Mohamed_Ahmed_Sadek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/محمد_صادق",
-   "license": "Public domain"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Mohamed Salah",
@@ -3940,10 +3940,10 @@
   {
    "name_en": "Mohamed Sobhy",
    "name_ar": "محمد صبحي",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Mohamed_Sobhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/محمد_صبحي",
-   "license": "CC BY 2.0"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Mohamed Zaalouk",
@@ -4325,10 +4325,10 @@
   {
    "name_en": "Omar Gaber",
    "name_ar": "عمر جابر",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/70/Zen-Baz16_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/عمر_جابر",
-   "license": "CC BY-SA 3.0"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Omar Marmoush",
@@ -4399,10 +4399,10 @@
   {
    "name_en": "Patrick Dorgu",
    "name_ar": "باتريك دورغو",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/01/Patrick_Dorgu_Como-Lecce_30_Dec_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/باتريك_دورغو",
-   "license": "CC0"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Pau Cubarsí",
@@ -4895,10 +4895,10 @@
   {
    "name_en": "Sverre Nypan",
    "name_ar": "سفير نيبان",
-   "photo": "https://upload.wikimedia.org/wikipedia/commons/d/de/Str%C3%B8msgodset_v_Rosenborg_BK%2C_29_March_2025_%2848%29_%28Sverre_Nypan%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "source": "wikimedia_commons",
-   "source_url": "https://ar.wikipedia.org/wiki/سفير_نيبان",
-   "license": "CC BY-SA 4.0"
+   "photo": null,
+   "source": null,
+   "source_url": null,
+   "license": null
   },
   {
    "name_en": "Taher Mohamed",
@@ -5305,5 +5305,204 @@
   "ريال مدريد": "19/25",
   "باريس سان جيرمان": "14/23",
   "منتخب مصر": "15/26"
+ },
+ "audit": {
+  "rule": "الصورة تتقبل بس لو صفحتها بتقول إن الشخص لاعب كرة (مركز/نادي/جنسية) + بورتريه",
+  "removed_count": 32,
+  "removed": [
+   {
+    "name_en": "Abdallah Nasib",
+    "name_ar": "عبد الله نصيب",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Abdallah_Nasib.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Abdelrahman El Khamisi",
+    "name_ar": "عبد الرحمن الخميسي",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/4/48/Khamisi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Ahmed Eid",
+    "name_ar": "أحمد عيد",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/a/ab/%D8%A3%D8%AD%D9%85%D8%AF_%D8%B9%D9%8A%D8%AF.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Ahmed Hamdi",
+    "name_ar": "أحمد حمدي",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/d/d5/%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF_%D8%AD%D9%85%D8%AF%D9%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Ahmed Reda",
+    "name_ar": "أحمد رضا",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%A3%D8%AD%D9%85%D8%AF_%D8%B1%D8%B6%D8%A7_%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D9%84%D9%8A.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Ahmed Reda Hashem",
+    "name_ar": "أحمد رضا",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%A3%D8%AD%D9%85%D8%AF_%D8%B1%D8%B6%D8%A7_%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D9%84%D9%8A.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Ali Mahmoud",
+    "name_ar": "علي محمود",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/%D8%B9%D9%84%D9%8A_%D9%85%D8%AD%D9%85%D9%88%D8%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Ange-Yoan Bonny",
+    "name_ar": "أنجي يوان بوني",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/d/de/Ange-Yoan_Bonny_Cote_D%27Ivoire_v_Ecuador_14_June_2026-54.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Ayden Heaven",
+    "name_ar": "آيدن هيفن",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ayden_Heaven_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Gerónimo Rulli",
+    "name_ar": "جيرونيمو رولي",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Geronimo_Rulli_Argentina_v_Spain_19_July_2026-267_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Giovanni Leoni",
+    "name_ar": "جيوفاني ليوني",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Presidente_Leone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Hafiz Ibrahim",
+    "name_ar": "حافظ إبراهيم",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/2/29/Hafez_Ibrahim.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Iliman Ndiaye",
+    "name_ar": "إليمان ندياي",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Iliman_Ndiaye_France_v_Senegal_16_June_2026-243.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Jeremie Frimpong",
+    "name_ar": "جيريمي فريمبونغ",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Jeremie_Frimpong_04012026_%283%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Karim El Eraki",
+    "name_ar": "كريم العراقي",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Karim_al-Iraqi%2C_Fujairah_TV_-_May_13%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Kerim Alajbegović",
+    "name_ar": "كريم ألايبغوفيتش",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/6/61/Jahresbeginnfeier_FC_RB_Salzburg_%282026-01-25_RB_Arena%29_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Kobbie Mainoo",
+    "name_ar": "كوبي ماينو",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Kobbie_Mainoo_England_v_Panama_27_June_26-052.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Koni De Winter",
+    "name_ar": "كوني دي وينتر",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/3/36/Koni_De_Winter_USMNT_v_Belgium_Mar_28_2026-36_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Maghnes Akliouche",
+    "name_ar": "ماغنيس أكليوش",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Maghnes_Akliouche_France_v_Senegal_16_June_2026-512.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Mahmoud Abdel Aziz",
+    "name_ar": "محمود عبد العزيز",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Mahmoud_Abdel_Aziz_%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D8%B1_%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Mahmoud Abdelaziz",
+    "name_ar": "محمود عبد العزيز",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Mahmoud_Abdel_Aziz_%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D8%B1_%D9%85%D8%AD%D9%85%D9%88%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Manuel Akanji",
+    "name_ar": "مانويل أكانجي",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/b/b3/2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2792_%28Manuel_Akanji%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Mario Gila",
+    "name_ar": "ماريو غيلا",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/7/77/Mario_Ghella.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Matvey Safonov",
+    "name_ar": "ماتفي سافونوف",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Safonov_asse_psg_2425.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Mohamed Abdelaati",
+    "name_ar": "محمد عبد العاطي",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Anti-armor_soldiers-_Mohammed_Abdel-Atty_%26_Ibrahim_Abdel-Aal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Mohamed Ashraf",
+    "name_ar": "محمد أشرف",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/0/03/Ashraf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Mohamed Naguib",
+    "name_ar": "محمد نجيب",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/7/70/Mohamed_Naguib1952.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Mohamed Sadek",
+    "name_ar": "محمد صادق",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/d/dc/General_Mohamed_Ahmed_Sadek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Mohamed Sobhy",
+    "name_ar": "محمد صبحي",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Mohamed_Sobhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Omar Gaber",
+    "name_ar": "عمر جابر",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/7/70/Zen-Baz16_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Patrick Dorgu",
+    "name_ar": "باتريك دورغو",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/0/01/Patrick_Dorgu_Como-Lecce_30_Dec_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "name_en": "Sverre Nypan",
+    "name_ar": "سفير نيبان",
+    "why": "مش متأكد إن الصفحة بتاعة لاعب كرة/مش بورتريه",
+    "old_photo": "https://upload.wikimedia.org/wikipedia/commons/d/de/Str%C3%B8msgodset_v_Rosenborg_BK%2C_29_March_2025_%2848%29_%28Sverre_Nypan%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   }
+  ],
+  "note": "31 صورة اتشالت لأني مش قدرت أتأكد من صفحتها (ويكيبيديا ردّت 429 قبل ما أتأكد) + عمر جابر (لقطة مباراة مش بورتريه). رجعتها لو تأكدت بعدين."
  }
 }
