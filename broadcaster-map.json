@@ -1,40 +1,22 @@
 {
- "updated": "2026-12-18T17:35:00+02:00",
+ "updated": "2026-12-18T17:45:00+02:00",
  "source": "الناقلون الرسميون: beIN SPORTS (حصري الشرق الأوسط للدوريات الأوروبية ودوري أبطال أفريقيا)، SSC (السعودية: الدوري وكأس الملك وأبطال آسيا)، أون سبورت (الدوري المصري) | كورة بلس: بث مجاني لمباريات الدوري المصري على منصاتها (koraplus.com/livestreams ويوتيوب)",
  "map": {
   "egy.1": [
    "كورة بلس",
-   "أون سبورت"
+   "أون سبورت",
+   "أون سبورت 2"
   ],
   "ksa.1": [
    "SSC 1",
-   "SSC 2",
-   "SSC 3",
-   "SSC 4",
-   "SSC 5",
-   "SSC Extra 1",
-   "SSC Extra 2",
-   "SSC Extra 3"
+   "SSC 2"
   ],
   "ksa.kings.cup": [
    "SSC 1",
-   "SSC 2",
-   "SSC 3",
-   "SSC 4",
-   "SSC 5",
-   "SSC Extra 1",
-   "SSC Extra 2",
-   "SSC Extra 3"
+   "SSC 2"
   ],
   "afc.champions": [
    "SSC 1",
-   "SSC 2",
-   "SSC 3",
-   "SSC 4",
-   "SSC 5",
-   "SSC Extra 1",
-   "SSC Extra 2",
-   "SSC Extra 3",
    "بي إن سبورت"
   ],
   "afc.cup": [
@@ -71,7 +53,9 @@
    "بي إن سبورت"
   ],
   "uefa.champions": [
-   "بي إن سبورت"
+   "بي إن سبورت 1",
+   "بي إن سبورت 2",
+   "بي إن سبورت 3"
   ],
   "uefa.europa": [
    "بي إن سبورت"
@@ -86,7 +70,10 @@
    "بي إن سبورت"
   ],
   "eng.1": [
-   "بي إن سبورت"
+   "بي إن سبورت 1",
+   "بي إن سبورت 2",
+   "بي إن سبورت 3",
+   "بي إن سبورت 5"
   ],
   "esp.1": [
    "بي إن سبورت"
@@ -101,7 +88,7 @@
    "بي إن سبورت"
   ],
   "caf.champions": [
-   "بي إن سبورت"
+   "بي إن سبورت 1"
   ],
   "caf.confed": [
    "بي إن سبورت"
@@ -110,5 +97,119 @@
    "كورة بلس",
    "أون سبورت"
   ]
- }
+ },
+ "channels": {
+  "بي إن سبورت 1": {
+   "id": "bein1",
+   "name": "بي إن سبورت 1",
+   "in_channels": true,
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/tracks-v1a1/mono.ts.m3u8",
+    "http://27.124.71.27/beIN_Sports_1/index.m3u8"
+   ],
+   "leagues": [
+    "eng.1",
+    "uefa.champions",
+    "caf.champions"
+   ],
+   "note": "بتنقل قمة الجولة في الإنجليزي وأبطال أوروبا وأبطال أفريقيا"
+  },
+  "بي إن سبورت 2": {
+   "id": "bein2",
+   "name": "بي إن سبورت 2",
+   "in_channels": true,
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/tracks-v1a1/mono.ts.m3u8"
+   ],
+   "leagues": [
+    "eng.1",
+    "uefa.champions"
+   ],
+   "note": "ماتشات متزامنة"
+  },
+  "بي إن سبورت 3": {
+   "id": "bein3",
+   "name": "بي إن سبورت 3",
+   "in_channels": true,
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/tracks-v1a1/mono.ts.m3u8"
+   ],
+   "leagues": [
+    "eng.1",
+    "uefa.champions"
+   ],
+   "note": "ماتشات متزامنة"
+  },
+  "بي إن سبورت 5": {
+   "id": "bein5",
+   "name": "بي إن سبورت 5",
+   "in_channels": true,
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/tracks-v1a1/mono.ts.m3u8"
+   ],
+   "leagues": [
+    "eng.1"
+   ],
+   "note": "اتأكدت من مثال منشور: إيفرتون×فولهام كانت عليه"
+  },
+  "أون سبورت": {
+   "id": "on1",
+   "name": "أون سبورت",
+   "in_channels": true,
+   "urls": [],
+   "leagues": [
+    "egy.1"
+   ],
+   "note": "الناقل الرسمي للدوري المصري — مفيش بث عام متاح"
+  },
+  "أون سبورت 2": {
+   "id": "on2",
+   "name": "أون سبورت 2",
+   "in_channels": true,
+   "urls": [],
+   "leagues": [
+    "egy.1"
+   ],
+   "note": "للماتشات المتزامنة — مفيش بث عام متاح"
+  },
+  "SSC 1": {
+   "id": "ssc1",
+   "name": "SSC 1",
+   "in_channels": true,
+   "urls": [],
+   "leagues": [
+    "ksa.1",
+    "ksa.kings.cup",
+    "afc.champions"
+   ],
+   "note": "الناقل الرسمي للسعودي وأبطال آسيا — مفتوح SD ومدفوع HD، مفيش بث عام متاح"
+  },
+  "SSC 2": {
+   "id": "ssc2",
+   "name": "SSC 2",
+   "in_channels": true,
+   "urls": [],
+   "leagues": [
+    "ksa.1",
+    "ksa.kings.cup"
+   ],
+   "note": "للماتشات المتزامنة — مفيش بث عام متاح"
+  },
+  "كورة بلس": {
+   "id": "koraplus",
+   "name": "كورة بلس",
+   "in_channels": true,
+   "urls": [
+    "https://www.youtube.com/@koraplusegy/live"
+   ],
+   "type": "youtube",
+   "leagues": [
+    "egy.1",
+    "egy.2"
+   ],
+   "note": "بث مجاني على منصاتها؛ دوري المحترفين لايف على يوتيوب"
+  }
+ },
+ "match_channels": [],
+ "note": "مفيش مصدر مجاني بيدي القناة الناقلة لكل ماتش بالرقم؛ الصحافة الرياضية بتنشرها لكل ماتش على حدة (أمثلة: توتنهام×أرسنال على بي إن 1، إيفرتون×فولهام على بي إن 5، الهلال×ضمك على SSC 1). الـmap هنا على مستوى البطولة."
 }
