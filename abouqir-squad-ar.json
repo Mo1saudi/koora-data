@@ -1,0 +1,314 @@
+{
+ "updated": "2026-12-18T20:02:00+02:00",
+ "team": "abouqir",
+ "team_ar": "abouqir",
+ "source": "filgoal.com (صفحة لاعيبة النادي)",
+ "count": 38,
+ "note": "مفيش مصدر إنجليزي موثوق لأسماء اللاعيبة، فالأسماء عربية زي ما هي على في الجول. name_en فاضي لحد ما نلاقي مصدر.",
+ "players": [
+  {
+   "name_ar": "محمود جنش",
+   "name_en": "",
+   "shirt_number": "1",
+   "position_ar": "حارس مرمى",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/18589.png",
+   "source_url": "https://www.filgoal.com/persons/18589/%D9%85%D8%AD%D9%85%D9%88%D8%AF-%D8%AC%D9%86%D8%B4"
+  },
+  {
+   "name_ar": "السيد الصاوي",
+   "name_en": "",
+   "shirt_number": "16",
+   "position_ar": "حارس مرمى",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/188181.png",
+   "source_url": "https://www.filgoal.com/persons/188181/%D8%A7%D9%84%D8%B3%D9%8A%D8%AF-%D8%A7%D9%84%D8%B5%D8%A7%D9%88%D9%8A"
+  },
+  {
+   "name_ar": "محمد سعيد شيكا",
+   "name_en": "",
+   "shirt_number": "25",
+   "position_ar": "حارس مرمى",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/221766.png",
+   "source_url": "https://www.filgoal.com/persons/221766/%D9%85%D8%AD%D9%85%D8%AF-%D8%B3%D8%B9%D9%8A%D8%AF-%D8%B4%D9%8A%D9%83%D8%A7"
+  },
+  {
+   "name_ar": "محمد دبش",
+   "name_en": "",
+   "shirt_number": "4",
+   "position_ar": "مدافع",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/22406.png",
+   "source_url": "https://www.filgoal.com/persons/22406/%D9%85%D8%AD%D9%85%D8%AF-%D8%AF%D8%A8%D8%B4"
+  },
+  {
+   "name_ar": "أحمد عوض",
+   "name_en": "",
+   "shirt_number": "20",
+   "position_ar": "مدافع",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/28557.png",
+   "source_url": "https://www.filgoal.com/persons/28557/%D8%A3%D8%AD%D9%85%D8%AF-%D8%B9%D9%88%D8%B6"
+  },
+  {
+   "name_ar": "إسلام جابر",
+   "name_en": "",
+   "shirt_number": "2",
+   "position_ar": "مدافع",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/133746.png",
+   "source_url": "https://www.filgoal.com/persons/133746/%D8%A5%D8%B3%D9%84%D8%A7%D9%85-%D8%AC%D8%A7%D8%A8%D8%B1"
+  },
+  {
+   "name_ar": "جابر كامل",
+   "name_en": "",
+   "shirt_number": "3",
+   "position_ar": "مدافع",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/136530.png",
+   "source_url": "https://www.filgoal.com/persons/136530/%D8%AC%D8%A7%D8%A8%D8%B1-%D9%83%D8%A7%D9%85%D9%84"
+  },
+  {
+   "name_ar": "أحمد داهش",
+   "name_en": "",
+   "shirt_number": "27",
+   "position_ar": "مدافع",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/221970.png",
+   "source_url": "https://www.filgoal.com/persons/221970/%D8%A3%D8%AD%D9%85%D8%AF-%D8%AF%D8%A7%D9%87%D8%B4"
+  },
+  {
+   "name_ar": "أحمد فايز",
+   "name_en": "",
+   "shirt_number": "5",
+   "position_ar": "مدافع",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/235253.png",
+   "source_url": "https://www.filgoal.com/persons/235253/%D8%A3%D8%AD%D9%85%D8%AF-%D9%81%D8%A7%D9%8A%D8%B2"
+  },
+  {
+   "name_ar": "إسلام أشرف",
+   "name_en": "",
+   "shirt_number": "12",
+   "position_ar": "مدافع",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/236585.png",
+   "source_url": "https://www.filgoal.com/persons/236585/%D8%A5%D8%B3%D9%84%D8%A7%D9%85-%D8%A3%D8%B4%D8%B1%D9%81"
+  },
+  {
+   "name_ar": "محمد علاء",
+   "name_en": "",
+   "shirt_number": "6",
+   "position_ar": "مدافع",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/243879.png",
+   "source_url": "https://www.filgoal.com/persons/243879/%D9%85%D8%AD%D9%85%D8%AF-%D8%B9%D9%84%D8%A7%D8%A1"
+  },
+  {
+   "name_ar": "أيمن الجزار",
+   "name_en": "",
+   "shirt_number": "24",
+   "position_ar": "مدافع",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/246463.png",
+   "source_url": "https://www.filgoal.com/persons/246463/%D8%A3%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%B1"
+  },
+  {
+   "name_ar": "بشار الشوبكي",
+   "name_en": "",
+   "shirt_number": "",
+   "position_ar": "مدافع",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/247926.png",
+   "source_url": "https://www.filgoal.com/persons/247926/%D8%A8%D8%B4%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D9%88%D8%A8%D9%83%D9%8A"
+  },
+  {
+   "name_ar": "عماد حمدي",
+   "name_en": "",
+   "shirt_number": "8",
+   "position_ar": "وسط",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/26927.png",
+   "source_url": "https://www.filgoal.com/persons/26927/%D8%B9%D9%85%D8%A7%D8%AF-%D8%AD%D9%85%D8%AF%D9%8A"
+  },
+  {
+   "name_ar": "عماد فتحي",
+   "name_en": "",
+   "shirt_number": "17",
+   "position_ar": "وسط",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/31796.png",
+   "source_url": "https://www.filgoal.com/persons/31796/%D8%B9%D9%85%D8%A7%D8%AF-%D9%81%D8%AA%D8%AD%D9%8A"
+  },
+  {
+   "name_ar": "زياد فرج",
+   "name_en": "",
+   "shirt_number": "28",
+   "position_ar": "وسط",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/135513.png",
+   "source_url": "https://www.filgoal.com/persons/135513/%D8%B2%D9%8A%D8%A7%D8%AF-%D9%81%D8%B1%D8%AC"
+  },
+  {
+   "name_ar": "رامز ميلاد",
+   "name_en": "",
+   "shirt_number": "14",
+   "position_ar": "وسط",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/136171.png",
+   "source_url": "https://www.filgoal.com/persons/136171/%D8%B1%D8%A7%D9%85%D8%B2-%D9%85%D9%8A%D9%84%D8%A7%D8%AF"
+  },
+  {
+   "name_ar": "محمد مجدي",
+   "name_en": "",
+   "shirt_number": "",
+   "position_ar": "وسط",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/222046.png",
+   "source_url": "https://www.filgoal.com/persons/222046/%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D8%AC%D8%AF%D9%8A"
+  },
+  {
+   "name_ar": "سيف العجوز",
+   "name_en": "",
+   "shirt_number": "",
+   "position_ar": "وسط",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/222991.png",
+   "source_url": "https://www.filgoal.com/persons/222991/%D8%B3%D9%8A%D9%81-%D8%A7%D9%84%D8%B9%D8%AC%D9%88%D8%B2"
+  },
+  {
+   "name_ar": "أحمد خالد",
+   "name_en": "",
+   "shirt_number": "22",
+   "position_ar": "وسط",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/223287.png",
+   "source_url": "https://www.filgoal.com/persons/223287/%D8%A3%D8%AD%D9%85%D8%AF-%D8%AE%D8%A7%D9%84%D8%AF"
+  },
+  {
+   "name_ar": "أوتانجا مفويو",
+   "name_en": "",
+   "shirt_number": "13",
+   "position_ar": "وسط",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/223323.png",
+   "source_url": "https://www.filgoal.com/persons/223323/%D8%A3%D9%88%D8%AA%D8%A7%D9%86%D8%AC%D8%A7-%D9%85%D9%81%D9%88%D9%8A%D9%88"
+  },
+  {
+   "name_ar": "محمد أشرف أوشا",
+   "name_en": "",
+   "shirt_number": "7",
+   "position_ar": "وسط",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/223498.png",
+   "source_url": "https://www.filgoal.com/persons/223498/%D9%85%D8%AD%D9%85%D8%AF-%D8%A3%D8%B4%D8%B1%D9%81-%D8%A3%D9%88%D8%B4%D8%A7"
+  },
+  {
+   "name_ar": "فيفور أكيم",
+   "name_en": "",
+   "shirt_number": "23",
+   "position_ar": "وسط",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/236337.png",
+   "source_url": "https://www.filgoal.com/persons/236337/%D9%81%D9%8A%D9%81%D9%88%D8%B1-%D8%A3%D9%83%D9%8A%D9%85"
+  },
+  {
+   "name_ar": "يوسف حمدي",
+   "name_en": "",
+   "shirt_number": "30",
+   "position_ar": "وسط",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/236587.png",
+   "source_url": "https://www.filgoal.com/persons/236587/%D9%8A%D9%88%D8%B3%D9%81-%D8%AD%D9%85%D8%AF%D9%8A"
+  },
+  {
+   "name_ar": "سيف الدين شيكا",
+   "name_en": "",
+   "shirt_number": "21",
+   "position_ar": "وسط",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/236714.png",
+   "source_url": "https://www.filgoal.com/persons/236714/%D8%B3%D9%8A%D9%81-%D8%A7%D9%84%D8%AF%D9%8A%D9%86-%D8%B4%D9%8A%D9%83%D8%A7"
+  },
+  {
+   "name_ar": "إياد صلاح",
+   "name_en": "",
+   "shirt_number": "",
+   "position_ar": "وسط",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/241467.png",
+   "source_url": "https://www.filgoal.com/persons/241467/%D8%A5%D9%8A%D8%A7%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD"
+  },
+  {
+   "name_ar": "عمر إبراهيم",
+   "name_en": "",
+   "shirt_number": "15",
+   "position_ar": "وسط",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/242913.png",
+   "source_url": "https://www.filgoal.com/persons/242913/%D8%B9%D9%85%D8%B1-%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85"
+  },
+  {
+   "name_ar": "مصطفى شحاتة",
+   "name_en": "",
+   "shirt_number": "11",
+   "position_ar": "وسط",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/242988.png",
+   "source_url": "https://www.filgoal.com/persons/242988/%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%B4%D8%AD%D8%A7%D8%AA%D8%A9"
+  },
+  {
+   "name_ar": "زياد شاكر",
+   "name_en": "",
+   "shirt_number": "",
+   "position_ar": "وسط",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/244304.png",
+   "source_url": "https://www.filgoal.com/persons/244304/%D8%B2%D9%8A%D8%A7%D8%AF-%D8%B4%D8%A7%D9%83%D8%B1"
+  },
+  {
+   "name_ar": "زياد رياض",
+   "name_en": "",
+   "shirt_number": "",
+   "position_ar": "وسط",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/247927.png",
+   "source_url": "https://www.filgoal.com/persons/247927/%D8%B2%D9%8A%D8%A7%D8%AF-%D8%B1%D9%8A%D8%A7%D8%B6"
+  },
+  {
+   "name_ar": "برينس توينيبواه",
+   "name_en": "",
+   "shirt_number": "",
+   "position_ar": "وسط",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/249186.png",
+   "source_url": "https://www.filgoal.com/persons/249186/%D8%A8%D8%B1%D9%8A%D9%86%D8%B3-%D8%AA%D9%88%D9%8A%D9%86%D9%8A%D8%A8%D9%88%D8%A7%D9%87"
+  },
+  {
+   "name_ar": "جيديون كوفي كوايسون",
+   "name_en": "",
+   "shirt_number": "",
+   "position_ar": "وسط",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/249187.png",
+   "source_url": "https://www.filgoal.com/persons/249187/%D8%AC%D9%8A%D8%AF%D9%8A%D9%88%D9%86-%D9%83%D9%88%D9%81%D9%8A-%D9%83%D9%88%D8%A7%D9%8A%D8%B3%D9%88%D9%86"
+  },
+  {
+   "name_ar": "محمود أبو جودة",
+   "name_en": "",
+   "shirt_number": "9",
+   "position_ar": "مهاجم",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/30035.png",
+   "source_url": "https://www.filgoal.com/persons/30035/%D9%85%D8%AD%D9%85%D9%88%D8%AF-%D8%A3%D8%A8%D9%88-%D8%AC%D9%88%D8%AF%D8%A9"
+  },
+  {
+   "name_ar": "هشام رمضان",
+   "name_en": "",
+   "shirt_number": "",
+   "position_ar": "مهاجم",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/115912.png",
+   "source_url": "https://www.filgoal.com/persons/115912/%D9%87%D8%B4%D8%A7%D9%85-%D8%B1%D9%85%D8%B6%D8%A7%D9%86"
+  },
+  {
+   "name_ar": "علي حسين",
+   "name_en": "",
+   "shirt_number": "29",
+   "position_ar": "مهاجم",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/136090.png",
+   "source_url": "https://www.filgoal.com/persons/136090/%D8%B9%D9%84%D9%8A-%D8%AD%D8%B3%D9%8A%D9%86"
+  },
+  {
+   "name_ar": "خالد ربيع",
+   "name_en": "",
+   "shirt_number": "33",
+   "position_ar": "مهاجم",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/222356.png",
+   "source_url": "https://www.filgoal.com/persons/222356/%D8%AE%D8%A7%D9%84%D8%AF-%D8%B1%D8%A8%D9%8A%D8%B9"
+  },
+  {
+   "name_ar": "عبد الرحمن الدسوقي",
+   "name_en": "",
+   "shirt_number": "",
+   "position_ar": "مهاجم",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/239132.png",
+   "source_url": "https://www.filgoal.com/persons/239132/%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D8%B3%D9%88%D9%82%D9%8A"
+  },
+  {
+   "name_ar": "محمد كمارا",
+   "name_en": "",
+   "shirt_number": "38",
+   "position_ar": "مهاجم",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/247928.png",
+   "source_url": "https://www.filgoal.com/persons/247928/%D9%85%D8%AD%D9%85%D8%AF-%D9%83%D9%85%D8%A7%D8%B1%D8%A7"
+  }
+ ]
+}

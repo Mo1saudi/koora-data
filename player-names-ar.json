@@ -7,24 +7,31 @@
  "removed": 596,
  "note": "أي لاعب مش متأكد منه 100% مش موجود. لو مصدر التطبيق بيكتب الاسم الإنجليزي بصيغة تانية، المفتاح مش هيتطابق.",
  "map": {
-  "Abdallah Bakri": "عبدالله بكري",
+  "AMarwan Essam": "مروان عصام",
+  "Abdallah Bakri": "عبد الله بكري",
   "Abdallah Bostangy": "عبدالله بستانجي",
   "Abdallah El Said": "عبد الله السعيد",
   "Abdallah Nasib": "عبد الله نصيب",
   "Abdallah Said": "عبد الله السعيد",
   "Abdallah Yaisien": "عبد الله ياسين",
-  "Abdel Rahman El Banouby": "عبدالرحمن البانوبي",
+  "Abdel Rahman El Banouby": "عبد الرحمن البانوبي",
   "Abdel Rahman Ramadan": "عبد الرحمن رمضان",
   "Abdelaziz Ahmed": "عبد العزيز أحمد",
+  "Abdelaziz El Balouti": "عبد العزيز البلعوطي",
+  "Abdelgawad Taalab": "عبدالجواد تعلب",
   "Abdelkabir El Ouadi": "عبد الكبير الوادي",
   "Abdelkafi Ragab": "عبد الكافي رجب",
   "Abdelmonem Tamer": "عبد المنعم تامر",
   "Abdelrahman El Khamisi": "عبد الرحمن الخميسي",
   "Abdelrahman Magdy": "عبد الرحمن مجدي",
-  "Abdelrahman Medhat": "عبدالرحمن مدحت",
+  "Abdelrahman Medhat": "عبد الرحمن مدحت",
+  "Abdelrahman Qattawy": "عبد الرحمن قطاوي",
   "Abdelrahman Rashdan": "عبد الرحمن رشدان",
+  "Abdelrahman Samir": "عبد الرحمن سمير",
+  "Abderrahim Deghmoum": "عبد الرحيم دغموم",
   "Abdo Gouda": "عبد الرحمن رضا جودة",
   "Abdo Keshkesh": "عبد الرحمن عيسى كشكش",
+  "Abdo Nader": "عبد الوهاب نادر",
   "Abdukodir Khusanov": "عبد القادر خوسانوف",
   "Abdullah Adil": "عبد الله عادل",
   "Achraf Bencharki": "أشرف بن شرقي",
@@ -44,52 +51,70 @@
   "Ahmed Ali": "احمد علي",
   "Ahmed Arabi": "أحمد عربي",
   "Ahmed Atef": "أحمد عاطف",
+  "Ahmed Ayman": "أحمد أيمن أحمد",
   "Ahmed Ayman Mansour": "أحمد أيمن منصور",
   "Ahmed Bahbah": "أحمد بحبح",
+  "Ahmed Belhadji": "أحمد بلحاج",
   "Ahmed Belia": "أحمد بلية",
+  "Ahmed Castelo": "أحمد كاستلو",
   "Ahmed Dahroug": "أحمد دحروج",
   "Ahmed Eid": "أحمد عيد",
+  "Ahmed El Arabi": "أحمد العربي",
+  "Ahmed El Armouty": "أحمد القرموطي",
+  "Ahmed El Nafarawy": "أحمد النفراوي",
   "Ahmed El Saghiri": "أحمد الصغيري",
+  "Ahmed El Sayed": "أحمد نادر السيد",
   "Ahmed El Sheikh": "أحمد الشيخ",
   "Ahmed El Shenawy": "أحمد الشناوي",
-  "Ahmed El Shimi": "احمد الشيمى",
+  "Ahmed El Shimi": "أحمد الشيمي",
   "Ahmed Esho": "أحمد عبد الرحيم إيشو",
   "Ahmed Farouk": "أحمد فاروق",
   "Ahmed Fathy": "أحمد فتحي",
-  "Ahmed Fatouh": "أحمد أبو الفتوح",
+  "Ahmed Fatouh": "أحمد فتوح",
   "Ahmed Fawzy": "أحمد فوزي",
   "Ahmed Gamal": "أحمد جمال",
   "Ahmed Hamdi": "أحمد حمدي",
   "Ahmed Hamzawi": "أحمد حمزاوي",
+  "Ahmed Hany": "أحمد هاني",
+  "Ahmed Hegazi": "أحمد حجازي",
   "Ahmed Hossam": "أحمد حسام",
   "Ahmed Jafeli": "أحمد الجفالي",
   "Ahmed Juffali": "أحمد الجفالي",
   "Ahmed Khaled": "كباكا",
   "Ahmed Khodary": "أحمد خضري",
+  "Ahmed Madbouly": "أحمد مدبولي",
+  "Ahmed Magdy": "أحمد مجدي",
+  "Ahmed Meteb": "أحمد متعب",
   "Ahmed Nabil Koka": "أحمد نبيل كوكا",
   "Ahmed Qasem": "أحمد قاسم",
-  "Ahmed Rabie": "أحمد ربيع عطية",
+  "Ahmed Rabie": "أحمد ربيع",
   "Ahmed Ramadan": "أحمد رمضان",
   "Ahmed Reda": "أحمد رضا",
   "Ahmed Reda Hashem": "أحمد رضا",
   "Ahmed Refaat": "أحمد رفعت",
+  "Ahmed Sabeha": "أحمد صبيحة",
   "Ahmed Safwat": "أحمد صفوت",
   "Ahmed Said": "أحمد سعيد (أوكا)",
   "Ahmed Samir": "أحمد سمير",
   "Ahmed Samy": "أحمد سامي",
+  "Ahmed Sayed": "أحمد سيد زيزو",
   "Ahmed Sayed Gharib": "أحمد سيد غريب",
   "Ahmed Sherif": "أحمد شريف",
   "Ahmed Shokry": "أحمد شكري",
+  "Ahmed Sobhi": "أحمد صبحي",
   "Ahmed Subhi": "أحمد صبحي",
   "Ahmed Tarek": "أحمد طارق",
+  "Ahmed Tarek Soliman": "أحمد طارق سليمان",
   "Ahmed Tawfik": "أحمد توفيق",
+  "Ahmed Wahid": "أحمد وحيد",
+  "Ahmed Wahp": "أحمد وهب",
   "Ahmed Yasser Rayyan": "أحمد ياسر ريان",
   "Ahmed Yassin": "أحمد ياسين",
   "Ahmed Yehia": "أحمد يحيى",
   "Ahmed Yousef": "أحمد يوسف",
   "Ahmed Youssef": "أحمد يوسف",
   "Ahmed Zaki": "أحمد زكي",
-  "Ahmed Zola": "أحمد عبدالرحمن زولا",
+  "Ahmed Zola": "أحمد علاء",
   "Akram Tawfik": "أكرم توفيق",
   "Al Mokawloon Al Arab SC": "المقاولون العرب",
   "Alaa Ali": "علاء علي",
@@ -105,6 +130,7 @@
   "Ali Elfil": "علي الفيل",
   "Ali Fawzi": "علي فوزي",
   "Ali Gabr": "علي جبر",
+  "Ali Hamdi": "علي حمدي",
   "Ali Mahmoud": "علي محمود",
   "Ali Mahran": "علي مهران",
   "Ali Zazaa": "علي زعزع",
@@ -114,12 +140,17 @@
   "Altay Bayındır": "ألتاي بايندير",
   "Amad Diallo": "أماد ديالو",
   "Amara Keita": "أمارا كيتا",
-  "Amer Mohamed": "عامر عامر",
+  "Ameed Sawafta": "عميد صوافطة",
+  "Amer Mohamed": "عامر محمد عامر",
+  "Amir Medhat": "أمير مدحت",
   "Amr Barakat": "عمرو بركات",
   "Amr El Gazar": "عمرو الجزار",
+  "Amr El Saadawy": "عمرو السعداوي",
   "Amr Hossam": "عمرو حسام",
+  "Amr Kalawa": "عمرو قلاوة",
   "Amr Nasser": "عمرو ناصر",
   "Amro Tarek": "عمرو طارق",
+  "Anas Wael": "أنس وائل",
   "Andrea Cambiaso": "أندريا كامبياسو",
   "Andreas Christensen": "أندرياس كريستنسن",
   "Andrey Santos": "أندري سانتوس",
@@ -134,7 +165,7 @@
   "Arda Güler": "أردا غولر",
   "Ardon Jashari": "أردون جاشاري",
   "Arkadiusz Milik": "أركاديوش ميليك",
-  "Arnold Eba": "ارنولد ايبا",
+  "Arnold Eba": "أرنولد إيبا",
   "Aurélien Tchouaméni": "أوريلين تشواميني",
   "Austin Amutu": "أوستين أموتو",
   "Ayden Heaven": "آيدن هيفن",
@@ -142,10 +173,14 @@
   "Aymen Sfaxi": "أيمن الصفاقسي",
   "Ayyoub Bouaddi": "أيوب بوعدي",
   "Bader Mousa": "بدر موسى",
+  "Badreldin Walid": "بدر الدين وليد",
   "Bahaa Magdy": "بهاء مجدي",
+  "Baher El Mohamady": "باهر المحمدي",
+  "Bakr Fawzi": "أبو بكر فوزي",
   "Bara Sapoko Ndiaye": "بارا سابوكو ندياي",
   "Barakat Haggag": "بركات حجاج",
   "Basem Ali": "باسم علي",
+  "Belal El Sayed": "بلال السيد",
   "Benjamin Pavard": "بنجامين بافار",
   "Benjamin Šeško": "بينجامين سيسكو",
   "Bernardo Silva": "برناردو سيلفا",
@@ -194,6 +229,7 @@
   "Elliot Anderson": "إليوت أندرسون",
   "Elyes Jelassi": "إلياس الجلاصي",
   "Emad El Sayed": "عماد السيد",
+  "Emad Mayhoub": "عماد ميهوب",
   "Emam Ashour": "إمام عاشور",
   "Endrick": "إندريك",
   "Enzo Fernández": "إينزو فرنانديز",
@@ -211,6 +247,7 @@
   "Fakhreddine Ben Youssef": "فخر الدين بن يوسف",
   "Fares Hatem": "فارس حاتم",
   "Farid Shawky": "فريد شوقي",
+  "Fathy Gamal": "فتحي جمال",
   "Federico Chiesa": "فيديريكو كييزا",
   "Federico Dimarco": "فيديريكو ديماركو",
   "Federico Gatti": "فيديريكو غاتي",
@@ -245,6 +282,8 @@
   "Hamdi Marcelo": "حمدي المتولي مارسيلو",
   "Hamdy Alaa": "حمدي علاء",
   "Hamdy Fathy": "حمدي فتحي",
+  "Hamed Abdallah": "حامد عبد الله",
+  "Hamed El Gabry": "حامد خالد الجابري",
   "Hamed Mohamed Mahmoud Hamdan": "حامد حمدان",
   "Hamza Abdelkarim": "حمزة عبد الكريم",
   "Hamza Abdelkerim": "حمزة عبد الكريم",
@@ -254,14 +293,23 @@
   "Harry Maguire": "هاري ماغواير",
   "Harvey Elliott": "هارفي إليوت",
   "Hasan Tarek": "حسن طارق",
-  "Hazem Abosena": "حازم ابو سنة",
+  "Hassan Ali": "حسن علي",
+  "Hassan El Shazly": "حسن الشاذلي",
+  "Hatem Sukar": "حاتم محمد سكر",
+  "Hazem Abosena": "حازم أبو سنة",
   "Hazem Gamal": "حازم جمال",
+  "Hazem Temsah": "حازم تمساح",
+  "Hema Mohamed": "إبراهيم محمد",
   "Henrikh Mkhitaryan": "هنريخ مخيتاريان",
+  "Hesham Adel": "هشام عادل",
+  "Hesham Salah": "هشام صلاح",
   "Himid Mao": "حميد ماو",
   "Hossam Abdelmaguid": "حسام عبد المجيد",
   "Hossam Abdelmeguid": "حسام عبد المجيد",
   "Hossam Arafat": "حسام عرفات",
   "Hossam Ashraf": "حسام أشرف",
+  "Hossam Awad": "حسام عوض الله",
+  "Hossam Ghanem": "حسام غانم",
   "Hossam Greisha": "حسام جريشة",
   "Hossam Hassan": "حسام حسن",
   "Hugo Ekitike": "هيغو إيكيتيكي",
@@ -269,6 +317,7 @@
   "Hussein El Shahat": "حسين الشحات",
   "Ibrahim Adel": "إبراهيم عادل",
   "Ibrahim El Bahnasi": "إبراهيم البهنسي",
+  "Ibrahim El Sayed": "إبراهيم السيد",
   "Ibrahim Hassan": "إبراهيم حسن",
   "Ibrahim Salah": "إبراهيم صلاح",
   "Ibrahim Samy": "إبراهيم سامي",
@@ -277,7 +326,10 @@
   "Iliman Ndiaye": "إليمان ندياي",
   "Illan Meslier": "إيلان ميلييه",
   "Illia Zabarnyi": "إيليا زابارني",
+  "Islam Abdallah": "إسلام عبد الله",
+  "Islam Abdellah": "إسلام عبد اللاه",
   "Islam Abou Salima": "إسلام أبو سليمة",
+  "Islam Adel": "إسلام عادل",
   "Islam Gaber": "إسلام جابر",
   "Islam Halima": "إسلام حليمة",
   "Islam Issa": "إسلام عيسى",
@@ -317,7 +369,7 @@
   "Jérémy Jacquet": "جيريمي جاكيه",
   "Kai Havertz": "كاي هافيرتس",
   "Kalvin Phillips": "كالفين فيليبس",
-  "Kamal Aboul-Fetouh": "كمال ابو الفتوح",
+  "Kamal Aboul-Fetouh": "كمال أبو الفتوح",
   "Kamel Kaboria": "كامل كابوريا",
   "Kamil Grabara": "كاميل غرابارا",
   "Karim Adeyemi": "كريم أديمي",
@@ -332,11 +384,13 @@
   "Karim Walid": "كريم نيدفيد",
   "Karl Darlow": "كارل دارلو",
   "Kenan Yıldız": "كنان يلدز",
+  "Kenneth Semakula": "كينيث سيماكولا",
   "Kepa Arrizabalaga": "كيبا أريزابالاغا",
   "Kerim Alajbegović": "كريم ألايبغوفيتش",
   "Khaled Abdelaal": "خالد عبد العال",
   "Khaled Abdelfattah": "خالد عبد الفتاح",
   "Khaled Aboziada": "خالد أبو زيادة",
+  "Khaled Al-Nabris": "خالد النبريص",
   "Khaled El Ghandour": "خالد متولي الغندور",
   "Khaled Kamar": "خالد قمر",
   "Khaled Mosaad": "خالد مسعد",
@@ -344,6 +398,7 @@
   "Khaled Sobhi": "خالد صبحي",
   "Khaled Stouhi": "خالد سطوحي",
   "Khaled Waleed": "خالد وليد",
+  "Kheireddine Toual": "خير الدين طوال",
   "Khvicha Kvaratskhelia": "خفيتشا كفاراتسخيليا",
   "Khéphren Thuram": "كيفرين تورام",
   "Kobbie Mainoo": "كوبي ماينو",
@@ -365,7 +420,7 @@
   "Luis Hinestroza": "لويس هينستروزا",
   "Luka Modrić": "لوكا مودريتش",
   "Luke Shaw": "لوك شاو",
-  "Maata Magassa": "ماتا ماجاسا",
+  "Maata Magassa": "مُعط ماجاسا",
   "Mabululu": "مابولولو",
   "Maged Hany": "ماجد هاني",
   "Maghnes Akliouche": "ماغنيس أكليوش",
@@ -385,20 +440,21 @@
   "Mahmoud El-Wensh": "محمود حمدي الونش",
   "Mahmoud Emad": "محمود عماد",
   "Mahmoud Gad": "محمود جاد",
-  "Mahmoud Gehad": "محمود جهاد",
+  "Mahmoud Gehad": "محمد حمد",
   "Mahmoud Genish": "محمود جنش",
-  "Mahmoud Hamdy": "محمود الونش",
+  "Mahmoud Hamdy": "محمود حمدي",
   "Mahmoud Hassouna": "محمود حسونة",
   "Mahmoud Hersha": "محمد حرشة",
   "Mahmoud Kaoud": "محمود قاعود",
   "Mahmoud Mamdouh": "محمود ممدوح",
   "Mahmoud Marei": "محمود مرعي",
-  "Mahmoud Okal": "محمود علي عوكل",
+  "Mahmoud Okal": "محمود عوكل",
   "Mahmoud Ouka": "محمود اوكا",
   "Mahmoud Rizk": "محمود رزق",
   "Mahmoud Saber": "محمود صابر",
   "Mahmoud Salah": "محمود صلاح",
   "Mahmoud Shabana": "محمود شبانة",
+  "Mahmoud Shedid Kenawi": "محمود شديد قناوي",
   "Mahmoud Tobah": "محمود توبة",
   "Mahmoud Wahid": "محمود وحيد",
   "Mahmoud Zalaka": "محمود عبد الحفيظ زلاكة",
@@ -420,9 +476,10 @@
   "Martin Ødegaard": "مارتين أوديغارد",
   "Martín Zubimendi": "مارتن زوبيميندي",
   "Marwan Attia": "مروان عطية",
-  "Marwan Dawoud": "مروان داود",
+  "Marwan Dawoud": "مروان داوود",
   "Marwan Hamdy": "مروان حمدي",
   "Marwan Mohsen": "مروان محسن",
+  "Marwane Hajij": "مروان حجيج",
   "Mason Mount": "ماسون ماونت",
   "Mateo Kovačić": "ماتيو كوفاتشيتش",
   "Matheus Cunha": "ماتيوس كونيا",
@@ -430,10 +487,12 @@
   "Matteo Gabbia": "ماتيو غابيا",
   "Matthijs de Ligt": "ماتيس دي ليخت",
   "Matvey Safonov": "ماتفي سافونوف",
+  "Mawuli Wayo": "ماولي وايو",
   "Mazen Osama": "مازن اسامة",
+  "Mees Kaandorp": "ميس كاندورب",
   "Michael Olise": "مايكل أوليسه",
   "Mido Gaber": "ميدو جابر",
-  "Mido Mostafa": "مصطفى ميدو",
+  "Mido Mostafa": "ميدو مصطفى",
   "Mika Godts": "ميكا غوتس",
   "Mike Maignan": "مايك مينيان",
   "Mikel Merino": "ميكل ميرينو",
@@ -458,7 +517,7 @@
   "Mohamed Alaa": "محمد علاء",
   "Mohamed Ali Okasha": "محمد علي عكاشة",
   "Mohamed Antar": "محمد عنتر",
-  "Mohamed Ashraf": "محمد أشرف",
+  "Mohamed Ashraf": "محمد أشرف بكري",
   "Mohamed Awad": "محمد عواد",
   "Mohamed Awad (Egyptian footballer)": "محمد عواد",
   "Mohamed Bassam": "محمد بسام",
@@ -466,51 +525,81 @@
   "Mohamed Diab": "محمد دياب",
   "Mohamed Dodo": "محمد دودو",
   "Mohamed El Gabbas": "محمد الجباس",
+  "Mohamed El Kout": "محمد القط",
+  "Mohamed El Maghrabi": "محمد مغربي",
   "Mohamed El Sayed": "محمد السيد",
   "Mohamed El Shenawy": "محمد الشناوي",
   "Mohamed El-Shenawy": "محمد الشناوي",
+  "Mohamed Elneny": "محمد النني",
   "Mohamed Elshenawy": "محمد الشناوي",
+  "Mohamed Ezz": "محمد عز",
+  "Mohamed Fakhri": "محمد فخري",
   "Mohamed Farag": "محمد فرج",
   "Mohamed Farouk": "محمد فاروق",
   "Mohamed Fathallah": "محمد فتح الله كماتشو",
+  "Mohamed Fathy": "محمد فتحي",
+  "Mohamed Gamal": "محمد جمال",
   "Mohamed Hamdi": "محمد حمدي زكي",
   "Mohamed Hamdy": "محمد حمدي",
   "Mohamed Hany": "محمد هاني",
+  "Mohamed Hashem": "محمد هاشم",
   "Mohamed Helal": "محمد هلال",
+  "Mohamed Hesha": "محمد هشه",
+  "Mohamed Hussein": "محمد حسين",
   "Mohamed Ibrahim": "محمد إبراهيم",
   "Mohamed Ismail": "محمد إسماعيل",
   "Mohamed Khalifa": "محمد خليفة",
-  "Mohamed Magdy": "محمد مجدي أفشة",
+  "Mohamed Magdy": "محمد مجدي",
+  "Mohamed Makhlouf": "محمد مخلوف",
+  "Mohamed Mosaad": "محمد مسعد",
   "Mohamed Naguib": "محمد نجيب",
   "Mohamed Nasef": "محمد ناصف",
+  "Mohamed Nasr": "محمد نصر",
   "Mohamed Raafat": "محمد رأفت",
-  "Mohamed Reda": "محمد رضا بوبو",
+  "Mohamed Rabia": "محمد ربيعة",
+  "Mohamed Ragab": "محمد رجب",
+  "Mohamed Reda": "محمد رضا",
   "Mohamed Rizk": "محمد رزق",
+  "Mohamed Sabry": "محمد صبري",
   "Mohamed Sadek": "محمد صادق",
   "Mohamed Salah": "محمد صلاح",
   "Mohamed Salem": "محمد سالم",
+  "Mohamed Samir": "محمد سمير",
   "Mohamed Seha": "محمد سيحا",
   "Mohamed Shaaban": "محمد شعبان",
-  "Mohamed Shehata": "محمد شحاته",
+  "Mohamed Shehata": "محمد شحاتة",
   "Mohamed Sherif": "محمد شريف",
   "Mohamed Shokry": "محمد شكري",
   "Mohamed Sobhy": "محمد صبحي",
+  "Mohamed Tarek": "محمد طارق",
+  "Mohamed Tony": "محمد توني",
+  "Mohamed Yasser": "محمد ياسر",
   "Mohamed Zaalouk": "محمد زعلوك",
   "Mohammed El-Gabbas": "دودو الجباس",
+  "Mohammed Mazzika": "محمد مزيكا",
   "Mohammed Saleh": "محمد صالح",
   "Mohanad Lasheen": "مهند لاشين",
   "Mohanad Lashin": "مهند لاشين",
+  "Momen Awad": "مؤمن عوض",
+  "Momen Mahdy": "مؤمن مهدي",
   "Momen Rady": "مؤمن راضي",
   "Monsef Bakrar": "منصف بقرار",
   "Moro Salifu": "مورو ساليفو",
+  "Mostafa Abou El Khier": "مصطفى أبو الخير",
+  "Mostafa Ashraf": "مصطفي أشرف صبحي",
+  "Mostafa El Aash": "مصطفى العش",
   "Mostafa El Badry": "مصطفى البدري",
+  "Mostafa El Khawaga": "مصطفى الخواجة",
   "Mostafa El Zenary": "مصطفى الزناري",
   "Mostafa Fathi": "مصطفى فتحي",
   "Mostafa Gamal": "مصطفى جمال",
-  "Mostafa Hamada": "مصطفي حمادة",
+  "Mostafa Hamada": "مصطفى حماده",
   "Mostafa Ibrahim": "مصطفى إبراهيم",
   "Mostafa Kalosha": "مصطفى كالوشا",
   "Mostafa Mahmoud": "مصطفى محمود",
+  "Mostafa Makhlouf": "مصطفى مخلوف",
+  "Mostafa Moawad": "مصطفى معوض",
+  "Mostafa Mohamed": "مصطفى محمد",
   "Mostafa Saad": "مصطفى سعد ميسي",
   "Mostafa Sadafa": "مصطفى صدفة",
   "Mostafa Shobeir": "مصطفى شوبير",
@@ -518,7 +607,10 @@
   "Mostafa Soltan": "مصطفى سلطان",
   "Mostafa Zico": "مصطفى زيكو",
   "Mostafa Ziko": "مصطفى زيكو",
+  "Mounder Temine": "منذر طمين",
   "Moussa Diawara": "موسى دياوارا",
+  "Moussa Mohamed": "موسى محمد",
+  "Moustafa Zeidan": "مصطفى زيدان",
   "Musab Al-Battat": "مصعب البطاط",
   "Myles Lewis-Skelly": "مايلز لويس سكيلي",
   "Nabil Emad": "نبيل عماد",
@@ -534,16 +626,20 @@
   "Nour Alaa": "نور علاء",
   "Nour El Sayed": "نور السيد",
   "Noussair Mazraoui": "نصير مزراوي",
-  "Oday Dabbagh": "عدي دباغ",
+  "Oday Dabbagh": "عدي الدباغ",
   "Odeh Fakhoury": "عودة الفاخوري",
   "Omar Abdulaziz": "عمر عبد العزيز",
+  "Omar Adly": "عمر عدلي",
   "Omar El Saaiy": "عمر الساعي",
   "Omar El Said": "عمر السعيد",
   "Omar Faraj": "عمر فرج",
   "Omar Fayed": "عمر فايد",
   "Omar Gaber": "عمر جابر",
+  "Omar Khedr": "عمر خضر",
   "Omar Marmoush": "عمر مرموش",
   "Omar Moawad": "عمر سيد معوض",
+  "Omar Radwan": "عمر رضوان",
+  "Omar Reda": "عمر رضا",
   "Omar Salah": "عمر صلاح",
   "Omari Hutchinson": "أوماري هاتشينسون",
   "Osama Faisal": "أسامة فيصل",
@@ -564,14 +660,19 @@
   "Quentin Ndjantou": "كوانتين ندجانتو",
   "Rafaat Khalil": "رأفت خليل",
   "Raffaele Di Gennaro": "رافاييل دي جينارو",
+  "Ragab Nabil": "رجب نبيل",
+  "Ramadan Mostafa": "رمضان مصطفى",
   "Ramadan Sobhi": "رمضان صبحي",
   "Ramy Rabia": "رامي ربيعة",
   "Ramzy Khaled": "رمزي خالد",
   "Randal Kolo Muani": "راندال كولو مواني",
   "Raphinha": "رافينيا",
+  "Rashad El Metwaly": "رشاد المتولي",
+  "Rasheed Ahmed": "رشيد أحمد",
   "Rayan Aït-Nouri": "ريان آيت نوري",
   "Rayan Cherki": "ريان شرقي",
   "Razack Cissé": "رزاق سيسيه",
+  "Reda El Sayed": "رضا السيد",
   "Reda El-Weshi": "رضا الويشي",
   "Reda Salah": "رضا صلاح",
   "Reda Slim": "رضا سليم",
@@ -583,17 +684,19 @@
   "Ronald Araújo": "رونالد أراوخو",
   "Roony Bardghji": "روني بردغجي",
   "Ruben Loftus-Cheek": "روبن لوفتوس-تشيك",
-  "Rudolf Mensah": "رودلف منساه",
+  "Rudolf Mensah": "رودولف مينساه",
   "Ryan Gravenberch": "ريان خرافنبيرخ",
   "Rúben Dias": "روبن دياز",
   "Saad Samir": "سعد سمير",
   "Saber El Shimi": "صابر الشيمي",
   "Sabri Raheel": "صبري رحيل",
   "Sacha Boey": "ساشا بوي",
+  "Salah Bouchama": "صلاح بوشامة",
   "Salah Mohsen": "صلاح محسن",
   "Sameh Ibrahim": "سامح إبراهيم",
   "Samir Mohamed": "سمير محمد",
   "Samuel Chukwueze": "صامويل تشوكويزي",
+  "Sayed Sobhy": "سيد صبحي",
   "Saïdou Simporé": "سعيدو سيمبوري",
   "Seif Gaafar": "سيف جعفر",
   "Seif Oufa": "سيف أوفا",
@@ -634,10 +737,12 @@
   "Vitinha": "فيتينيا",
   "Vitor Reis": "فيتور ريس",
   "Vítězslav Jaroš": "فيتيزسلاف ياروش",
+  "Wajdi Nabhan": "وجدي نبهان",
   "Walid El Karti": "وليد الكرتي",
   "Warren Zaïre-Emery": "وارن زائير إيمري",
   "Wataru Endo": "واتارو إندو",
   "Weston McKennie": "وستون مكيني",
+  "Wilfried Teukeu": "ويلفرد تيكو",
   "William Saliba": "وليم صليبا",
   "Willian Pacho": "ويليان باتشو",
   "Wojciech Szczęsny": "فويتشيك شتشيسني",
@@ -645,12 +750,15 @@
   "Yan Diomande": "يان ديوماندي",
   "Yasser Ibrahim": "ياسر إبراهيم",
   "Yassin Marei": "ياسين مرعي",
+  "Yehia Mostafa": "يحيى مصطفى",
+  "Yehia Zakaria": "يحيى زكريا",
   "Youri Tielemans": "يوري تيليمانس",
   "Youssef Ibrahim Mesho": "يوسف ميشو",
   "Youssef Ibrahim Obama": "يوسف إبراهيم أوباما",
   "Youssef Osama": "يوسف أسامة نبيه",
   "Youssef Wael": "يوسف وائل",
   "Yunus Musah": "يونس موسى",
+  "Zaghloul El Zoughbi": "زغلول الزغبي",
   "Zeki Çelik": "زكي شيليك",
   "Ziad Askar": "زياد عسكر",
   "Ziad Farag": "زياد فرج",
@@ -944,6 +1052,42 @@
     "name_en": "Ahmed Eid",
     "name_ar": "أحمد عيد",
     "no": "77"
+   },
+   {
+    "name_en": "Islam Abdellah",
+    "name_ar": "إسلام عبد اللاه"
+   },
+   {
+    "name_en": "Mohamed Tony",
+    "name_ar": "محمد توني"
+   },
+   {
+    "name_en": "Anas Wael",
+    "name_ar": "أنس وائل"
+   },
+   {
+    "name_en": "Mohamed Fakhri",
+    "name_ar": "محمد فخري"
+   },
+   {
+    "name_en": "Ahmed El Arabi",
+    "name_ar": "أحمد العربي"
+   },
+   {
+    "name_en": "Ahmed El Sayed",
+    "name_ar": "أحمد السيد"
+   },
+   {
+    "name_en": "Momen Awad",
+    "name_ar": "مؤمن عوض"
+   },
+   {
+    "name_en": "Kenneth Semakula",
+    "name_ar": "كينيث سيماكولا"
+   },
+   {
+    "name_en": "Mostafa Moawad",
+    "name_ar": "مصطفى معوض"
    }
   ],
   "المصري": [
@@ -974,6 +1118,94 @@
    {
     "name_en": "Ziad Farag",
     "name_ar": "زياد فرج"
+   },
+   {
+    "name_en": "Baher El Mohamady",
+    "name_ar": "باهر المحمدي"
+   },
+   {
+    "name_en": "Mohamed Shokry",
+    "name_ar": "محمد شكري"
+   },
+   {
+    "name_en": "Khaled Sobhi",
+    "name_ar": "خالد صبحي"
+   },
+   {
+    "name_en": "Mohamed Makhlouf",
+    "name_ar": "محمد مخلوف"
+   },
+   {
+    "name_en": "Hassan Ali",
+    "name_ar": "حسن علي"
+   },
+   {
+    "name_en": "Salah Mohsen",
+    "name_ar": "صلاح محسن"
+   },
+   {
+    "name_en": "Karim Bambo",
+    "name_ar": "كريم بامبو"
+   },
+   {
+    "name_en": "Mostafa Abou El Khier",
+    "name_ar": "مصطفى أبو الخير"
+   },
+   {
+    "name_en": "Amr El Saadawy",
+    "name_ar": "عمرو السعداوي"
+   },
+   {
+    "name_en": "Ahmed El Armouty",
+    "name_ar": "أحمد القرموطي"
+   },
+   {
+    "name_en": "Mahmoud Hamdy",
+    "name_ar": "محمود حمدي"
+   },
+   {
+    "name_en": "Ameed Sawafta",
+    "name_ar": "عميد صوافطة"
+   },
+   {
+    "name_en": "Kheireddine Toual",
+    "name_ar": "خير الدين طوال"
+   },
+   {
+    "name_en": "Moustafa Zeidan",
+    "name_ar": "مصطفى زيدان"
+   },
+   {
+    "name_en": "Mounder Temine",
+    "name_ar": "منذر طمين"
+   },
+   {
+    "name_en": "Mohamed Seha",
+    "name_ar": "محمد سيحا"
+   },
+   {
+    "name_en": "Mohamed Hashem",
+    "name_ar": "محمد هاشم"
+   },
+   {
+    "name_en": "Abderrahim Deghmoum",
+    "name_ar": "عبد الرحيم دغموم"
+   },
+   {
+    "name_en": "Mohamed Shehata",
+    "name_ar": "محمد شحاتة"
+   },
+   {
+    "name_en": "Mostafa El Aash",
+    "name_ar": "مصطفى العش"
+   },
+   {
+    "name_en": "Abdo Nader",
+    "name_ar": "عبد الوهاب نادر"
+   },
+   {
+    "name_en": "Ahmed Wahp",
+    "name_ar": "أحمد وهب"
    }
   ],
   "المقاولون العرب": [
@@ -1104,6 +1336,22 @@
     "name_en": "Mahmoud Okal",
     "name_ar": "محمود علي عوكل",
     "no": "24"
+   },
+   {
+    "name_en": "Ahmed Magdy",
+    "name_ar": "أحمد مجدي"
+   },
+   {
+    "name_en": "Fathy Gamal",
+    "name_ar": "فتحي جمال"
+   },
+   {
+    "name_en": "Mohamed Hesha",
+    "name_ar": "محمد هشه"
+   },
+   {
+    "name_en": "Bakr Fawzi",
+    "name_ar": "أبو بكر فوزي"
    }
   ],
   "سيراميكا كليوباترا": [
@@ -1158,6 +1406,42 @@
    {
     "name_en": "Salah Mohsen",
     "name_ar": "صلاح محسن"
+   },
+   {
+    "name_en": "Ahmed Hany",
+    "name_ar": "أحمد هاني"
+   },
+   {
+    "name_en": "Ragab Nabil",
+    "name_ar": "رجب نبيل"
+   },
+   {
+    "name_en": "Ahmed Belhadji",
+    "name_ar": "أحمد بلحاج"
+   },
+   {
+    "name_en": "Mohamed Tarek",
+    "name_ar": "محمد طارق"
+   },
+   {
+    "name_en": "Hema Mohamed",
+    "name_ar": "إبراهيم محمد"
+   },
+   {
+    "name_en": "Khaled Al-Nabris",
+    "name_ar": "خالد النبريص"
+   },
+   {
+    "name_en": "Hussein El Sayed",
+    "name_ar": "حسين السيد"
+   },
+   {
+    "name_en": "Amr Kalawa",
+    "name_ar": "عمرو قلاوة"
+   },
+   {
+    "name_en": "Mohamed El Maghrabi",
+    "name_ar": "محمد مغربي"
    }
   ],
   "إنبي": [
@@ -1204,6 +1488,46 @@
    {
     "name_en": "Mohamed Hamdy",
     "name_ar": "محمد حمدي"
+   },
+   {
+    "name_en": "Abdelrahman Samir",
+    "name_ar": "عبد الرحمن سمير"
+   },
+   {
+    "name_en": "Ahmed Sabeha",
+    "name_ar": "أحمد صبيحة"
+   },
+   {
+    "name_en": "Hesham Adel",
+    "name_ar": "هشام عادل"
+   },
+   {
+    "name_en": "Emad Mayhoub",
+    "name_ar": "عماد ميهوب"
+   },
+   {
+    "name_en": "Reda El Sayed",
+    "name_ar": "رضا السيد"
+   },
+   {
+    "name_en": "Mohamed Samir",
+    "name_ar": "محمد سمير"
+   },
+   {
+    "name_en": "Hamed Abdallah",
+    "name_ar": "حامد عبد الله"
+   },
+   {
+    "name_en": "Ramadan Mostafa",
+    "name_ar": "رمضان مصطفى"
+   },
+   {
+    "name_en": "Hazem Temsah",
+    "name_ar": "حازم تمساح"
+   },
+   {
+    "name_en": "Hossam Ghanem",
+    "name_ar": "حسام غانم"
    }
   ],
   "الجونة": [
@@ -1313,6 +1637,30 @@
     "name_en": "Ahmed Gamal",
     "name_ar": "أحمد جمال",
     "no": "70"
+   },
+   {
+    "name_en": "Abdelgawad Taalab",
+    "name_ar": "عبدالجواد تعلب"
+   },
+   {
+    "name_en": "Marwan Mohsen",
+    "name_ar": "مروان محسن"
+   },
+   {
+    "name_en": "Belal El Sayed",
+    "name_ar": "بلال السيد"
+   },
+   {
+    "name_en": "AMarwan Essam",
+    "name_ar": "مروان عصام"
+   },
+   {
+    "name_en": "Wilfried Teukeu",
+    "name_ar": "ويلفرد تيكو"
+   },
+   {
+    "name_en": "Badreldin Walid",
+    "name_ar": "بدر الدين وليد"
    }
   ],
   "القناة": [
@@ -1420,6 +1768,30 @@
     "name_en": "Mohamed Helal",
     "name_ar": "محمد هلال",
     "no": "66"
+   },
+   {
+    "name_en": "Momen Mahdy",
+    "name_ar": "مؤمن مهدي"
+   },
+   {
+    "name_en": "Mohamed El Kout",
+    "name_ar": "محمد القط"
+   },
+   {
+    "name_en": "Mawuli Wayo",
+    "name_ar": "ماولي وايو"
+   },
+   {
+    "name_en": "Ibrahim El Sayed",
+    "name_ar": "إبراهيم السيد"
+   },
+   {
+    "name_en": "Ahmed Castelo",
+    "name_ar": "أحمد كاستلو"
+   },
+   {
+    "name_en": "Hassan El Shazly",
+    "name_ar": "حسن الشاذلي"
    }
   ],
   "غزل المحلة": [
@@ -1455,6 +1827,18 @@
     "name_en": "Mohamed Ashraf",
     "name_ar": "محمد أشرف",
     "no": "15"
+   },
+   {
+    "name_en": "Ahmed El Nafarawy",
+    "name_ar": "أحمد النفراوي"
+   },
+   {
+    "name_en": "Yehia Zakaria",
+    "name_ar": "يحيى زكريا"
+   },
+   {
+    "name_en": "Amer Mohamed",
+    "name_ar": "عامر محمد عامر"
    }
   ],
   "مودرن سبورت": [
@@ -1600,6 +1984,34 @@
     "name_en": "Seif Oufa",
     "name_ar": "سيف أوفا",
     "no": "74"
+   },
+   {
+    "name_en": "Mohamed Sabry",
+    "name_ar": "محمد صبري"
+   },
+   {
+    "name_en": "Ahmed Youssef",
+    "name_ar": "أحمد يوسف"
+   },
+   {
+    "name_en": "Mostafa Ashraf",
+    "name_ar": "مصطفي أشرف صبحي"
+   },
+   {
+    "name_en": "Mahmoud El Zanfaly",
+    "name_ar": "محمود الزنفلي"
+   },
+   {
+    "name_en": "Mohamed Mosaad",
+    "name_ar": "محمد مسعد"
+   },
+   {
+    "name_en": "Mostafa Makhlouf",
+    "name_ar": "مصطفى مخلوف"
+   },
+   {
+    "name_en": "Sayed Sobhy",
+    "name_ar": "سيد صبحي"
    }
   ],
   "البنك الأهلي": [
@@ -1646,6 +2058,66 @@
    {
     "name_en": "Osama Faisal",
     "name_ar": "أسامة فيصل"
+   },
+   {
+    "name_en": "Ahmed Sobhi",
+    "name_ar": "أحمد صبحي"
+   },
+   {
+    "name_en": "Mohamed Nasr",
+    "name_ar": "محمد نصر"
+   },
+   {
+    "name_en": "Hesham Salah",
+    "name_ar": "هشام صلاح"
+   },
+   {
+    "name_en": "Rashad El Metwaly",
+    "name_ar": "رشاد المتولي"
+   },
+   {
+    "name_en": "Ahmed Meteb",
+    "name_ar": "أحمد متعب"
+   },
+   {
+    "name_en": "Ali Hamdi",
+    "name_ar": "علي حمدي"
+   },
+   {
+    "name_en": "Salah Bouchama",
+    "name_ar": "صلاح بوشامة"
+   },
+   {
+    "name_en": "Amir Medhat",
+    "name_ar": "أمير مدحت"
+   },
+   {
+    "name_en": "Ahmed Madbouly",
+    "name_ar": "أحمد مدبولي"
+   },
+   {
+    "name_en": "Abdelaziz El Balouti",
+    "name_ar": "عبد العزيز البلعوطي"
+   },
+   {
+    "name_en": "Hatem Sukar",
+    "name_ar": "حاتم محمد سكر"
+   },
+   {
+    "name_en": "Ahmed Yasser Rayyan",
+    "name_ar": "أحمد ياسر ريان"
+   },
+   {
+    "name_en": "Ahmed Tarek Soliman",
+    "name_ar": "أحمد طارق سليمان"
+   },
+   {
+    "name_en": "Mohamed Reda",
+    "name_ar": "محمد رضا"
+   },
+   {
+    "name_en": "Mohamed Gamal",
+    "name_ar": "محمد جمال"
    }
   ],
   "بتروجيت": [
@@ -1718,6 +2190,22 @@
     "name_en": "Samir Mohamed",
     "name_ar": "سمير محمد",
     "no": "99"
+   },
+   {
+    "name_en": "Islam Abdallah",
+    "name_ar": "إسلام عبد الله"
+   },
+   {
+    "name_en": "Mahmoud Shedid Kenawi",
+    "name_ar": "محمود شديد قناوي"
+   },
+   {
+    "name_en": "Mostafa El Badry",
+    "name_ar": "مصطفى البدري"
+   },
+   {
+    "name_en": "Omar Reda",
+    "name_ar": "عمر رضا"
    }
   ],
   "بيراميدز": [
@@ -2032,6 +2520,42 @@
     "name_en": "Ayman Amir Abdelaziz",
     "name_ar": "أيمن أمير عبد العزيز",
     "no": "33"
+   },
+   {
+    "name_en": "Omar Radwan",
+    "name_ar": "عمر رضوان"
+   },
+   {
+    "name_en": "Ahmed Wahid",
+    "name_ar": "أحمد وحيد"
+   },
+   {
+    "name_en": "Hamed El Gabry",
+    "name_ar": "حامد خالد الجابري"
+   },
+   {
+    "name_en": "Mostafa El Khawaga",
+    "name_ar": "مصطفى الخواجة"
+   },
+   {
+    "name_en": "Zaghloul El Zoughbi",
+    "name_ar": "زغلول الزغبي"
+   },
+   {
+    "name_en": "Mohamed Yasser",
+    "name_ar": "محمد ياسر"
+   },
+   {
+    "name_en": "Yehia Mostafa",
+    "name_ar": "يحيى مصطفى"
+   },
+   {
+    "name_en": "Hossam Awad",
+    "name_ar": "حسام عوض الله"
+   },
+   {
+    "name_en": "Mohamed Magdy",
+    "name_ar": "محمد مجدي"
    }
   ],
   "وادي دجلة": [
@@ -2163,6 +2687,34 @@
     "name_en": "Ahmed El Shimi",
     "name_ar": "احمد الشيمى",
     "no": "44"
+   },
+   {
+    "name_en": "Omar Adly",
+    "name_ar": "عمر عدلي"
+   },
+   {
+    "name_en": "Islam Adel",
+    "name_ar": "إسلام عادل"
+   },
+   {
+    "name_en": "Ahmed Ayman",
+    "name_ar": "أحمد أيمن أحمد"
+   },
+   {
+    "name_en": "Mohamed Ragab",
+    "name_ar": "محمد رجب"
+   },
+   {
+    "name_en": "Mohamed Fathy",
+    "name_ar": "محمد فتحي"
+   },
+   {
+    "name_en": "Mees Kaandorp",
+    "name_ar": "ميس كاندورب"
+   },
+   {
+    "name_en": "Abdelrahman Qattawy",
+    "name_ar": "عبد الرحمن قطاوي"
    }
   ],
   "زد": [
@@ -2293,6 +2845,54 @@
     "name_en": "Mahmoud Ouka",
     "name_ar": "محمود اوكا",
     "no": "74"
+   },
+   {
+    "name_en": "Mohamed Hussein",
+    "name_ar": "محمد حسين"
+   },
+   {
+    "name_en": "Ahmed Tarek",
+    "name_ar": "أحمد طارق"
+   },
+   {
+    "name_en": "Mohammed Mazzika",
+    "name_ar": "محمد مزيكا"
+   },
+   {
+    "name_en": "Mohamed Ezz",
+    "name_ar": "محمد عز"
+   },
+   {
+    "name_en": "Hamdy Alaa",
+    "name_ar": "حمدي علاء"
+   },
+   {
+    "name_en": "Mohamed Rabia",
+    "name_ar": "محمد ربيعة"
+   },
+   {
+    "name_en": "Rasheed Ahmed",
+    "name_ar": "رشيد أحمد"
+   },
+   {
+    "name_en": "Ahmed El Sayed",
+    "name_ar": "أحمد نادر السيد"
+   },
+   {
+    "name_en": "Moussa Mohamed",
+    "name_ar": "موسى محمد"
+   },
+   {
+    "name_en": "Omar Khedr",
+    "name_ar": "عمر خضر"
+   },
+   {
+    "name_en": "Marwane Hajij",
+    "name_ar": "مروان حجيج"
+   },
+   {
+    "name_en": "Wajdi Nabhan",
+    "name_ar": "وجدي نبهان"
    }
   ],
   "الزمالك": [
