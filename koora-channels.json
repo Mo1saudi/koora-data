@@ -1,0 +1,519 @@
+{
+ "updated": "2026-12-18T16:45:00+02:00",
+ "channels": [
+  {
+   "name": "Alkass SHOOF",
+   "logo": "https://shoof.alkass.net/assets/images/shoof.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "Alkass SHOOF 2",
+   "logo": "https://shoof.alkass.net/assets/images/shoof2.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "Alkass SHOOF 3",
+   "logo": "https://shoof.alkass.net/assets/images/shoof3.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "Bahrain Sports 1",
+   "logo": "https://i.imgur.com/fBpLsbC.png",
+   "group": "رياضة",
+   "urls": [
+    "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/chunklist_w313193462_b1307000.m3u8"
+   ]
+  },
+  {
+   "name": "Bahrain Sports 2",
+   "logo": "https://i.imgur.com/ZkuZmIo.png",
+   "group": "رياضة",
+   "urls": [
+    "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/chunklist_w238282360_b2487000.m3u8"
+   ]
+  },
+  {
+   "name": "Jordan Sport",
+   "logo": "https://i.imgur.com/2EmrZPQ.png",
+   "group": "رياضة",
+   "urls": [
+    "https://jrtv-live.ercdn.net/jordansporthd/jordansporthd_1080p.m3u8"
+   ]
+  },
+  {
+   "name": "KTV Sport",
+   "logo": "https://i.imgur.com/R1hGX1d.png",
+   "group": "رياضة",
+   "urls": [
+    "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist_b350000_t64MjQwcA==.m3u8"
+   ]
+  },
+  {
+   "name": "KTV Sport Plus",
+   "logo": "https://i.imgur.com/l4oX0gf.png",
+   "group": "رياضة",
+   "urls": [
+    "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist_b350000_t64MjQwcA==.m3u8"
+   ]
+  },
+  {
+   "name": "beIN Sports",
+   "logo": "https://i.imgur.com/RLrMBlm.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "beIN Sports 1",
+   "logo": "https://i.imgur.com/Vtk2cGI.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/tracks-v1/index.fmp4.m3u8",
+    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "beIN Sports 2",
+   "logo": "https://i.imgur.com/vUJZSvs.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "beIN Sports 3",
+   "logo": "https://i.imgur.com/UYSMao3.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "beIN Sports 4",
+   "logo": "https://i.imgur.com/vwAgJNi.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "beIN Sports 5",
+   "logo": "https://i.imgur.com/2Rha5aY.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "beIN Sports 6",
+   "logo": "https://i.imgur.com/0wBdLYb.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "beIN Sports 7",
+   "logo": "https://i.imgur.com/iODFwZi.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "beIN Sports 8",
+   "logo": "https://i.imgur.com/CaFEyVn.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "beIN Sports English 1",
+   "logo": "https://i.imgur.com/uqVwDrB.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "beIN Sports News",
+   "logo": "https://i.imgur.com/ZNjQzR5.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "beIN Sports Xtra 1",
+   "logo": "https://i.imgur.com/O9lTxQA.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "beIN Sports Xtra 2",
+   "logo": "https://i.imgur.com/08Y2CW1.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "beIN Sports Xtra 3",
+   "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/logos-_beINSPORTSXTRA3.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "beIN Sports Xtra 4",
+   "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRclZPKBJ19uLwHVtsdzc0a_SMaxHne7MiyG8KRmB-FlkPwiEMF6YXpp5pG&s=10",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "beIN Sports Xtra 5",
+   "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSkp6IxRtgjtowTSi2Kc4dwr7IQTWeksc74Dhwczn7xmHUdLtK78r_lVA&s=10",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "beIN Sports Xtra 6",
+   "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTgsn6DAZ83OYm60D1GTM45z_7Gwg3Mj7hz-SXQ7kCF2bZOx2ZrOo4LnE&s=10",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "beIN Sports Xtra 7",
+   "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_07_bein.com_.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "beIN Sports Xtra 8",
+   "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_08_Bein.com_.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "beIN Sports Xtra 9",
+   "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_Digital_09_Bein.com_.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "الكأس 1",
+   "logo": "https://i.imgur.com/10mmlha.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "الكأس 10",
+   "logo": "https://i.imgur.com/zbWYks3.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_10/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "الكأس 2",
+   "logo": "https://i.imgur.com/8w61kFX.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_2/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "الكأس 3",
+   "logo": "https://i.imgur.com/d57BdFh.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_3/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "الكأس 4",
+   "logo": "https://i.imgur.com/iDL65Wu.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_4/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "الكأس 5",
+   "logo": "https://i.imgur.com/6RGNGsM.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_5/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "الكأس 6",
+   "logo": "https://i.imgur.com/CrPSPSC.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_6/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "الكأس 7",
+   "logo": "https://i.imgur.com/3eyHP3S.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "الكأس 8",
+   "logo": "https://i.imgur.com/ADQkn9l.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_8/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "الكأس 9",
+   "logo": "https://i.imgur.com/HZmyKrS.png",
+   "group": "رياضة",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_9/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "برايم",
+   "logo": "https://prime1tv.com/wp-content/uploads/2025/12/7-1.png",
+   "group": "عام",
+   "urls": [
+    "https://cdn.bestream.io/prime/prime.m3u8"
+   ]
+  },
+  {
+   "name": "قناة الرياضية",
+   "logo": "https://i.imgur.com/XjzK3gZ.png",
+   "group": "رياضة",
+   "urls": [
+    "http://149.100.11.252:8000/play/a065/94762759.m3u8"
+   ]
+  },
+  {
+   "name": "قناة عمان الرياضية",
+   "logo": "https://i.imgur.com/1omi7p8.png",
+   "group": "رياضة",
+   "urls": [
+    "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist_b4500000.m3u8"
+   ]
+  },
+  {
+   "name": "Aghapy TV",
+   "logo": "https://upload.wikimedia.org/wikipedia/en/e/eb/AghapyTV.jpg",
+   "group": "ديني",
+   "urls": [
+    "https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/chunklist_w274294907_b2628000_slar.m3u8"
+   ]
+  },
+  {
+   "name": "Alfath Sonnah TV",
+   "logo": "https://i.imgur.com/7VYJStp.png",
+   "group": "ديني",
+   "urls": [
+    "https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8"
+   ]
+  },
+  {
+   "name": "Coptic TV",
+   "logo": "https://www.ctvchannel.tv/images/CTV-logo-white.png",
+   "group": "ديني",
+   "urls": [
+    "https://ctv.icopts.app/CTV/tracks-v1/index.fmp4.m3u8"
+   ]
+  },
+  {
+   "name": "El Radio 9090 FM",
+   "logo": "https://www.9090.fm/images/logo.png",
+   "group": "موسيقى",
+   "urls": [
+    "https://9090video.mobtada.com/hls/0/stream.m3u8"
+   ]
+  },
+  {
+   "name": "Extra Live",
+   "logo": "https://i.imgur.com/Cv2O0Cj.png",
+   "group": "أخبار",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_live/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "Huda TV",
+   "logo": "https://i.imgur.com/1UUjU26.png",
+   "group": "ديني",
+   "urls": [
+    "https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8"
+   ]
+  },
+  {
+   "name": "Hya TV",
+   "logo": "https://i.imgur.com/XjBIi0e.png",
+   "group": "ترفيه",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/eg/xx/hya/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "MBC 1 Egypt",
+   "logo": "https://i.imgur.com/CiA3plN.png",
+   "group": "عام",
+   "urls": [
+    "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/manifest/video/1080p2400kbps/video.m3u8"
+   ]
+  },
+  {
+   "name": "NogoumFMTV",
+   "logo": "https://i.imgur.com/krp3kgv.png",
+   "group": "موسيقى",
+   "urls": [
+    "https://nogoumtv.nrpstream.com/hls/0/stream.m3u8"
+   ]
+  },
+  {
+   "name": "Watan TV",
+   "logo": "https://i.imgur.com/pZyKaUH.png",
+   "group": "عام",
+   "urls": [
+    "https://rp.tactivemedia.com/watantv_source/live/chunks.m3u8?nimblesessionid=156321834"
+   ]
+  },
+  {
+   "name": "إم بي سي مصر",
+   "logo": "https://i.imgur.com/o2elx0u.png",
+   "group": "عام",
+   "urls": [
+    "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/manifest/video/1080p2400kbps/video.m3u8",
+    "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/mbc_masr/live.livx/playlist.m3u8?bitrate=692000&audioId=1&videoId=16"
+   ]
+  },
+  {
+   "name": "إم بي سي مصر 2",
+   "logo": "https://i.imgur.com/KHo7Gtn.png",
+   "group": "عام",
+   "urls": [
+    "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/manifest/video/1080p2400kbps/video.m3u8"
+   ]
+  },
+  {
+   "name": "اكسترا نيوز",
+   "logo": "https://i.imgur.com/9HREF7o.png",
+   "group": "أخبار",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_news/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "القاهرة الاخبارية",
+   "logo": "https://i.imgur.com/37t7yfO.png",
+   "group": "أخبار",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/eg/xx/alqahera_news/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "دي ام سي",
+   "logo": "https://i.imgur.com/iy70Xxr.png",
+   "group": "عام",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "دي ام سي دراما",
+   "logo": "https://i.imgur.com/OOXylJI.png",
+   "group": "دراما",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "سي بي سي",
+   "logo": "https://i.imgur.com/8apNaLP.png",
+   "group": "عام",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "سي بي سي دراما",
+   "logo": "https://i.imgur.com/I8YdakH.png",
+   "group": "دراما",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "سي بي سي سفرة",
+   "logo": "https://i.imgur.com/YAdk2WR.png",
+   "group": "طبخ ولايف ستايل",
+   "urls": [
+    "http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/tracks-v1a1/mono.ts.m3u8"
+   ]
+  },
+  {
+   "name": "قناة الغد",
+   "logo": "https://i.imgur.com/ga6NXb9.png",
+   "group": "أخبار",
+   "urls": [
+    "https://eazyvwqssi.erbvr.com/alghadtv/alghadtv_1080p.m3u8?sid=IiqkKf4rKE2xayMTFL07jQ&bvr_flags=1&bvr_ch=alghadtv&bvr_bw=2500000"
+   ]
+  },
+  {
+   "name": "قناة كوجى",
+   "logo": "https://i.imgur.com/zojMTP9.png",
+   "group": "أطفال",
+   "urls": [
+    "https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/chunklist_w764995212_b2728000_slar_t64SEQ=.m3u8"
+   ]
+  },
+  {
+   "name": "مزيكا",
+   "logo": "https://i.imgur.com/P7PUHIx.png",
+   "group": "موسيقى",
+   "urls": [
+    "http://149.100.11.235:8080/Mazzika/tracks-v1a1/mono.m3u8"
+   ]
+  },
+  {
+   "name": "نايل دراما",
+   "logo": "https://i.imgur.com/FasJFMM.png",
+   "group": "أفلام",
+   "urls": [
+    "http://185.9.2.18/chid_352/tracks-v1a1/mono.m3u8"
+   ]
+  }
+ ]
+}

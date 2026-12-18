@@ -1,0 +1,557 @@
+{
+ "updated": "2026-12-18T16:45:00+02:00",
+ "matches": [
+  {
+   "id": "eg-r11-01",
+   "league": "الدوري المصري الممتاز",
+   "home": "زد",
+   "away": "بتروجيت",
+   "kickoff": "2026-12-14T00:00:00+02:00",
+   "status": "finished",
+   "minute": "",
+   "homeScore": 5,
+   "awayScore": 2,
+   "channel": "أون سبورت",
+   "events": []
+  },
+  {
+   "id": "eg-r11-02",
+   "league": "الدوري المصري الممتاز",
+   "home": "سموحة",
+   "away": "الزمالك",
+   "kickoff": "2026-12-14T00:00:00+02:00",
+   "status": "finished",
+   "minute": "",
+   "homeScore": 1,
+   "awayScore": 0,
+   "channel": "أون سبورت",
+   "events": []
+  },
+  {
+   "id": "eg-r11-03",
+   "league": "الدوري المصري الممتاز",
+   "home": "الأهلي",
+   "away": "بترول أسيوط",
+   "kickoff": "2026-12-14T00:00:00+02:00",
+   "status": "finished",
+   "minute": "",
+   "homeScore": 4,
+   "awayScore": 1,
+   "channel": "أون سبورت",
+   "events": []
+  },
+  {
+   "id": "eg-r11-04",
+   "league": "الدوري المصري الممتاز",
+   "home": "بيراميدز",
+   "away": "البنك الأهلي",
+   "kickoff": "2026-12-14T00:00:00+02:00",
+   "status": "finished",
+   "minute": "",
+   "homeScore": 2,
+   "awayScore": 0,
+   "channel": "أون سبورت",
+   "events": []
+  },
+  {
+   "id": "eg-r11-05",
+   "league": "الدوري المصري الممتاز",
+   "home": "الجونة",
+   "away": "أبو قير للأسمدة",
+   "kickoff": "2026-12-15T00:00:00+02:00",
+   "status": "finished",
+   "minute": "",
+   "homeScore": 1,
+   "awayScore": 1,
+   "channel": "أون سبورت",
+   "events": []
+  },
+  {
+   "id": "eg-r11-06",
+   "league": "الدوري المصري الممتاز",
+   "home": "وادي دجلة",
+   "away": "سيراميكا كليوباترا",
+   "kickoff": "2026-12-15T00:00:00+02:00",
+   "status": "finished",
+   "minute": "",
+   "homeScore": 1,
+   "awayScore": 1,
+   "channel": "أون سبورت",
+   "events": []
+  },
+  {
+   "id": "eg-r11-07",
+   "league": "الدوري المصري الممتاز",
+   "home": "القناة",
+   "away": "الاتحاد",
+   "kickoff": "2026-12-15T00:00:00+02:00",
+   "status": "finished",
+   "minute": "",
+   "homeScore": 0,
+   "awayScore": 2,
+   "channel": "أون سبورت",
+   "events": []
+  },
+  {
+   "id": "eg-r11-08",
+   "league": "الدوري المصري الممتاز",
+   "home": "المقاولون العرب",
+   "away": "مودرن سبورت",
+   "kickoff": "2026-12-16T00:00:00+02:00",
+   "status": "finished",
+   "minute": "",
+   "homeScore": 1,
+   "awayScore": 3,
+   "channel": "أون سبورت",
+   "events": []
+  },
+  {
+   "id": "eg-r11-09",
+   "league": "الدوري المصري الممتاز",
+   "home": "المصري",
+   "away": "غزل المحلة",
+   "kickoff": "2026-12-16T00:00:00+02:00",
+   "status": "finished",
+   "minute": "",
+   "homeScore": 2,
+   "awayScore": 2,
+   "channel": "أون سبورت",
+   "events": []
+  },
+  {
+   "id": "eg-r11-10",
+   "league": "الدوري المصري الممتاز",
+   "home": "إنبي",
+   "away": "طلائع الجيش",
+   "kickoff": "2026-12-16T00:00:00+02:00",
+   "status": "finished",
+   "minute": "",
+   "homeScore": 1,
+   "awayScore": 0,
+   "channel": "أون سبورت",
+   "events": []
+  },
+  {
+   "id": "eg-r12-01",
+   "league": "الدوري المصري الممتاز",
+   "home": "بترول أسيوط",
+   "away": "إنبي",
+   "kickoff": "2026-12-22T17:00:00+02:00",
+   "status": "scheduled",
+   "minute": "",
+   "homeScore": 0,
+   "awayScore": 0,
+   "channel": "أون سبورت",
+   "events": []
+  },
+  {
+   "id": "eg-r12-02",
+   "league": "الدوري المصري الممتاز",
+   "home": "أبو قير للأسمدة",
+   "away": "وادي دجلة",
+   "kickoff": "2026-12-22T17:00:00+02:00",
+   "status": "scheduled",
+   "minute": "",
+   "homeScore": 0,
+   "awayScore": 0,
+   "channel": "أون سبورت",
+   "events": []
+  },
+  {
+   "id": "eg-r12-03",
+   "league": "الدوري المصري الممتاز",
+   "home": "غزل المحلة",
+   "away": "المقاولون العرب",
+   "kickoff": "2026-12-22T20:00:00+02:00",
+   "status": "scheduled",
+   "minute": "",
+   "homeScore": 0,
+   "awayScore": 0,
+   "channel": "أون سبورت",
+   "events": []
+  },
+  {
+   "id": "eg-r12-04",
+   "league": "الدوري المصري الممتاز",
+   "home": "البنك الأهلي",
+   "away": "القناة",
+   "kickoff": "2026-12-22T20:00:00+02:00",
+   "status": "scheduled",
+   "minute": "",
+   "homeScore": 0,
+   "awayScore": 0,
+   "channel": "أون سبورت",
+   "events": []
+  },
+  {
+   "id": "eg-r12-05",
+   "league": "الدوري المصري الممتاز",
+   "home": "المصري",
+   "away": "الجونة",
+   "kickoff": "2026-12-23T17:00:00+02:00",
+   "status": "scheduled",
+   "minute": "",
+   "homeScore": 0,
+   "awayScore": 0,
+   "channel": "أون سبورت",
+   "events": []
+  },
+  {
+   "id": "eg-r12-06",
+   "league": "الدوري المصري الممتاز",
+   "home": "سموحة",
+   "away": "بيراميدز",
+   "kickoff": "2026-12-23T20:00:00+02:00",
+   "status": "scheduled",
+   "minute": "",
+   "homeScore": 0,
+   "awayScore": 0,
+   "channel": "أون سبورت",
+   "events": []
+  },
+  {
+   "id": "eg-r12-07",
+   "league": "الدوري المصري الممتاز",
+   "home": "الزمالك",
+   "away": "طلائع الجيش",
+   "kickoff": "2026-12-23T20:00:00+02:00",
+   "status": "scheduled",
+   "minute": "",
+   "homeScore": 0,
+   "awayScore": 0,
+   "channel": "أون سبورت",
+   "events": []
+  },
+  {
+   "id": "eg-r12-08",
+   "league": "الدوري المصري الممتاز",
+   "home": "الاتحاد",
+   "away": "زد",
+   "kickoff": "2026-12-24T17:00:00+02:00",
+   "status": "scheduled",
+   "minute": "",
+   "homeScore": 0,
+   "awayScore": 0,
+   "channel": "أون سبورت",
+   "events": []
+  },
+  {
+   "id": "eg-r12-09",
+   "league": "الدوري المصري الممتاز",
+   "home": "بتروجت",
+   "away": "مودرن سبورت",
+   "kickoff": "2026-12-24T20:00:00+02:00",
+   "status": "scheduled",
+   "minute": "",
+   "homeScore": 0,
+   "awayScore": 0,
+   "channel": "أون سبورت",
+   "events": []
+  },
+  {
+   "id": "eg-r12-10",
+   "league": "الدوري المصري الممتاز",
+   "home": "سيراميكا كليوباترا",
+   "away": "الأهلي",
+   "kickoff": "2026-12-24T20:00:00+02:00",
+   "status": "scheduled",
+   "minute": "",
+   "homeScore": 0,
+   "awayScore": 0,
+   "channel": "أون سبورت",
+   "events": []
+  }
+ ],
+ "tables": [
+  {
+   "league": "الدوري المصري الممتاز",
+   "rows": [
+    {
+     "rank": 1,
+     "team": "بيراميدز",
+     "played": 11,
+     "gd": 21,
+     "points": 33
+    },
+    {
+     "rank": 2,
+     "team": "الأهلي",
+     "played": 11,
+     "gd": 11,
+     "points": 26
+    },
+    {
+     "rank": 3,
+     "team": "الزمالك",
+     "played": 11,
+     "gd": 7,
+     "points": 23
+    },
+    {
+     "rank": 4,
+     "team": "سيراميكا كليوباترا",
+     "played": 11,
+     "gd": 6,
+     "points": 20
+    },
+    {
+     "rank": 5,
+     "team": "الاتحاد",
+     "played": 11,
+     "gd": 5,
+     "points": 19
+    },
+    {
+     "rank": 6,
+     "team": "زد",
+     "played": 11,
+     "gd": 4,
+     "points": 18
+    },
+    {
+     "rank": 7,
+     "team": "مودرن سبورت",
+     "played": 11,
+     "gd": 4,
+     "points": 18
+    },
+    {
+     "rank": 8,
+     "team": "المقاولون العرب",
+     "played": 11,
+     "gd": 2,
+     "points": 15
+    },
+    {
+     "rank": 9,
+     "team": "البنك الأهلي",
+     "played": 11,
+     "gd": 1,
+     "points": 15
+    },
+    {
+     "rank": 10,
+     "team": "سموحة",
+     "played": 11,
+     "gd": 0,
+     "points": 15
+    },
+    {
+     "rank": 11,
+     "team": "المصري",
+     "played": 11,
+     "gd": 0,
+     "points": 14
+    },
+    {
+     "rank": 12,
+     "team": "إنبي",
+     "played": 11,
+     "gd": -3,
+     "points": 14
+    },
+    {
+     "rank": 13,
+     "team": "غزل المحلة",
+     "played": 11,
+     "gd": -6,
+     "points": 11
+    },
+    {
+     "rank": 14,
+     "team": "وادي دجلة",
+     "played": 11,
+     "gd": -2,
+     "points": 10
+    },
+    {
+     "rank": 15,
+     "team": "طلائع الجيش",
+     "played": 11,
+     "gd": -7,
+     "points": 10
+    },
+    {
+     "rank": 16,
+     "team": "القناة",
+     "played": 11,
+     "gd": -5,
+     "points": 9
+    },
+    {
+     "rank": 17,
+     "team": "أبو قير للأسمدة",
+     "played": 11,
+     "gd": -8,
+     "points": 9
+    },
+    {
+     "rank": 18,
+     "team": "بتروجيت",
+     "played": 11,
+     "gd": -9,
+     "points": 9
+    },
+    {
+     "rank": 19,
+     "team": "بترول أسيوط",
+     "played": 11,
+     "gd": -11,
+     "points": 6
+    },
+    {
+     "rank": 20,
+     "team": "الجونة",
+     "played": 11,
+     "gd": -10,
+     "points": 4
+    }
+   ]
+  },
+  {
+   "league": "دوري المحترفين (الدرجة الثانية)",
+   "rows": [
+    {
+     "rank": 1,
+     "team": "مسار",
+     "played": 16,
+     "gd": 15,
+     "points": 33
+    },
+    {
+     "rank": 2,
+     "team": "فاركو",
+     "played": 16,
+     "gd": 9,
+     "points": 30
+    },
+    {
+     "rank": 3,
+     "team": "حرس الحدود",
+     "played": 16,
+     "gd": 8,
+     "points": 30
+    },
+    {
+     "rank": 4,
+     "team": "مالية كفر الزيات",
+     "played": 16,
+     "gd": 8,
+     "points": 29
+    },
+    {
+     "rank": 5,
+     "team": "كهرباء الإسماعيلية",
+     "played": 15,
+     "gd": 11,
+     "points": 28
+    },
+    {
+     "rank": 6,
+     "team": "وي",
+     "played": 16,
+     "gd": 3,
+     "points": 26
+    },
+    {
+     "rank": 7,
+     "team": "المنصورة",
+     "played": 15,
+     "gd": 5,
+     "points": 25
+    },
+    {
+     "rank": 8,
+     "team": "النصر",
+     "played": 15,
+     "gd": 5,
+     "points": 24
+    },
+    {
+     "rank": 9,
+     "team": "الترسانة",
+     "played": 16,
+     "gd": 5,
+     "points": 24
+    },
+    {
+     "rank": 10,
+     "team": "السكة الحديد مودرن",
+     "played": 16,
+     "gd": 4,
+     "points": 24
+    },
+    {
+     "rank": 11,
+     "team": "بلدية المحلة",
+     "played": 16,
+     "gd": 0,
+     "points": 21
+    },
+    {
+     "rank": 12,
+     "team": "طنطا",
+     "played": 16,
+     "gd": -4,
+     "points": 19
+    },
+    {
+     "rank": 13,
+     "team": "الإنتاج الحربي",
+     "played": 16,
+     "gd": 2,
+     "points": 18
+    },
+    {
+     "rank": 14,
+     "team": "بروكسي",
+     "played": 16,
+     "gd": -6,
+     "points": 17
+    },
+    {
+     "rank": 15,
+     "team": "لاڤيينا",
+     "played": 16,
+     "gd": -5,
+     "points": 16
+    },
+    {
+     "rank": 16,
+     "team": "الداخلية",
+     "played": 16,
+     "gd": -6,
+     "points": 16
+    },
+    {
+     "rank": 17,
+     "team": "تيم إف سي",
+     "played": 16,
+     "gd": -9,
+     "points": 15
+    },
+    {
+     "rank": 18,
+     "team": "الإسماعيلي",
+     "played": 15,
+     "gd": -7,
+     "points": 14
+    },
+    {
+     "rank": 19,
+     "team": "دلتا يونايتد",
+     "played": 16,
+     "gd": -15,
+     "points": 8
+    },
+    {
+     "rank": 20,
+     "team": "ديروط",
+     "played": 16,
+     "gd": -23,
+     "points": 8
+    }
+   ]
+  }
+ ]
+}
