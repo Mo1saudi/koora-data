@@ -1,0 +1,274 @@
+{
+ "team": "ceramica",
+ "team_ar": "سيراميكا كليوباترا",
+ "source": "en.wikipedia current squad (retrieved 2026-12-18)",
+ "wiki_page": "Ceramica Cleopatra FC",
+ "count": 33,
+ "arabic_name_coverage_pct": 21.2,
+ "players": [
+  {
+   "name_en": "Mohamed Koko",
+   "name_ar": "",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "1",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Ahmed Hany",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "2",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Omar Kamal",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "3",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Karim Nedved",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "4",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Ragab Nabil",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "5",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Saad Samir",
+   "name_ar": "سعد سمير",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "6",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Islam Issa (footballer)",
+   "name_ar": "",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "7",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Abdallah Magdy",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "8",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Nejc Gradišar",
+   "name_ar": "نيتس غراديشار",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "9",
+   "nationality": "SVN"
+  },
+  {
+   "name_en": "Ahmed Belhadji",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "10",
+   "nationality": "MAR"
+  },
+  {
+   "name_en": "Peter Gwargis",
+   "name_ar": "",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "11",
+   "nationality": "IRQ"
+  },
+  {
+   "name_en": "Mohamed Tarek",
+   "name_ar": "",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "13",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Hema Mohamed",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "14",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Samir El Eraki",
+   "name_ar": "",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "15",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Islam Reisha",
+   "name_ar": "اسلام ريشا",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "16",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Amr El Solia",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "17",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Mohamed Bassam",
+   "name_ar": "محمد بسام",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "18",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Ayman Mukka",
+   "name_ar": "",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "19",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Mohamed Sadek (footballer, born 1997)",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "20",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Ahmed Moaz",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "21",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Khaled Al-Nabris",
+   "name_ar": "",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "22",
+   "nationality": "PSE"
+  },
+  {
+   "name_en": "Justice Arthur",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "24",
+   "nationality": "GHA"
+  },
+  {
+   "name_en": "Mohamed \"Shika\" Ibrahim",
+   "name_ar": "",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "25",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Hussein El Sayed",
+   "name_ar": "حسين السيد",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "27",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Amr Kalawa",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "28",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Karim El Debes",
+   "name_ar": "كريم الدبيس",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "33",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Ahmed Abdin",
+   "name_ar": "أحمد عابدين",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "34",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Ashour Shika",
+   "name_ar": "",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "35",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Mohamed Abdallah",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "37",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Umar Abdulrauf",
+   "name_ar": "",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "41",
+   "nationality": "GHA"
+  },
+  {
+   "name_en": "Mohamed El Maghrabi",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "66",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Mohamed Reda (footballer)",
+   "name_ar": "",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "77",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Ahmed Samir (footballer, born 1994)",
+   "name_ar": "",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "97",
+   "nationality": "EGY"
+  }
+ ]
+}

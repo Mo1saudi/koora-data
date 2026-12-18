@@ -1,0 +1,245 @@
+{
+ "team": "egypt",
+ "team_ar": "منتخب مصر",
+ "espn_league": "fifa.world",
+ "espn_team_id": 2620,
+ "source": "ESPN roster",
+ "count": 26,
+ "players": [
+  {
+   "name_en": "Mohamed El Shenawy",
+   "name_ar": "محمد الشناوي",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "1",
+   "nationality": "Egypt",
+   "age": 38
+  },
+  {
+   "name_en": "Mahdy Soliman",
+   "name_ar": "مهدي سليمان",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "16",
+   "nationality": "Egypt",
+   "age": 39
+  },
+  {
+   "name_en": "Mostafa Shoubir",
+   "name_ar": "مصطفى شوبير",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "23",
+   "nationality": "Egypt",
+   "age": 26
+  },
+  {
+   "name_en": "Mohamed Alaa",
+   "name_ar": "محمد علاء",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "26",
+   "nationality": "Egypt",
+   "age": 27
+  },
+  {
+   "name_en": "Yasser Ibrahim",
+   "name_ar": "ياسر إبراهيم",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "2",
+   "nationality": "Egypt",
+   "age": 33
+  },
+  {
+   "name_en": "Mohamed Hany",
+   "name_ar": "محمد هاني",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "3",
+   "nationality": "Egypt",
+   "age": 30
+  },
+  {
+   "name_en": "Hossam Abdelmaguid",
+   "name_ar": "حسام عبد المجيد",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "4",
+   "nationality": "Egypt",
+   "age": 25
+  },
+  {
+   "name_en": "Ramy Rabia",
+   "name_ar": "رامي ربيعة",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "5",
+   "nationality": "Egypt",
+   "age": 33
+  },
+  {
+   "name_en": "Mohamed Abdelmoneim",
+   "name_ar": "محمد عبد المنعم",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "6",
+   "nationality": "Egypt",
+   "age": 27
+  },
+  {
+   "name_en": "Ahmed Fatouh",
+   "name_ar": "أحمد أبو الفتوح",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "13",
+   "nationality": "Egypt",
+   "age": 28
+  },
+  {
+   "name_en": "Karim Hafez",
+   "name_ar": "كريم حافظ",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "15",
+   "nationality": "Egypt",
+   "age": 30
+  },
+  {
+   "name_en": "Tarek Alaa",
+   "name_ar": "طارق علاء",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "24",
+   "nationality": "Egypt",
+   "age": 24
+  },
+  {
+   "name_en": "Trézéguet",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "7",
+   "nationality": "Egypt",
+   "age": 32
+  },
+  {
+   "name_en": "Emam Ashour",
+   "name_ar": "إمام عاشور",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "8",
+   "nationality": "Egypt",
+   "age": 28
+  },
+  {
+   "name_en": "Hamdy Fathy",
+   "name_ar": "حمدي فتحي",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "14",
+   "nationality": "Egypt",
+   "age": 32
+  },
+  {
+   "name_en": "Mohanad Lashin",
+   "name_ar": "مهند لاشين",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "17",
+   "nationality": "Egypt",
+   "age": 30
+  },
+  {
+   "name_en": "Nabil Donga",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "18",
+   "nationality": "Egypt",
+   "age": 30
+  },
+  {
+   "name_en": "Marawan Attia",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "19",
+   "nationality": "Egypt",
+   "age": 28
+  },
+  {
+   "name_en": "Mahmoud Saber",
+   "name_ar": "محمود صابر",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "21",
+   "nationality": "Egypt",
+   "age": 25
+  },
+  {
+   "name_en": "Zizo",
+   "name_ar": "زيزو",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "25",
+   "nationality": "Egypt",
+   "age": 30
+  },
+  {
+   "name_en": "Hamza Abdelkarim",
+   "name_ar": "حمزة عبد الكريم",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "9",
+   "nationality": "Egypt",
+   "age": 18
+  },
+  {
+   "name_en": "Mohamed Salah",
+   "name_ar": "محمد صلاح",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "10",
+   "nationality": "Egypt",
+   "age": 34
+  },
+  {
+   "name_en": "Mostafa Zico",
+   "name_ar": "مصطفى زيكو",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "11",
+   "nationality": "Egypt",
+   "age": 29
+  },
+  {
+   "name_en": "Haissem Hassan",
+   "name_ar": "هيثم حسن",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "12",
+   "nationality": "Egypt",
+   "age": 24
+  },
+  {
+   "name_en": "Ibrahim Adel",
+   "name_ar": "إبراهيم عادل",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "20",
+   "nationality": "Egypt",
+   "age": 25
+  },
+  {
+   "name_en": "Omar Marmoush",
+   "name_ar": "عمر مرموش",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "22",
+   "nationality": "Egypt",
+   "age": 27
+  }
+ ],
+ "arabic_name_coverage_pct": 88.5
+}

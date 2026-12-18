@@ -1,0 +1,250 @@
+{
+ "team": "gaish",
+ "team_ar": "طلائع الجيش",
+ "source": "en.wikipedia current squad (retrieved 2026-12-18)",
+ "wiki_page": "Tala'ea El Gaish SC",
+ "count": 30,
+ "arabic_name_coverage_pct": 56.7,
+ "players": [
+  {
+   "name_en": "Omar Radwan",
+   "name_ar": "",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "1",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Moamen Mahmoud",
+   "name_ar": "مؤمن محمود",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "2",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Amro Tarek",
+   "name_ar": "عمرو طارق",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "3",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Mohamed Camacho",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "4",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Houssem Eddine Souissi",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "5",
+   "nationality": "TUN"
+  },
+  {
+   "name_en": "Khaled Stouhi",
+   "name_ar": "خالد سطوحي",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "6",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Riga",
+   "name_ar": "",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "7",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Ahmed Zola",
+   "name_ar": "أحمد عبدالرحمن زولا",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "8",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Fares Hatem",
+   "name_ar": "فارس حاتم",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "9",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Mohamed Hany",
+   "name_ar": "محمد هاني",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "10",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Karim Tarek",
+   "name_ar": "كريم طارق",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "11",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Islam Mohareb",
+   "name_ar": "إسلام محارب",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "12",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Arnaud Komlavi",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "13",
+   "nationality": "TOG"
+  },
+  {
+   "name_en": "Ahmed Wahid",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "14",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Mahmoud Shabana",
+   "name_ar": "محمود شبانة",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "15",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Emad El Sayed",
+   "name_ar": "عماد السيد",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "18",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Hamed El Gabry",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "19",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Mahmoud Abdelaziz",
+   "name_ar": "محمود عبد العزيز",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "20",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Khaled Aboziada",
+   "name_ar": "خالد أبو زيادة",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "21",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Mostafa El Khawaga",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "22",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Zaghloul El Zoughbi",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "24",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Ahmed Tarek",
+   "name_ar": "أحمد طارق",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "25",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Ahmed Alaa",
+   "name_ar": "أحمد علاء",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "27",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Ismaïl Ouro-Agoro",
+   "name_ar": "إسماعيل أورو أجورو",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "28",
+   "nationality": "TOG"
+  },
+  {
+   "name_en": "Mohamed Atef",
+   "name_ar": "",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "30",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Mohamed Yasser",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "31",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Yehia Mostafa",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "32",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Ayman Amir Abdelaziz",
+   "name_ar": "أيمن أمير عبد العزيز",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "33",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Hossam Awad",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "34",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Mohamed Magdy",
+   "name_ar": "محمد مجدي أفشة",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "77",
+   "nationality": "EGY"
+  }
+ ]
+}

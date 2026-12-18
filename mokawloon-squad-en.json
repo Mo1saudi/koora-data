@@ -1,0 +1,234 @@
+{
+ "team": "mokawloon",
+ "team_ar": "المقاولون العرب",
+ "source": "en.wikipedia current squad (retrieved 2026-12-18)",
+ "wiki_page": "Al Mokawloon Al Arab SC",
+ "count": 28,
+ "arabic_name_coverage_pct": 35.7,
+ "players": [
+  {
+   "name_en": "Mahmoud Abou El Saoud",
+   "name_ar": "محمود أبو السعود",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "1",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Amir Abed",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "2",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Youssef El Gohary",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "3",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Ahmed El Shimi",
+   "name_ar": "احمد الشيمى",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "4",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Mamadou Niass",
+   "name_ar": "مامادو نديوكو نياس",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "7",
+   "nationality": "MRT"
+  },
+  {
+   "name_en": "Mohamed Rizk",
+   "name_ar": "محمد رزق",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "8",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Mohamed Salem (footballer, born 1994)",
+   "name_ar": "",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "9",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Omar Saviola",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "10",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Louay Wael",
+   "name_ar": "لؤي وائل",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "11",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Ahmed Afifi (footballer)",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "12",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Gebna",
+   "name_ar": "",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "14",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Hassan Mahmoud Shahin",
+   "name_ar": "",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "16",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Fady Farid",
+   "name_ar": "فادي فريد",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "17",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Ahmed El Arabi",
+   "name_ar": "",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "18",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Mohamed Magli",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "19",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Ahmed Alaa",
+   "name_ar": "أحمد علاء",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "20",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Farouck Kabore",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "21",
+   "nationality": "BFA"
+  },
+  {
+   "name_en": "Mohamed Gharib",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "22",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Joseph Ochaya",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "23",
+   "nationality": "UGA"
+  },
+  {
+   "name_en": "Luis Hinestroza",
+   "name_ar": "لويس هينستروزا",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "24",
+   "nationality": "COL"
+  },
+  {
+   "name_en": "Ahmed Eid",
+   "name_ar": "أحمد عيد",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "26",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Ammar Hamdy",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "27",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "John Okoli",
+   "name_ar": "",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "28",
+   "nationality": "NGR"
+  },
+  {
+   "name_en": "Mahmoud Wadi",
+   "name_ar": "",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "29",
+   "nationality": "PLE"
+  },
+  {
+   "name_en": "Mohamed Hozian",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "32",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Ahmed Fawzi",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "35",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Ahmed Atef",
+   "name_ar": "أحمد عاطف",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "70",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Mostafa Mokhtar",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "74",
+   "nationality": "Egypt"
+  }
+ ]
+}

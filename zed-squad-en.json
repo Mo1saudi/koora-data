@@ -1,0 +1,298 @@
+{
+ "team": "zed",
+ "team_ar": "زد",
+ "source": "en.wikipedia current squad (retrieved 2026-12-18)",
+ "wiki_page": "ZED FC",
+ "count": 36,
+ "arabic_name_coverage_pct": 50.0,
+ "players": [
+  {
+   "name_en": "Ali Lotfi (footballer)",
+   "name_ar": "",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "1",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Mohamed Hussein",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "2",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Abdallah Bakri",
+   "name_ar": "عبدالله بكري",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "3",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Ahmed Castelo",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "4",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Ahmed Tarek",
+   "name_ar": "أحمد طارق",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "5",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Rafaat Khalil",
+   "name_ar": "رأفت خليل",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "7",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Ahmed Sayed",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "8",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Ahmed Atef (footballer, born 1998)",
+   "name_ar": "",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "9",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Mostafa Saad",
+   "name_ar": "مصطفى سعد ميسي",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "10",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Abdel Rahman El Banouby",
+   "name_ar": "عبدالرحمن البانوبي",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "11",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Maged Hany",
+   "name_ar": "ماجد هاني",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "12",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Amara Keita",
+   "name_ar": "أمارا كيتا",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "13",
+   "nationality": "SLE"
+  },
+  {
+   "name_en": "Ahmed Adel",
+   "name_ar": "احمد عادل ميسي",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "14",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Sameh Ibrahim",
+   "name_ar": "سامح إبراهيم",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "15",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Mohammed Mazzika",
+   "name_ar": "",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "16",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Mamadou Bah",
+   "name_ar": "سولاهانا مامادو باه",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "17",
+   "nationality": "LBR"
+  },
+  {
+   "name_en": "Ahmed El Saghiri",
+   "name_ar": "أحمد الصغيري",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "18",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Mohamed Ezz",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "19",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Hamdy Alaa",
+   "name_ar": "حمدي علاء",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "20",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Mohamed Ashraf",
+   "name_ar": "محمد أشرف",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "21",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Mahmoud Bolbol",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "22",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Tarek Alaa (footballer, born 2002)",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "23",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Abdo Gouda",
+   "name_ar": "عبد الرحمن رضا جودة",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "24",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Mohamed Rabia",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "26",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Rasheed Ahmed",
+   "name_ar": "",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "29",
+   "nationality": "NGR"
+  },
+  {
+   "name_en": "Walid Farag",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "30",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Ahmed El Sayed",
+   "name_ar": "",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "31",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Abdallah Bostangy",
+   "name_ar": "عبدالله بستانجي",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "32",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Mohamed Ibrahim (footballer, born 1992)",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "33",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Moussa Mohamed",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "34",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Omar Khedr",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "35",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Abdelmonem Tamer",
+   "name_ar": "عبد المنعم تامر",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "36",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Maata Magassa",
+   "name_ar": "ماتا ماجاسا",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "37",
+   "nationality": "MRT"
+  },
+  {
+   "name_en": "Marwane Hajij",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "72",
+   "nationality": "FRA"
+  },
+  {
+   "name_en": "Wajdi Nabhan",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "73",
+   "nationality": "PLE"
+  },
+  {
+   "name_en": "Mahmoud Ouka",
+   "name_ar": "محمود اوكا",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "74",
+   "nationality": "EGY"
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "team": "nbe",
+ "team_ar": "البنك الأهلي",
+ "source": "en.wikipedia current squad (retrieved 2026-12-18)",
+ "wiki_page": "National Bank of Egypt SC",
+ "count": 28,
+ "arabic_name_coverage_pct": 10.7,
+ "players": [
+  {
+   "name_en": "Ahmed Sobhi",
+   "name_ar": "",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "1",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Mohamed Nasr",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "2",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Mahmoud El-Gazzar",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "6",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Hesham Salah",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "7",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Rashad El Metwaly",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "8",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Osama Faisal",
+   "name_ar": "أسامة فيصل",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "9",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Sayed Abdallah",
+   "name_ar": "",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "10",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Mostafa Shalaby",
+   "name_ar": "",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "11",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Ahmed Meteb",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "12",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Shefo",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "13",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Ali Hamdi",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "14",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Salah Bouchama",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "15",
+   "nationality": "ALG"
+  },
+  {
+   "name_en": "Mody Naser",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "17",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Karim Hamed",
+   "name_ar": "",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "18",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Amir Medhat",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "20",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Ahmed Madbouly",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "21",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Anderson Ceará",
+   "name_ar": "",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "22",
+   "nationality": "BRA"
+  },
+  {
+   "name_en": "Oufa",
+   "name_ar": "",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "23",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Mostafa Dowidar",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "24",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Bencharki",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "25",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Abdelaziz El Balouti",
+   "name_ar": "",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "27",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Hatem Sukar",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "28",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Ahmed Yasser Rayyan",
+   "name_ar": "أحمد ياسر ريان",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "29",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Yaw Annor",
+   "name_ar": "",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "30",
+   "nationality": "TOG"
+  },
+  {
+   "name_en": "Ahmed Tarek Soliman",
+   "name_ar": "",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "31",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Cyril Dao",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "33",
+   "nationality": "BFA"
+  },
+  {
+   "name_en": "Mohamed Reda",
+   "name_ar": "محمد رضا بوبو",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "70",
+   "nationality": "EGY"
+  },
+  {
+   "name_en": "Mohamed Gamal",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "77",
+   "nationality": "EGY"
+  }
+ ]
+}

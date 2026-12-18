@@ -1,0 +1,114 @@
+{
+ "team": "abouqir",
+ "team_ar": "أبو قير",
+ "source": "en.wikipedia current squad (retrieved 2026-12-18)",
+ "wiki_page": "Abou Qir Fertilizers SC",
+ "count": 13,
+ "arabic_name_coverage_pct": 0.0,
+ "players": [
+  {
+   "name_en": "Mohamed El-Saify",
+   "name_ar": "",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "1",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Mohamed Kamal",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "2",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Mohamed Ali",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "3",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Rida Mohsen",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "4",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Tamer Samir",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "5",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Tamer Abd El-Gwad",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "6",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Mohamed Mahran",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "7",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Islam Ali",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "8",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Amro El-Shikh",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "9",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Mohamad Atia",
+   "name_ar": "",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "12",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Hassen Mohamad",
+   "name_ar": "",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "13",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Mohamad Said",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "14",
+   "nationality": "Egypt"
+  },
+  {
+   "name_en": "Mohamed Mostafa",
+   "name_ar": "",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "17",
+   "nationality": "Egypt"
+  }
+ ]
+}
