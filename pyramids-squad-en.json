@@ -1,0 +1,326 @@
+{
+ "team": "pyramids",
+ "team_ar": "بيراميدز",
+ "espn_league": "caf.champions",
+ "espn_team_id": 20220,
+ "source": "ESPN roster",
+ "arabic_name_coverage_pct": 34.3,
+ "count": 35,
+ "players": [
+  {
+   "name_en": "Ahmed El Shenawy",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "1",
+   "nationality": "Egypt",
+   "age": 35,
+   "espn_id": "201117"
+  },
+  {
+   "name_en": "Mahmoud Gad",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "28",
+   "nationality": "Egypt",
+   "age": 28,
+   "espn_id": "321073"
+  },
+  {
+   "name_en": "Hazem Gamal",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "",
+   "nationality": "Egypt",
+   "age": 21,
+   "espn_id": "392358"
+  },
+  {
+   "name_en": "Ziad Haytham",
+   "position": "GK",
+   "position_en": "Goalkeeper",
+   "shirt_number": "16",
+   "nationality": "Egypt",
+   "age": 0,
+   "espn_id": "414518"
+  },
+  {
+   "name_en": "Mohamed Chibi",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "15",
+   "nationality": "Morocco",
+   "age": 33,
+   "espn_id": "197200"
+  },
+  {
+   "name_en": "Karim Hafez",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "29",
+   "nationality": "Egypt",
+   "age": 30,
+   "espn_id": "216119"
+  },
+  {
+   "name_en": "Ahmed Samy",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "4",
+   "nationality": "Egypt",
+   "age": 34,
+   "espn_id": "256063"
+  },
+  {
+   "name_en": "Mohamed Hamdy",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "21",
+   "nationality": "Egypt",
+   "age": 31,
+   "espn_id": "272960"
+  },
+  {
+   "name_en": "Osama Galal",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "6",
+   "nationality": "Egypt",
+   "age": 29,
+   "espn_id": "314447"
+  },
+  {
+   "name_en": "Mahmoud Marei",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "3",
+   "nationality": "Egypt",
+   "age": 28,
+   "espn_id": "356190"
+  },
+  {
+   "name_en": "Eyad El Askalany",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "34",
+   "nationality": "Egypt",
+   "age": 21,
+   "espn_id": "380386"
+  },
+  {
+   "name_en": "Khaled Mohamed Awad",
+   "position": "DF",
+   "position_en": "Defender",
+   "shirt_number": "",
+   "nationality": "Egypt",
+   "age": 23,
+   "espn_id": "382436"
+  },
+  {
+   "name_en": "Ahmed Tawfik",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "12",
+   "nationality": "Egypt",
+   "age": 35,
+   "espn_id": "163195"
+  },
+  {
+   "name_en": "Nasser Maher",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "22",
+   "nationality": "Egypt",
+   "age": 29,
+   "espn_id": "256060"
+  },
+  {
+   "name_en": "Walid El Karti",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "18",
+   "nationality": "Morocco",
+   "age": 32,
+   "espn_id": "265164"
+  },
+  {
+   "name_en": "Youssef Ibrahim Obama",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "7",
+   "nationality": "Egypt",
+   "age": 31,
+   "espn_id": "281538"
+  },
+  {
+   "name_en": "Ewerton Paixao Da Silva",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "32",
+   "nationality": "Brazil",
+   "age": 29,
+   "espn_id": "290626"
+  },
+  {
+   "name_en": "Mahmoud Saber",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "8",
+   "nationality": "Egypt",
+   "age": 25,
+   "espn_id": "314444"
+  },
+  {
+   "name_en": "Mohanad Lashin",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "14",
+   "nationality": "Egypt",
+   "age": 30,
+   "espn_id": "328932"
+  },
+  {
+   "name_en": "Ahmed Radwan",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "9",
+   "nationality": "Egypt",
+   "age": 27,
+   "espn_id": "332063"
+  },
+  {
+   "name_en": "Ahmed Fawzy",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "35",
+   "nationality": "Egypt",
+   "age": 24,
+   "espn_id": "334168"
+  },
+  {
+   "name_en": "Ahmed Atef",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "23",
+   "nationality": "Egypt",
+   "age": 23,
+   "espn_id": "382442"
+  },
+  {
+   "name_en": "Samuel Amusan",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "",
+   "nationality": "Nigeria",
+   "age": 21,
+   "espn_id": "393696"
+  },
+  {
+   "name_en": "Hamed Mohamed Mahmoud Hamdan",
+   "position": "MF",
+   "position_en": "Midfielder",
+   "shirt_number": "5",
+   "nationality": "Palestine",
+   "age": 26,
+   "espn_id": "402049"
+  },
+  {
+   "name_en": "Mohammed El-Gabbas",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "26",
+   "nationality": "Egypt",
+   "age": 38,
+   "espn_id": "199891"
+  },
+  {
+   "name_en": "Abdelrahman Magdy",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "20",
+   "nationality": "Egypt",
+   "age": 29,
+   "espn_id": "284623"
+  },
+  {
+   "name_en": "Nadhir Benbouali",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "",
+   "nationality": "Algeria",
+   "age": 26,
+   "espn_id": "346186"
+  },
+  {
+   "name_en": "Mostafa Fathi",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "11",
+   "nationality": "Egypt",
+   "age": 32,
+   "espn_id": "370893"
+  },
+  {
+   "name_en": "Mostafa Zico",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "30",
+   "nationality": "Egypt",
+   "age": 29,
+   "espn_id": "378495"
+  },
+  {
+   "name_en": "Mahmoud Zalaka",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "17",
+   "nationality": "Egypt",
+   "age": 27,
+   "espn_id": "379883"
+  },
+  {
+   "name_en": "Odeh Fakhoury",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "25",
+   "nationality": "Jordan",
+   "age": 21,
+   "espn_id": "392204"
+  },
+  {
+   "name_en": "Hasan Tarek",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "",
+   "nationality": "",
+   "age": 0,
+   "espn_id": "3130816"
+  },
+  {
+   "name_en": "Youssef Ibrahim Mesho",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "",
+   "nationality": "",
+   "age": 0,
+   "espn_id": "3130817"
+  },
+  {
+   "name_en": "Ziad El Nawawy",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "",
+   "nationality": "",
+   "age": 0,
+   "espn_id": "3130818"
+  },
+  {
+   "name_en": "Ziad Saoudi",
+   "position": "FW",
+   "position_en": "Forward",
+   "shirt_number": "",
+   "nationality": "",
+   "age": 0,
+   "espn_id": "3130819"
+  }
+ ]
+}
