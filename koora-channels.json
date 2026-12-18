@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:35:00+02:00",
+ "updated": "2026-12-18T17:55:00+02:00",
  "channels": [
   {
    "name": "كورة بلس",
@@ -27,6 +27,20 @@
    "logo": "https://i.imgur.com/ISOQdOJ.png",
    "group": "مصري رياضي",
    "urls": []
+  },
+  {
+   "name": "أون سبورت ماكس",
+   "logo": "https://i.imgur.com/NIMiorz.png",
+   "group": "مصري رياضي",
+   "urls": [],
+   "note": "قناة من شبكة أون سبورت — مفيش بث عام متاح"
+  },
+  {
+   "name": "أون سبورت بلس",
+   "logo": "https://i.imgur.com/NIMiorz.png",
+   "group": "مصري رياضي",
+   "urls": [],
+   "note": "قناة من شبكة أون سبورت — مفيش بث عام متاح"
   },
   {
    "name": "اكسترا نيوز",
