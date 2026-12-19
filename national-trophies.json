@@ -1,0 +1,413 @@
+{
+ "updated": "2026-12-19T12:40:00+02:00",
+ "source": "wikipedia (قسم الألقاب Honours في صفحة كل منتخب)",
+ "note": "ألقاب المنتخبات الأولى بس: كأس العالم، البطولات القارية، كأس القارات، كأس العرب، دوري الأمم. مفيش أي بطولة أندية.",
+ "count": 24,
+ "teams": [
+  {
+   "name_ar": "مصر",
+   "name_en": "Egypt",
+   "trophies": [
+    {
+     "name_ar": "كأس أمم أفريقيا",
+     "name_en": "CAF African Cup of Nations",
+     "count": 7,
+     "last_year": 2010
+    },
+    {
+     "name_ar": "كأس العرب",
+     "name_en": "Arab Cup",
+     "count": 1,
+     "last_year": 1992
+    }
+   ]
+  },
+  {
+   "name_ar": "المغرب",
+   "name_en": "Morocco",
+   "trophies": [
+    {
+     "name_ar": "كأس أمم أفريقيا",
+     "name_en": "Africa Cup of Nations",
+     "count": 1,
+     "last_year": 1976
+    }
+   ]
+  },
+  {
+   "name_ar": "الجزائر",
+   "name_en": "Algeria",
+   "trophies": [
+    {
+     "name_ar": "كأس أمم أفريقيا",
+     "name_en": "CAF African Cup of Nations",
+     "count": 2,
+     "last_year": 2019
+    },
+    {
+     "name_ar": "كأس الأفروآسيوية",
+     "name_en": "Afro-Asian Cup of Nations",
+     "count": 1,
+     "last_year": 1991
+    },
+    {
+     "name_ar": "كأس العرب",
+     "name_en": "FIFA Arab Cup",
+     "count": 1,
+     "last_year": 2021
+    }
+   ]
+  },
+  {
+   "name_ar": "تونس",
+   "name_en": "Tunisia",
+   "trophies": [
+    {
+     "name_ar": "كأس أمم أفريقيا",
+     "name_en": "Africa Cup of Nations",
+     "count": 1,
+     "last_year": 2004
+    }
+   ]
+  },
+  {
+   "name_ar": "السعودية",
+   "name_en": "Saudi Arabia",
+   "trophies": [
+    {
+     "name_ar": "كأس آسيا",
+     "name_en": "AFC Asian Cup",
+     "count": 3,
+     "last_year": 1996
+    },
+    {
+     "name_ar": "كأس العرب",
+     "name_en": "Arab Cup",
+     "count": 2,
+     "last_year": 2002
+    }
+   ]
+  },
+  {
+   "name_ar": "قطر",
+   "name_en": "Qatar",
+   "trophies": [
+    {
+     "name_ar": "كأس آسيا",
+     "name_en": "AFC Asian Cup",
+     "count": 2,
+     "last_year": 2023
+    }
+   ]
+  },
+  {
+   "name_ar": "العراق",
+   "name_en": "Iraq",
+   "trophies": [
+    {
+     "name_ar": "كأس العرب",
+     "name_en": "Arab Cup",
+     "count": 4,
+     "last_year": 1988
+    },
+    {
+     "name_ar": "كأس آسيا",
+     "name_en": "AFC Asian Cup",
+     "count": 1,
+     "last_year": 2007
+    }
+   ]
+  },
+  {
+   "name_ar": "الإمارات العربية المتحدة",
+   "name_en": "United Arab Emirates",
+   "trophies": []
+  },
+  {
+   "name_ar": "الأردن",
+   "name_en": "Jordan",
+   "trophies": []
+  },
+  {
+   "name_ar": "البرازيل",
+   "name_en": "Brazil",
+   "trophies": [
+    {
+     "name_ar": "كوبا أمريكا",
+     "name_en": "South American Championship / Copa América",
+     "count": 9,
+     "last_year": 2019
+    },
+    {
+     "name_ar": "كأس العالم",
+     "name_en": "FIFA World Cup",
+     "count": 5,
+     "last_year": 2002
+    },
+    {
+     "name_ar": "كأس القارات",
+     "name_en": "FIFA Confederations Cup",
+     "count": 4,
+     "last_year": 2013
+    },
+    {
+     "name_ar": "بطولة أمريكا الجنوبية",
+     "name_en": "Panamerican Championship",
+     "count": 2,
+     "last_year": 1956
+    }
+   ]
+  },
+  {
+   "name_ar": "الأرجنتين",
+   "name_en": "Argentina",
+   "trophies": [
+    {
+     "name_ar": "كوبا أمريكا",
+     "name_en": "South American Championship / Copa América",
+     "count": 16,
+     "last_year": 2024
+    },
+    {
+     "name_ar": "كأس العالم",
+     "name_en": "FIFA World Cup",
+     "count": 3,
+     "last_year": 2022
+    },
+    {
+     "name_ar": "كأس القارات",
+     "name_en": "FIFA Confederations Cup",
+     "count": 1,
+     "last_year": 1992
+    },
+    {
+     "name_ar": "بطولة أمريكا الجنوبية",
+     "name_en": "Panamerican Championship",
+     "count": 1,
+     "last_year": 1960
+    }
+   ]
+  },
+  {
+   "name_ar": "فرنسا",
+   "name_en": "France",
+   "trophies": [
+    {
+     "name_ar": "كأس العالم",
+     "name_en": "FIFA World Cup",
+     "count": 2,
+     "last_year": 2018
+    },
+    {
+     "name_ar": "كأس القارات",
+     "name_en": "FIFA Confederations Cup",
+     "count": 2,
+     "last_year": 2003
+    },
+    {
+     "name_ar": "كأس أمم أوروبا",
+     "name_en": "UEFA European Championship",
+     "count": 2,
+     "last_year": 2000
+    },
+    {
+     "name_ar": "دوري الأمم الأوروبية",
+     "name_en": "UEFA Nations League",
+     "count": 1,
+     "last_year": 2021
+    }
+   ]
+  },
+  {
+   "name_ar": "إسبانيا",
+   "name_en": "Spain",
+   "trophies": [
+    {
+     "name_ar": "كأس أمم أوروبا",
+     "name_en": "UEFA European Championship",
+     "count": 4,
+     "last_year": 2024
+    },
+    {
+     "name_ar": "كأس العالم",
+     "name_en": "FIFA World Cup",
+     "count": 2,
+     "last_year": 2026
+    },
+    {
+     "name_ar": "دوري الأمم الأوروبية",
+     "name_en": "UEFA Nations League",
+     "count": 1,
+     "last_year": 2023
+    }
+   ]
+  },
+  {
+   "name_ar": "إنجلترا",
+   "name_en": "England",
+   "trophies": [
+    {
+     "name_ar": "كأس العالم",
+     "name_en": "FIFA World Cup",
+     "count": 1,
+     "last_year": 1966
+    }
+   ]
+  },
+  {
+   "name_ar": "ألمانيا",
+   "name_en": "Germany",
+   "trophies": [
+    {
+     "name_ar": "كأس العالم",
+     "name_en": "FIFA World Cup",
+     "count": 4,
+     "last_year": 2014
+    },
+    {
+     "name_ar": "كأس أمم أوروبا",
+     "name_en": "UEFA European Championship",
+     "count": 3,
+     "last_year": 1996
+    },
+    {
+     "name_ar": "كأس القارات",
+     "name_en": "FIFA Confederations Cup",
+     "count": 1,
+     "last_year": 2017
+    }
+   ]
+  },
+  {
+   "name_ar": "إيطاليا",
+   "name_en": "Italy",
+   "trophies": [
+    {
+     "name_ar": "كأس العالم",
+     "name_en": "FIFA World Cup",
+     "count": 4,
+     "last_year": 2006
+    },
+    {
+     "name_ar": "كأس أمم أوروبا",
+     "name_en": "UEFA European Championship",
+     "count": 2,
+     "last_year": 2020
+    }
+   ]
+  },
+  {
+   "name_ar": "البرتغال",
+   "name_en": "Portugal",
+   "trophies": [
+    {
+     "name_ar": "دوري الأمم الأوروبية",
+     "name_en": "UEFA Nations League",
+     "count": 3,
+     "last_year": 2025
+    },
+    {
+     "name_ar": "كأس أمم أوروبا",
+     "name_en": "UEFA European Championship",
+     "count": 1,
+     "last_year": 2016
+    }
+   ]
+  },
+  {
+   "name_ar": "هولندا",
+   "name_en": "Netherlands",
+   "trophies": [
+    {
+     "name_ar": "كأس أمم أوروبا",
+     "name_en": "UEFA European Championship",
+     "count": 1,
+     "last_year": 1988
+    }
+   ]
+  },
+  {
+   "name_ar": "أوروغواي",
+   "name_en": "Uruguay",
+   "trophies": [
+    {
+     "name_ar": "كوبا أمريكا",
+     "name_en": "South American Championship / Copa América",
+     "count": 15,
+     "last_year": 2011
+    },
+    {
+     "name_ar": "كأس العالم",
+     "name_en": "FIFA World Cup",
+     "count": 2,
+     "last_year": 1950
+    }
+   ]
+  },
+  {
+   "name_ar": "نيجيريا",
+   "name_en": "Nigeria",
+   "trophies": [
+    {
+     "name_ar": "كأس أمم أفريقيا",
+     "name_en": "CAF African Cup of Nations",
+     "count": 3,
+     "last_year": 2013
+    },
+    {
+     "name_ar": "كأس الأفروآسيوية",
+     "name_en": "Afro-Asian Cup of Nations",
+     "count": 1,
+     "last_year": 1995
+    }
+   ]
+  },
+  {
+   "name_ar": "الكاميرون",
+   "name_en": "Cameroon",
+   "trophies": [
+    {
+     "name_ar": "كأس أمم أفريقيا",
+     "name_en": "CAF African Cup of Nations",
+     "count": 5,
+     "last_year": 2017
+    },
+    {
+     "name_ar": "كأس الأفروآسيوية",
+     "name_en": "Afro-Asian Cup of Nations",
+     "count": 1,
+     "last_year": 1985
+    }
+   ]
+  },
+  {
+   "name_ar": "غانا",
+   "name_en": "Ghana",
+   "trophies": []
+  },
+  {
+   "name_ar": "السنغال",
+   "name_en": "Senegal",
+   "trophies": [
+    {
+     "name_ar": "كأس أمم أفريقيا",
+     "name_en": "Africa Cup of Nations",
+     "count": 2,
+     "last_year": 2025
+    }
+   ]
+  },
+  {
+   "name_ar": "كوت ديفوار",
+   "name_en": "Ivory Coast",
+   "trophies": [
+    {
+     "name_ar": "كأس أمم أفريقيا",
+     "name_en": "CAF Africa Cup of Nations",
+     "count": 3,
+     "last_year": 2023
+    }
+   ]
+  }
+ ]
+}
