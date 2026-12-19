@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T14:00:00+02:00",
+ "updated": "2026-12-19T14:25:00+02:00",
  "source": "أسماء وشعارات: egy-teams.json (thesportsdb) — تشكيلات: ESPN roster (caf.champions) + filgoal للأندية الصغيرة — مباريات: koora-egypt-league.json — بطولات: Transfermarkt عبر trophies.json",
- "note": "founded/stadium فاضيين لأن ويكيبيديا رفضت الطلبات (429) وقت البناء. التشكيلة بتغطي 20 نادي؛ صور اللاعبين موجودة بس للأندية اللي جبتها من filgoal (سموحة، أبو قير). مفيش تقييمات ولا حاجات مخترعة.",
+ "note": "محدّث: founded + stadium لكل الـ20 نادي من إنفوبوكس ويكيبيديا. بطولات الأهلي وبيراميدز متحققة من جدول ويكيبيديا؛ الزمالك والمصري من ترانسفير ماركت ولسه محتاجين تحقق. التشكيلات من ESPN/filgoal، والمباريات من ملف الدوري الحالي (دورين بس).",
  "count": 20,
  "teams": [
   {
@@ -9,8 +9,8 @@
    "name_en": "Al Ahly",
    "league": "الدوري المصري الممتاز",
    "country": "مصر",
-   "founded": null,
-   "stadium": null,
+   "founded": 1907,
+   "stadium": "Cairo International Stadium",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/x8753q1751421890.png",
    "squad": [
     {
@@ -434,67 +434,78 @@
    "trophies": [
     {
      "name_ar": "الدوري المصري",
-     "name_en": "Egyptian Champion",
+     "name_en": "Egyptian Premier League",
      "count": 45,
-     "last_year": 2025
+     "last_year": 2024,
+     "source": "wikipedia"
     },
     {
      "name_ar": "كأس مصر",
-     "name_en": "Egyptian cup winner",
+     "name_en": "Egypt Cup",
      "count": 39,
-     "last_year": 2023
+     "last_year": 2022,
+     "source": "wikipedia"
     },
     {
      "name_ar": "السوبر المصري",
-     "name_en": "Egyptian Super Cup Winner",
+     "name_en": "Egyptian Super Cup",
      "count": 16,
-     "last_year": 2026
+     "last_year": 2025,
+     "source": "wikipedia"
+    },
+    {
+     "name_ar": "كأس السلطان حسين",
+     "name_en": "Sultan Hussein Cup",
+     "count": 7,
+     "last_year": 1937,
+     "source": "wikipedia"
+    },
+    {
+     "name_ar": "كأس الجمهورية العربية المتحدة",
+     "name_en": "United Arab Republic Cup",
+     "count": 1,
+     "last_year": 1961,
+     "source": "wikipedia"
     },
     {
      "name_ar": "دوري أبطال أفريقيا",
-     "name_en": "CAF Champions League Winner",
+     "name_en": "CAF Champions League",
      "count": 12,
-     "last_year": 2024
-    },
-    {
-     "name_ar": "كأس السوبر الأفريقي",
-     "name_en": "CAF Super Cup Winner",
-     "count": 8,
-     "last_year": 2022
+     "last_year": 2023,
+     "source": "wikipedia"
     },
     {
      "name_ar": "كأس الكؤوس الأفريقية",
-     "name_en": "African Cup Winners' Cup Winner",
+     "name_en": "African Cup Winners' Cup",
      "count": 4,
-     "last_year": 1993
-    },
-    {
-     "name_ar": "كأس أفريقيا-آسيا-المحيط الهادئ",
-     "name_en": "FIFA African-Asian-Pacific Cup Champion",
-     "count": 1,
-     "last_year": 2025
+     "last_year": 1993,
+     "source": "wikipedia"
     },
     {
      "name_ar": "كأس الكونفدرالية الأفريقية",
-     "name_en": "CAF Confederation Cup winner",
+     "name_en": "CAF Confederation Cup",
      "count": 1,
-     "last_year": null
+     "last_year": 2014,
+     "source": "wikipedia"
     },
     {
-     "name_ar": "كأس الأفروآسيوية",
-     "name_en": "Afro-Asian Cup Winner",
-     "count": 1,
-     "last_year": 2026
+     "name_ar": "السوبر الأفريقي",
+     "name_en": "CAF Super Cup",
+     "count": 8,
+     "last_year": 2021,
+     "source": "wikipedia"
     }
-   ]
+   ],
+   "stadium_ar": null,
+   "trophies_source": "wikipedia (جدول البطولات في صفحة النادي)"
   },
   {
    "name_ar": "الزمالك",
    "name_en": "Zamalek",
    "league": "الدوري المصري الممتاز",
    "country": "مصر",
-   "founded": null,
-   "stadium": null,
+   "founded": 1911,
+   "stadium": "Cairo International Stadium",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png",
    "squad": [
     {
@@ -821,59 +832,69 @@
      "name_ar": "كأس مصر",
      "name_en": "Egyptian cup winner",
      "count": 29,
-     "last_year": 2025
+     "last_year": 2025,
+     "source": "transfermarkt"
     },
     {
      "name_ar": "الدوري المصري",
      "name_en": "Egyptian Champion",
      "count": 15,
-     "last_year": 2026
+     "last_year": 2026,
+     "source": "transfermarkt"
     },
     {
      "name_ar": "دوري أبطال أفريقيا",
      "name_en": "CAF Champions League Winner",
      "count": 5,
-     "last_year": 1984
+     "last_year": 1984,
+     "source": "transfermarkt"
     },
     {
      "name_ar": "كأس السوبر الأفريقي",
      "name_en": "CAF Super Cup Winner",
      "count": 5,
-     "last_year": 2025
+     "last_year": 2025,
+     "source": "transfermarkt"
     },
     {
      "name_ar": "السوبر المصري",
      "name_en": "Egyptian Super Cup Winner",
      "count": 4,
-     "last_year": 2020
+     "last_year": 2020,
+     "source": "transfermarkt"
     },
     {
      "name_ar": "كأس الكونفدرالية الأفريقية",
      "name_en": "CAF Confederation Cup winner",
      "count": 2,
-     "last_year": 2024
+     "last_year": 2024,
+     "source": "transfermarkt"
     },
     {
      "name_ar": "كأس الأفروآسيوية",
      "name_en": "Afro-Asian Cup Winner",
      "count": 2,
-     "last_year": 2026
+     "last_year": 2026,
+     "source": "transfermarkt"
     },
     {
      "name_ar": "كأس الكؤوس الأفريقية",
      "name_en": "African Cup Winners' Cup Winner",
      "count": 1,
-     "last_year": 2000
+     "last_year": 2000,
+     "source": "transfermarkt"
     }
-   ]
+   ],
+   "stadium_ar": null,
+   "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
    "name_ar": "بيراميدز",
    "name_en": "Pyramids",
    "league": "الدوري المصري الممتاز",
    "country": "مصر",
-   "founded": null,
-   "stadium": null,
+   "founded": 2008,
+   "stadium": "30 June Stadium",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/8liy611607352549.png",
    "squad": [
     {
@@ -1216,37 +1237,29 @@
    "trophies": [
     {
      "name_ar": "كأس مصر",
-     "name_en": "Egyptian cup winner",
+     "name_en": "Egypt Cup",
      "count": 2,
-     "last_year": 2026
+     "last_year": 2025,
+     "source": "wikipedia"
     },
     {
-     "name_ar": "كأس أفريقيا-آسيا-المحيط الهادئ",
-     "name_en": "FIFA African-Asian-Pacific Cup Champion",
+     "name_ar": "السوبر الأفريقي",
+     "name_en": "CAF Super Cup",
      "count": 1,
-     "last_year": 2026
-    },
-    {
-     "name_ar": "دوري أبطال أفريقيا",
-     "name_en": "CAF Champions League Winner",
-     "count": 1,
-     "last_year": 2025
-    },
-    {
-     "name_ar": "كأس السوبر الأفريقي",
-     "name_en": "CAF Super Cup Winner",
-     "count": 1,
-     "last_year": 2026
+     "last_year": 2025,
+     "source": "wikipedia"
     }
-   ]
+   ],
+   "stadium_ar": null,
+   "trophies_source": "wikipedia (جدول البطولات في صفحة النادي)"
   },
   {
    "name_ar": "سيراميكا كليوباترا",
    "name_en": "Ceramica Cleopatra",
    "league": "الدوري المصري الممتاز",
    "country": "مصر",
-   "founded": null,
-   "stadium": null,
+   "founded": 2007,
+   "stadium": "Suez Canal Authority Stadium",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/xy4shs1751422167.png",
    "squad": [
     {
@@ -1568,15 +1581,17 @@
      "competition_ar": "الدوري المصري الممتاز"
     }
    ],
-   "trophies": []
+   "trophies": [],
+   "stadium_ar": null,
+   "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
    "name_ar": "الاتحاد السكندري",
    "name_en": "Al Ittihad Alexandria",
    "league": "الدوري المصري الممتاز",
    "country": "مصر",
-   "founded": null,
-   "stadium": null,
+   "founded": 1914,
+   "stadium": "Alexandria Stadium",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/bqnmfm1786058466.png",
    "squad": [
     {
@@ -1834,15 +1849,17 @@
    ],
    "fixtures": [],
    "results": [],
-   "trophies": []
+   "trophies": [],
+   "stadium_ar": null,
+   "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
    "name_ar": "زد",
    "name_en": "ZED",
    "league": "الدوري المصري الممتاز",
    "country": "مصر",
-   "founded": null,
-   "stadium": null,
+   "founded": 2009,
+   "stadium": "Cairo International Stadium",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/dfpdle1729784943.png",
    "squad": [
     {
@@ -2191,15 +2208,17 @@
      "competition_ar": "الدوري المصري الممتاز"
     }
    ],
-   "trophies": []
+   "trophies": [],
+   "stadium_ar": null,
+   "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
    "name_ar": "مودرن سبورت",
    "name_en": "Modern Sport",
    "league": "الدوري المصري الممتاز",
    "country": "مصر",
-   "founded": null,
-   "stadium": null,
+   "founded": 2011,
+   "stadium": "Al Salam Stadium",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/larnky1729784569.png",
    "squad": [
     {
@@ -2512,15 +2531,17 @@
      "competition_ar": "الدوري المصري الممتاز"
     }
    ],
-   "trophies": []
+   "trophies": [],
+   "stadium_ar": null,
+   "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
    "name_ar": "المقاولون العرب",
    "name_en": "Al-Mokawloon al-Arab",
    "league": "الدوري المصري الممتاز",
    "country": "مصر",
-   "founded": null,
-   "stadium": null,
+   "founded": 1973,
+   "stadium": "Osman Ahmed Osman Stadium",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/gi170k1589807275.png",
    "squad": [
     {
@@ -2797,15 +2818,17 @@
      "competition_ar": "الدوري المصري الممتاز"
     }
    ],
-   "trophies": []
+   "trophies": [],
+   "stadium_ar": null,
+   "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
    "name_ar": "البنك الأهلي",
    "name_en": "National Bank of Egypt",
    "league": "الدوري المصري الممتاز",
    "country": "مصر",
-   "founded": null,
-   "stadium": null,
+   "founded": 1951,
+   "stadium": "Cairo International Stadium",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/p0j65z1614891546.png",
    "squad": [
     {
@@ -3082,15 +3105,17 @@
      "competition_ar": "الدوري المصري الممتاز"
     }
    ],
-   "trophies": []
+   "trophies": [],
+   "stadium_ar": null,
+   "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
    "name_ar": "سموحة",
    "name_en": "Smouha",
    "league": "الدوري المصري الممتاز",
    "country": "مصر",
-   "founded": null,
-   "stadium": null,
+   "founded": 1949,
+   "stadium": "Alexandria Stadium",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/qq4pkd1589807413.png",
    "squad": [
     {
@@ -3430,15 +3455,17 @@
      "competition_ar": "الدوري المصري الممتاز"
     }
    ],
-   "trophies": []
+   "trophies": [],
+   "stadium_ar": null,
+   "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
    "name_ar": "المصري",
    "name_en": "Al Masry",
    "league": "الدوري المصري الممتاز",
    "country": "مصر",
-   "founded": null,
-   "stadium": null,
+   "founded": 1920,
+   "stadium": "Al Masry Club Stadium",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/3aw86h1589807260.png",
    "squad": [
     {
@@ -3756,23 +3783,27 @@
      "name_ar": "كأس مصر",
      "name_en": "Egyptian cup winner",
      "count": 1,
-     "last_year": 1998
+     "last_year": 1998,
+     "source": "transfermarkt"
     },
     {
      "name_ar": "كأس الرابطة المصرية",
      "name_en": "Egyptian League Cup Winner",
      "count": 1,
-     "last_year": 2026
+     "last_year": 2026,
+     "source": "transfermarkt"
     }
-   ]
+   ],
+   "stadium_ar": null,
+   "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
    "name_ar": "إنبي",
    "name_en": "ENPPI",
    "league": "الدوري المصري الممتاز",
    "country": "مصر",
-   "founded": null,
-   "stadium": null,
+   "founded": 1985,
+   "stadium": "Petro Sport Stadium",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/m6p9ml1787512639.png",
    "squad": [
     {
@@ -4076,15 +4107,17 @@
      "competition_ar": "الدوري المصري الممتاز"
     }
    ],
-   "trophies": []
+   "trophies": [],
+   "stadium_ar": null,
+   "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
    "name_ar": "غزل المحلة",
    "name_en": "Ghazl El Mahalla",
    "league": "الدوري المصري الممتاز",
    "country": "مصر",
-   "founded": null,
-   "stadium": null,
+   "founded": 1936,
+   "stadium": "Ghazl El Mahalla Stadium",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/18f9091786058467.png",
    "squad": [
     {
@@ -4397,15 +4430,17 @@
      "competition_ar": "الدوري المصري الممتاز"
     }
    ],
-   "trophies": []
+   "trophies": [],
+   "stadium_ar": null,
+   "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
    "name_ar": "وادي دجلة",
    "name_en": "Wadi Degla",
    "league": "الدوري المصري الممتاز",
    "country": "مصر",
-   "founded": null,
-   "stadium": null,
+   "founded": 2002,
+   "stadium": "Petro Sport Stadium",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/2rchzz1589807440.png",
    "squad": [
     {
@@ -4718,15 +4753,17 @@
      "competition_ar": "الدوري المصري الممتاز"
     }
    ],
-   "trophies": []
+   "trophies": [],
+   "stadium_ar": null,
+   "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
    "name_ar": "طلائع الجيش",
    "name_en": "Tala'ea El Gaish",
    "league": "الدوري المصري الممتاز",
    "country": "مصر",
-   "founded": null,
-   "stadium": null,
+   "founded": 1997,
+   "stadium": "Gehaz El Reyada Stadium",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/a4scm31589807423.png",
    "squad": [
     {
@@ -5021,15 +5058,17 @@
      "competition_ar": "الدوري المصري الممتاز"
     }
    ],
-   "trophies": []
+   "trophies": [],
+   "stadium_ar": null,
+   "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
    "name_ar": "القناة",
    "name_en": "El Qanah",
    "league": "الدوري المصري الممتاز",
    "country": "مصر",
-   "founded": null,
-   "stadium": null,
+   "founded": 1946,
+   "stadium": "Suez Canal Stadium",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/9amngv1786057661.png",
    "squad": [
     {
@@ -5333,15 +5372,17 @@
      "competition_ar": "الدوري المصري الممتاز"
     }
    ],
-   "trophies": []
+   "trophies": [],
+   "stadium_ar": null,
+   "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
    "name_ar": "أبو قير للأسمدة",
    "name_en": "Abou Qir Fertilizers",
    "league": "الدوري المصري الممتاز",
    "country": "مصر",
-   "founded": null,
-   "stadium": null,
+   "founded": 1987,
+   "stadium": "Alexandria Stadium",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/i7rxde1786059556.png",
    "squad": [
     {
@@ -5483,15 +5524,17 @@
      "competition_ar": "الدوري المصري الممتاز"
     }
    ],
-   "trophies": []
+   "trophies": [],
+   "stadium_ar": null,
+   "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
    "name_ar": "بتروجيت",
    "name_en": "Petrojet",
    "league": "الدوري المصري الممتاز",
    "country": "مصر",
-   "founded": null,
-   "stadium": null,
+   "founded": 2000,
+   "stadium": "Suez Stadium",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/gy9ge11729783347.png",
    "squad": [
     {
@@ -5749,15 +5792,17 @@
      "competition_ar": "الدوري المصري الممتاز"
     }
    ],
-   "trophies": []
+   "trophies": [],
+   "stadium_ar": null,
+   "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
    "name_ar": "بترول أسيوط",
    "name_en": "Asyut Petroleum",
    "league": "الدوري المصري الممتاز",
    "country": "مصر",
-   "founded": null,
-   "stadium": null,
+   "founded": 1990,
+   "stadium": "Asiut University Stadium",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/kkohuv1786057778.png",
    "squad": [
     {
@@ -6052,15 +6097,17 @@
      "competition_ar": "الدوري المصري الممتاز"
     }
    ],
-   "trophies": []
+   "trophies": [],
+   "stadium_ar": null,
+   "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
    "name_ar": "الجونة",
    "name_en": "El Gouna",
    "league": "الدوري المصري الممتاز",
    "country": "مصر",
-   "founded": null,
-   "stadium": null,
+   "founded": 2003,
+   "stadium": "Khaled Bichara Stadium",
    "logo": "https://r2.thesportsdb.com/images/media/team/badge/6vdj631589807310.png",
    "squad": [
     {
@@ -6355,7 +6402,9 @@
      "competition_ar": "الدوري المصري الممتاز"
     }
    ],
-   "trophies": []
+   "trophies": [],
+   "stadium_ar": null,
+   "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   }
  ]
 }
