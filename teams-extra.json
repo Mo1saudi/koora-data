@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:28:00+02:00",
+ "updated": "2026-12-19T14:35:00+02:00",
  "source": "أسماء وشعارات: egy-teams.json (thesportsdb) — تشكيلات: ESPN roster (caf.champions) + filgoal للأندية الصغيرة — مباريات: koora-egypt-league.json — بطولات: Transfermarkt عبر trophies.json",
  "note": "محدّث: founded + stadium لكل الـ20 نادي من إنفوبوكس ويكيبيديا. بطولات الأهلي وبيراميدز متحققة من جدول ويكيبيديا؛ الزمالك والمصري من ترانسفير ماركت ولسه محتاجين تحقق. التشكيلات من ESPN/filgoal، والمباريات من ملف الدوري الحالي (دورين بس).",
  "count": 20,
@@ -370,7 +370,7 @@
      "source": "wikipedia"
     }
    ],
-   "stadium_ar": null,
+   "stadium_ar": "ستاد القاهرة الدولي",
    "trophies_source": "wikipedia (جدول البطولات في صفحة النادي)",
    "squad_source": "ESPN roster — 2026-27 CAF Champions League"
   },
@@ -760,7 +760,7 @@
      "source": "transfermarkt"
     }
    ],
-   "stadium_ar": null,
+   "stadium_ar": "ستاد القاهرة الدولي",
    "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
@@ -1125,7 +1125,7 @@
      "source": "wikipedia"
     }
    ],
-   "stadium_ar": null,
+   "stadium_ar": "ملعب 30 يونيو",
    "trophies_source": "wikipedia (جدول البطولات في صفحة النادي)"
   },
   {
@@ -1725,7 +1725,7 @@
    "fixtures": [],
    "results": [],
    "trophies": [],
-   "stadium_ar": null,
+   "stadium_ar": "ستاد الإسكندرية",
    "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
@@ -2084,7 +2084,7 @@
     }
    ],
    "trophies": [],
-   "stadium_ar": null,
+   "stadium_ar": "ستاد القاهرة الدولي",
    "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
@@ -2407,7 +2407,7 @@
     }
    ],
    "trophies": [],
-   "stadium_ar": null,
+   "stadium_ar": "ستاد السلام",
    "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
@@ -2694,7 +2694,7 @@
     }
    ],
    "trophies": [],
-   "stadium_ar": null,
+   "stadium_ar": "ملعب المقاولون العرب",
    "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
@@ -2981,7 +2981,7 @@
     }
    ],
    "trophies": [],
-   "stadium_ar": null,
+   "stadium_ar": "ستاد القاهرة الدولي",
    "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
@@ -3331,7 +3331,7 @@
     }
    ],
    "trophies": [],
-   "stadium_ar": null,
+   "stadium_ar": "ستاد الإسكندرية",
    "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
@@ -3669,7 +3669,7 @@
      "source": "transfermarkt"
     }
    ],
-   "stadium_ar": null,
+   "stadium_ar": "ستاد النادي المصري",
    "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
@@ -3983,7 +3983,7 @@
     }
    ],
    "trophies": [],
-   "stadium_ar": null,
+   "stadium_ar": "ملعب بتروسبورت",
    "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
@@ -4306,7 +4306,7 @@
     }
    ],
    "trophies": [],
-   "stadium_ar": null,
+   "stadium_ar": "ملعب غزل المحلة",
    "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
@@ -4629,7 +4629,7 @@
     }
    ],
    "trophies": [],
-   "stadium_ar": null,
+   "stadium_ar": "ملعب بتروسبورت",
    "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
@@ -4934,7 +4934,7 @@
     }
    ],
    "trophies": [],
-   "stadium_ar": null,
+   "stadium_ar": "ستاد جهاز الرياضة العسكري",
    "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
@@ -5248,7 +5248,7 @@
     }
    ],
    "trophies": [],
-   "stadium_ar": null,
+   "stadium_ar": "ملعب قناة السويس",
    "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
@@ -5400,7 +5400,7 @@
     }
    ],
    "trophies": [],
-   "stadium_ar": null,
+   "stadium_ar": "ستاد الإسكندرية",
    "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
@@ -5668,7 +5668,7 @@
     }
    ],
    "trophies": [],
-   "stadium_ar": null,
+   "stadium_ar": "ملعب السويس",
    "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
@@ -5973,7 +5973,7 @@
     }
    ],
    "trophies": [],
-   "stadium_ar": null,
+   "stadium_ar": "ملعب جامعة أسيوط",
    "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   },
   {
@@ -6278,7 +6278,7 @@
     }
    ],
    "trophies": [],
-   "stadium_ar": null,
+   "stadium_ar": "ملعب خالد بشارة",
    "trophies_source": "transfermarkt (مش متأكد منه بند بند)"
   }
  ]
