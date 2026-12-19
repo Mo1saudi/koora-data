@@ -1,0 +1,5080 @@
+{
+ "updated": "2026-12-18T19:42:00+02:00",
+ "source": "كل اسم متأكد بالهوية: صفحة اللاعب على ويكيبيديا العربية مربوطة بصفحته على ويكيبيديا الإنجليزية (أو العكس) — نفس الشخص، والاسم العربي من عنوان الصفحة العربية. مفيش مطابقة برقم قميص ولا ترتيب مركز ولا تعريب صوتي.",
+ "count": 652,
+ "egyptian_players": 231,
+ "european_players": 260,
+ "removed": 596,
+ "note": "أي لاعب مش متأكد منه 100% مش موجود. لو مصدر التطبيق بيكتب الاسم الإنجليزي بصيغة تانية، المفتاح مش هيتطابق.",
+ "map": {
+  "AMarwan Essam": "مروان عصام",
+  "Aaron Wan-Bissaka": "آرون وان بيساكا",
+  "Abdallah Bakri": "عبد الله بكري",
+  "Abdallah Bostangy": "عبدالله بستانجي",
+  "Abdallah El Said": "عبد الله السعيد",
+  "Abdallah Nasib": "عبد الله نصيب",
+  "Abdallah Said": "عبد الله السعيد",
+  "Abdallah Yaisien": "عبد الله ياسين",
+  "Abdel Abqar": "عبد الكبير عبقار",
+  "Abdel Rahman El Banouby": "عبد الرحمن البانوبي",
+  "Abdel Rahman Ramadan": "عبد الرحمن رمضان",
+  "Abdelaziz Ahmed": "عبد العزيز أحمد",
+  "Abdelaziz El Balouti": "عبد العزيز البلعوطي",
+  "Abdelgawad Taalab": "عبدالجواد تعلب",
+  "Abdelkabir El Ouadi": "عبد الكبير الوادي",
+  "Abdelkafi Ragab": "عبد الكافي رجب",
+  "Abdelmonem Tamer": "عبد المنعم تامر",
+  "Abdelrahman El Khamisi": "عبد الرحمن الخميسي",
+  "Abdelrahman Magdy": "عبد الرحمن مجدي",
+  "Abdelrahman Medhat": "عبد الرحمن مدحت",
+  "Abdelrahman Qattawy": "عبد الرحمن قطاوي",
+  "Abdelrahman Rashdan": "عبد الرحمن رشدان",
+  "Abdelrahman Samir": "عبد الرحمن سمير",
+  "Abderrahim Deghmoum": "عبد الرحيم دغموم",
+  "Abdo Gouda": "عبد الرحمن رضا جودة",
+  "Abdo Keshkesh": "عبد الرحمن عيسى كشكش",
+  "Abdo Nader": "عبد الوهاب نادر",
+  "Abdoulaye Faye": "عبد الله فاييه",
+  "Abdukodir Khusanov": "عبد القادر خوسانوف",
+  "Abdullah Adil": "عبد الله عادل",
+  "Abdülkadir Ömür": "عبد القادر آمور",
+  "Achraf Bencharki": "أشرف بن شرقي",
+  "Achraf Dari": "أشرف داري",
+  "Achraf Hakimi": "أشرف حكيمي",
+  "Adam Hlozek": "آدم هلوزيك",
+  "Adam Kaied": "آدم كايد",
+  "Adam Marusic": "آدم ماروسيك",
+  "Ademola Lookman": "أديمولا لوكمان",
+  "Adham Hamed": "أدهم حامد",
+  "Adham Nabil": "أدهم نبيل",
+  "Adrien Rabiot": "أدريان رابيو",
+  "Adrien Thomasson": "أدريان توماسون",
+  "Adrián Bernabé": "أدريان برنابي",
+  "Ahmad Abdulal": "أحمد عبد العال",
+  "Ahmed Abdin": "أحمد عابدين",
+  "Ahmed Abou El Fotouh": "أحمد أبو الفتوح",
+  "Ahmed Abouelfetouh": "أحمد أبو الفتوح",
+  "Ahmed Adel": "احمد عادل ميسي",
+  "Ahmed Afifi": "أحمد عفيفي",
+  "Ahmed Alaa": "أحمد علاء",
+  "Ahmed Ali": "احمد علي",
+  "Ahmed Arabi": "أحمد عربي",
+  "Ahmed Ashraf": "أحمد أشرف",
+  "Ahmed Atef": "أحمد عاطف",
+  "Ahmed Ayman": "أحمد أيمن أحمد",
+  "Ahmed Ayman Mansour": "أحمد أيمن منصور",
+  "Ahmed Bahbah": "أحمد بحبح",
+  "Ahmed Belhadji": "أحمد بلحاج",
+  "Ahmed Belia": "أحمد بلية",
+  "Ahmed Castelo": "أحمد كاستلو",
+  "Ahmed Dahroug": "أحمد دحروج",
+  "Ahmed Eid": "أحمد عيد",
+  "Ahmed El Arabi": "أحمد العربي",
+  "Ahmed El Armouty": "أحمد القرموطي",
+  "Ahmed El Nafarawy": "أحمد النفراوي",
+  "Ahmed El Saghiri": "أحمد الصغيري",
+  "Ahmed El Sayed": "أحمد نادر السيد",
+  "Ahmed El Sheikh": "أحمد الشيخ",
+  "Ahmed El Shenawy": "أحمد الشناوي",
+  "Ahmed El Shimi": "أحمد الشيمي",
+  "Ahmed Esho": "أحمد عبد الرحيم إيشو",
+  "Ahmed Farouk": "أحمد فاروق",
+  "Ahmed Fathy": "أحمد فتحي",
+  "Ahmed Fatouh": "أحمد فتوح",
+  "Ahmed Fawzi": "أحمد فوزي",
+  "Ahmed Fawzy": "أحمد فوزي",
+  "Ahmed Gamal": "أحمد جمال",
+  "Ahmed Hamdi": "أحمد حمدي",
+  "Ahmed Hamzawi": "أحمد حمزاوي",
+  "Ahmed Hany": "أحمد هاني",
+  "Ahmed Hegazi": "أحمد حجازي",
+  "Ahmed Hossam": "أحمد حسام",
+  "Ahmed Jafeli": "أحمد الجفالي",
+  "Ahmed Juffali": "أحمد الجفالي",
+  "Ahmed Khaled": "كباكا",
+  "Ahmed Khodary": "أحمد خضري",
+  "Ahmed Madbouly": "أحمد مدبولي",
+  "Ahmed Magdy": "أحمد مجدي",
+  "Ahmed Meteb": "أحمد متعب",
+  "Ahmed Nabil Koka": "أحمد نبيل كوكا",
+  "Ahmed Qasem": "أحمد قاسم",
+  "Ahmed Rabie": "أحمد ربيع",
+  "Ahmed Ramadan": "أحمد رمضان",
+  "Ahmed Reda": "أحمد رضا",
+  "Ahmed Reda Hashem": "أحمد رضا",
+  "Ahmed Refaat": "أحمد رفعت",
+  "Ahmed Sabeha": "أحمد صبيحة",
+  "Ahmed Safwat": "أحمد صفوت",
+  "Ahmed Said": "أحمد سعيد (أوكا)",
+  "Ahmed Samir": "أحمد سمير",
+  "Ahmed Samy": "أحمد سامي",
+  "Ahmed Sayed": "أحمد سيد زيزو",
+  "Ahmed Sayed Gharib": "أحمد سيد غريب",
+  "Ahmed Sherif": "أحمد شريف",
+  "Ahmed Shokry": "أحمد شكري",
+  "Ahmed Sobhi": "أحمد صبحي",
+  "Ahmed Subhi": "أحمد صبحي",
+  "Ahmed Tarek": "أحمد طارق",
+  "Ahmed Tarek Soliman": "أحمد طارق سليمان",
+  "Ahmed Tawfik": "أحمد توفيق",
+  "Ahmed Touba": "أحمد توبة",
+  "Ahmed Wahid": "أحمد وحيد",
+  "Ahmed Wahp": "أحمد وهب",
+  "Ahmed Yasser Rayyan": "أحمد ياسر ريان",
+  "Ahmed Yassin": "أحمد ياسين",
+  "Ahmed Yehia": "أحمد يحيى",
+  "Ahmed Yousef": "أحمد يوسف",
+  "Ahmed Youssef": "أحمد يوسف",
+  "Ahmed Zaki": "أحمد زكي",
+  "Ahmed Zola": "أحمد علاء",
+  "Ainsley Maitland-Niles": "إينسلي مايتلاند نيلز",
+  "Aitor Ruibal": "أيتور رويبال",
+  "Akram Tawfik": "أكرم توفيق",
+  "Al Mokawloon Al Arab SC": "المقاولون العرب",
+  "Alaa Ali": "علاء علي",
+  "Alabi Salam": "ألابي فلورين سلام",
+  "Albert Sambi Lokonga": "ألبرت سامبي لوكونغا",
+  "Alec Georgen": "اليك جورجين",
+  "Aleix Febas": "ألكس فيباس",
+  "Aleix García": "ألكس غارسيا",
+  "Alejandro Balde": "أليخاندرو بالدي",
+  "Alejandro Catena": "أليخاندرو كاتينا",
+  "Alejandro Grimaldo": "ألكس غريمالدو",
+  "Alen Sherri": "ألين شيري",
+  "Alessandro Bastoni": "أليساندرو باستوني",
+  "Alessandro Deiola": "أليساندرو ديولا",
+  "Alessandro Longoni": "أليساندرو لونغوني",
+  "Alex Cairns": "أليخاندرو كيرنز",
+  "Alex Iwobi": "ألكس إيووبي",
+  "Alex Meret": "ألكس ميريت",
+  "Alex Teixeira": "ألكس تيكسيرا",
+  "Alexander Isak": "ألكسندر إيساك",
+  "Alexander Schlager": "ألكسندر شلاجر",
+  "Alexander Schwolow": "اليكساندر شفولو",
+  "Alexander Sørloth": "ألكسندر سورلوث",
+  "Alexis Mac Allister": "ألكسيس ماك أليستير",
+  "Alexis Saelemaekers": "ألكسيس سايليمايكرس",
+  "Alfonso González": "أرتور غونزاليس",
+  "Alfonso Herrero": "ألفونسو هيريرو",
+  "Alfonso Pedraza": "ألفونسو بيدرازا",
+  "Alfred Duncan": "ألفريد دونكان",
+  "Ali El Gabry": "علي الجابري",
+  "Ali El Zahdi": "علي الزاهدي",
+  "Ali Elfil": "علي الفيل",
+  "Ali Fawzi": "علي فوزي",
+  "Ali Gabr": "علي جبر",
+  "Ali Hamdi": "علي حمدي",
+  "Ali Maaloul": "علي معلول",
+  "Ali Mahmoud": "علي محمود",
+  "Ali Mahran": "علي مهران",
+  "Ali Sulieman": "علي سليمان",
+  "Ali Zazaa": "علي زعزع",
+  "Aliou Dieng": "أليو ديانغ",
+  "Alisson Becker": "أليسون بيكر",
+  "Allan Kyambadde": "ألان كيامبادي",
+  "Alphonso Davies": "ألفونسو ديفيز",
+  "Altay Bayındır": "ألتاي بايندير",
+  "Amad Diallo": "أماد ديالو",
+  "Amadou Haidara": "أمادو هايدارا",
+  "Amara Keita": "أمارا كيتا",
+  "Ameed Sawafta": "عميد صوافطة",
+  "Amer Mohamed": "عامر محمد عامر",
+  "Amine Harit": "أمين حارث",
+  "Amir Medhat": "أمير مدحت",
+  "Amir Rrahmani": "أمير رحماني",
+  "Ammar Hamdy": "عمار حمدي",
+  "Amr Barakat": "عمرو بركات",
+  "Amr El Gazar": "عمرو الجزار",
+  "Amr El Saadawy": "عمرو السعداوي",
+  "Amr El Solia": "عمرو السولية",
+  "Amr Hossam": "عمرو حسام",
+  "Amr Kalawa": "عمرو قلاوة",
+  "Amr Nasser": "عمرو ناصر",
+  "Amro Tarek": "عمرو طارق",
+  "Anas Wael": "أنس وائل",
+  "Ander Guevara": "اندير غيفارا",
+  "Andoni Gorosabel": "أندوني غوروسابيل",
+  "Andrea Cambiaso": "أندريا كامبياسو",
+  "Andrea Pinamonti": "أندريا بينامونتي",
+  "Andreas Christensen": "أندرياس كريستنسن",
+  "Andrej Kramaric": "أندري كراماريتش",
+  "Andrey Santos": "أندري سانتوس",
+  "Andriy Lunin": "أندري لونين",
+  "André Onana": "أندريه أونانا",
+  "Andy Diouf": "أندي ضيوف",
+  "Andy Robertson": "أندرو روبرتسون",
+  "Ange-Yoan Bonny": "أنجي يوان بوني",
+  "Angel Gomes": "أنجيل غوميز",
+  "Angeliño": "أنجيلينو",
+  "Ante Budimir": "أنتي بوديمير",
+  "Anthony Jung": "انتوني يونج",
+  "Anthony Lopes": "أنتوني لوبيز",
+  "Antoine Griezmann": "أنطوان غريزمان",
+  "Antoine Rabillard": "أنطوان رابيارد",
+  "Antoine Semenyo": "أنطوان سيمينيو",
+  "Antonio Rüdiger": "أنطونيو روديغر",
+  "Antonio Sivera": "أنطونيو سيفيرا",
+  "Aqtay Abdallah": "أقطاي عبد الله",
+  "Arabi Badr": "العربي بدر",
+  "Arda Güler": "أردا غولر",
+  "Ardon Jashari": "أردون جاشاري",
+  "Arijanet Muric": "أرجانيت موريتش",
+  "Arkadiusz Milik": "أركاديوش ميليك",
+  "Arnaud Bodart": "أرنود بودارت",
+  "Arnaud Nordin": "أرنود نورالدين",
+  "Arnaut Danjuma": "أرنو دانجوما",
+  "Arnold Eba": "أرنولد إيبا",
+  "Artem Dovbyk": "أرتيم دوفبيك",
+  "Asier Villalibre": "أسيير فيلاليبري",
+  "Atakan Karazor": "أتاكان كارازور",
+  "Aurélien Tchouaméni": "أوريلين تشواميني",
+  "Austin Amutu": "أوستين أموتو",
+  "Axel Disasi": "أكسيل ديساسي",
+  "Axel Witsel": "أكسيل فيتسل",
+  "Ayden Heaven": "آيدن هيفن",
+  "Ayman Amir Abdelaziz": "أيمن أمير عبد العزيز",
+  "Aymen Sfaxi": "أيمن الصفاقسي",
+  "Aymeric Laporte": "إيميرك لابورت",
+  "Ayoze Pérez": "آيوزي بيريز",
+  "Ayyoub Bouaddi": "أيوب بوعدي",
+  "Aïssa Mandi": "عيسى ماندي",
+  "Bader Mousa": "بدر موسى",
+  "Badreldin Walid": "بدر الدين وليد",
+  "Bahaa Magdy": "بهاء مجدي",
+  "Baher El Mohamady": "باهر المحمدي",
+  "Bakr Fawzi": "أبو بكر فوزي",
+  "Bara Sapoko Ndiaye": "بارا سابوكو ندياي",
+  "Barakat Haggag": "بركات حجاج",
+  "Basem Ali": "باسم علي",
+  "Belal El Sayed": "بلال السيد",
+  "Ben Chilwell": "بن تشيلويل",
+  "Benjamin André": "بنجامين أندريه",
+  "Benjamin Henrichs": "بنيامين هنريكس",
+  "Benjamin Lecomte": "بنجامين ليكومت",
+  "Benjamin Leroy": "بنجامين لوروا",
+  "Benjamin Pavard": "بنجامين بافار",
+  "Benjamin Šeško": "بينجامين سيسكو",
+  "Bernardo Silva": "برناردو سيلفا",
+  "Bernd Leno": "بيرند لينو",
+  "Bingourou Kamara": "بينغورو كامارا",
+  "Boris Radunovic": "بوريس رادونوفيتش",
+  "Borja Iglesias": "بورخا إيغليسياس",
+  "Bradley Barcola": "برادلي باركولا",
+  "Brahim Díaz": "إبراهيم دياز",
+  "Branco van den Boomen": "برانكو فان دن بومان",
+  "Brendan Chardonnet": "بريندان تشادونيت",
+  "Brian Fariñas": "بريان فاريناس",
+  "Brice Samba": "برايس سامبا",
+  "Bruno Fernandes": "برونو فيرنانديز",
+  "Bruno Guimarães": "برونو غيمارايش",
+  "Bryan Cristante": "برايان كريستانتي",
+  "Bryan Mbeumo": "بريان مبويمو",
+  "Bukayo Saka": "بوكايو ساكا",
+  "Callum Wilson": "كالوم ويلسون",
+  "Calvin Ramsay": "كالفين رامزي",
+  "Calvin Verdonk": "كالفين فيردونك",
+  "Carl Klaus": "كارل كلاوس",
+  "Carl Starfelt": "كارل ستارفيلت",
+  "Carlens Arcus": "كارلينس أركوس",
+  "Carles Aleñá": "كارليس ألينيا",
+  "Carlo Pinsoglio": "كارلو بنسوليو",
+  "Carlos Baleba": "كارلوس باليبا",
+  "Carlos Espí": "كارلوس إسبي",
+  "Carlos Soler": "كارلوس سولير",
+  "Casemiro": "كاسيميرو",
+  "Cedric Itten": "سيدريك إيتن",
+  "Chico Banza": "شيكو بانزا",
+  "Christian Günter": "كريستيان غونتر",
+  "Christian Kabasele": "كريستيان كاباسيلي",
+  "Christian Nørgaard": "كريستيان نورغارد",
+  "Christian Pulisic": "كريستيان بوليسيك",
+  "Christian Walton": "كريستيان والتون",
+  "Christopher Trimmel": "كريستوفر تريميل",
+  "Christos Tzolis": "كريستوس تزوليس",
+  "Chuba Akpom": "كوبا أكبوم",
+  "Claudio Echeverri": "كلاوديو إتشيفيري",
+  "Clinton Mata": "كلينتون ماتا",
+  "Cody Gakpo": "كودي خاكبو",
+  "Cole Palmer": "كول بالمر",
+  "Conor Bradley": "كونور برادلي",
+  "Corentin Tolisso": "كورينتين توليسو",
+  "Costinha": "كوستينيا",
+  "Cristhian Mosquera": "كريستيان موسكيرا",
+  "Cristiano Biraghi": "كريستيانو بيراغي",
+  "Cristiano Ronaldo": "كريستيانو رونالدو",
+  "Daichi Kamada": "دايتشي كامادا",
+  "Dan Burn": "دان بورن",
+  "Dani Carvajal": "داني كارفاخال",
+  "Dani Ceballos": "داني سيبايوس",
+  "Dani Olmo": "داني أولمو",
+  "Daniel Batz": "دانيال باتز",
+  "Daniel Heuer Fernandes": "دانيال هويير فيرنانديز",
+  "Daniele Padelli": "دانييلي باديلي",
+  "Daniele Rugani": "دانييلي روغاني",
+  "Danilo Cataldi": "دانيلو كاتالدي",
+  "Danny Welbeck": "داني ويلبيك",
+  "Danny da Costa": "داني دا كوستا",
+  "David Alaba": "دافيد ألابا",
+  "David Button": "ديفيد بوتون",
+  "David Raya": "دافيد رايا",
+  "David Simukonda": "ديفيد سيموكوندا",
+  "David Soria": "دافيد سوريا",
+  "David de Gea": "دافيد دي خيا",
+  "Davide Zappacosta": "دافيدي زاباكوستا",
+  "Dayot Upamecano": "دايوت أوباميكانو",
+  "Dean Huijsen": "دين هاوسن",
+  "Declan Rice": "ديكلان رايس",
+  "Dejan Meleg": "ديان ميليج",
+  "Denis Suárez": "دينيس سواريز",
+  "Denis Zakaria": "دينيس زكريا",
+  "Denzel Dumfries": "دنزل دومفريس",
+  "Derek Cornelius": "ديريك كورنيليوس",
+  "Diego Llorente": "دييغو يورينتي",
+  "Diego Moreira": "دييغو موريرا",
+  "Diego Rico": "دييغو ريكو",
+  "Dillon Phillips": "ديلون فيليبس",
+  "Dimitri Foulquier": "ديميتري فولكييه",
+  "Diogo Dalot": "ديوغو دالوت",
+  "Diogo Jota": "ديوغو جوتا",
+  "Djed Spence": "جد سبينس",
+  "Djené": "دجينيه",
+  "Djibril Sow": "جبريل سوو",
+  "Domenico Berardi": "دومينيكو بيراردي",
+  "Dominic Calvert-Lewin": "دومينيك كالفيرت ليوين",
+  "Dominic Solanke": "دومينيك سولانكي",
+  "Dominik Kohr": "دومينيك كوهر",
+  "Dominik Livakovic": "دومينيك ليفاكوفيتش",
+  "Dominik Livaković": "دومينيك ليفاكوفيتش",
+  "Dominik Szoboszlai": "دومينيك سوبوسلاي",
+  "Douglas Luiz": "دوجلاس لويز سواريس",
+  "Dro Fernández": "درو فرنانديز",
+  "Duje Caleta-Car": "دويي تشاليتا تسار",
+  "Dusan Vlahovic": "دوشان فلاهوفيتش",
+  "Duván Zapata": "دوفان زاباتا",
+  "Désiré Doué": "ديزيري دوي",
+  "Eberechi Eze": "إيبيريتشي إيزي",
+  "Edin Dzeko": "إدين دجيكو",
+  "Edoardo Goldaniga": "إدواردو غولدانيجا",
+  "Edon Zhegrova": "إيدون زيغروفا",
+  "Eduardo Camavinga": "إدواردو كامافينغا",
+  "Einar Galilea": "إينار غاليليا",
+  "El Hany Soliman": "الهاني سليمان",
+  "El Mahdy Soliman": "مهدي سليمان",
+  "El Sayed Osama": "السيد أسامة",
+  "El Sayed Salem": "السيد سالم",
+  "Elliot Anderson": "إليوت أندرسون",
+  "Ellyes Skhiri": "إلياس الصخيري",
+  "Elyes Jelassi": "إلياس الجلاصي",
+  "Emad El Sayed": "عماد السيد",
+  "Emad Mayhoub": "عماد ميهوب",
+  "Emam Ashour": "إمام عاشور",
+  "Emil Audero": "إيميل أوديرو",
+  "Emiliano Buendía": "إميليانو بوينديا",
+  "Emiliano Martínez": "إيميليانو مارتينيز",
+  "Emre Can": "إمري تشان",
+  "Endrick": "إندريك",
+  "Enes Ünal": "أنس أونال",
+  "Enzo Fernández": "إينزو فرنانديز",
+  "Ephron Mason-Clark": "إيفرون ماسون-كلارك",
+  "Eray Cömert": "إراي كومارت",
+  "Eric Dier": "إيريك داير",
+  "Eric Traoré": "إيريك تراوري",
+  "Erling Haaland": "إيرلينغ هالاند",
+  "Essam Tharwat": "عصام ثروت",
+  "Ethan Ampadu": "إيثان أمباديو",
+  "Ethan Nwaneri": "إيثان نوانيري",
+  "Ethan Pinnock": "إيثان بينوك",
+  "Evan Ndicka": "إيفان نديكا",
+  "Ewerton Paixao Da Silva": "إيفرتون دا سيلفا",
+  "Exequiel Palacios": "إكسيكييل بالاسيوس",
+  "Eyad El Askalany": "إياد العسقلاني",
+  "Ezequiel Ponce": "إيزيكيل بونسه",
+  "Ezri Konsa": "إزري كونسا",
+  "Fabian Bredlow": "فابيان بريدلوو",
+  "Fabian Schär": "فابيان شير",
+  "Fabián Ruiz": "فابيان رويز",
+  "Fady Farid": "فادي فريد",
+  "Fady Nagah": "فادي نجاح",
+  "Fagrie Lakay": "فاجري لاكاي",
+  "Fakhreddine Ben Youssef": "فخر الدين بن يوسف",
+  "Fares Hatem": "فارس حاتم",
+  "Farid Shawky": "فريد شوقي",
+  "Fathy Gamal": "فتحي جمال",
+  "Federico Bernardeschi": "فيديريكو بيرنارديسكي",
+  "Federico Chiesa": "فيديريكو كييزا",
+  "Federico Dimarco": "فيديريكو ديماركو",
+  "Federico Gatti": "فيديريكو غاتي",
+  "Federico Serra": "فيديريكو سيرا",
+  "Federico Valverde": "فيديريكو فالفيردي",
+  "Felix Agu": "فيليكس أغو",
+  "Felix Uduokhai": "فيليكس أودوخاي",
+  "Ferdi Kadioglu": "فيردي كادويغلو",
+  "Ferland Mendy": "فيرلاند ميندي",
+  "Fermín López": "فيرمين لوبيز",
+  "Ferran Torres": "فيران توريس",
+  "Fikayo Tomori": "فيكايو توموري",
+  "Filip Ugrinic": "فيليب أوغرينيتش",
+  "Finn Porath": "فين بورات",
+  "Fiston Mayele": "فيستون كالالا مايلي",
+  "Florian Grillitsch": "فلوريان جريليتش",
+  "Florian Lejeune": "فلوريان لوجون",
+  "Florian Neuhaus": "فلوريان نويهاوس",
+  "Florian Sotoca": "فلورون سوطوكا",
+  "Florian Thauvin": "فلوران توفان",
+  "Florian Wirtz": "فلوريان فيرتز",
+  "Francisco Conceição": "فرانسيسكو كونسيساو",
+  "Franck Boli": "فرانك بولي",
+  "Franck Honorat": "فرانك هونورات",
+  "Franck Kessié": "فرانك كيسي",
+  "Frank Lehmann": "فرانك ليمان",
+  "Fraser Forster": "فريزر فورستر",
+  "Freddie Woodman": "فريدري ودمان",
+  "Frederik Ronnow": "فريدريك رونو",
+  "Frenkie de Jong": "فرينكي دي يونغ",
+  "Fábio Cardoso": "فابيو كاردوسو",
+  "Gabriel Jesus": "غابرييل جيسوس",
+  "Gabriel Magalhães": "غابرييل ماغالهايس",
+  "Gabriel Martinelli": "غابرييل مارتينيلي",
+  "Gabriel Suazo": "غابريال سوازو",
+  "Geoffrey Kondogbia": "جيفري كوندوغبيا",
+  "Gerard Moreno": "جيرارد مورينو",
+  "Germán Parreño": "خيرمان بارينيو",
+  "Gerónimo Rulli": "جيرونيمو رولي",
+  "Ghanam Mohamed": "غنام محمد",
+  "Gianluca Scamacca": "جيانلوكا سكاماكا",
+  "Gianluigi Donnarumma": "جانلويجي دوناروما",
+  "Giorgi Mamardashvili": "جيورجي مامارداشفيلي",
+  "Giovani Lo Celso": "جيوفاني لو سيلسو",
+  "Giovanni Di Lorenzo": "جيوفاني دي لورينزو",
+  "Giovanni Leoni": "جيوفاني ليوني",
+  "Giovanni Simeone": "جيوفاني سيميوني",
+  "Gonçalo Guedes": "غونسالو غيديس",
+  "Gonçalo Ramos": "غونسالو راموس",
+  "Gorka Guruzeta": "غوركا غوروزيتا",
+  "Granit Xhaka": "غرانيت تشاكا",
+  "Greisha": "محمد جريشة",
+  "Grischa Prömel": "غريشا بروميل",
+  "Guglielmo Vicario": "غولييلمو فيكاريو",
+  "Guido Rodríguez": "غيدو رودريغيز",
+  "Habib Diallo": "حبيب ديالو",
+  "Hadji Barry": "حاجي باري",
+  "Hady Reyad": "هادي رياض",
+  "Hafiz Ibrahim": "حافظ إبراهيم",
+  "Haissem Hassan": "هيثم حسن",
+  "Haitham Hassan": "هيثم حسن",
+  "Haji Wright": "حاجي رايت",
+  "Hakan Çalhanoglu": "خاقان جال خان أوغلي",
+  "Hakan Çalhanoğlu": "خاقان جال خان أوغلي",
+  "Hakim Ziyech": "حكيم زياش",
+  "Hamari Traoré": "هماري تراوري",
+  "Hamdi Fathy": "حمدي فتحي",
+  "Hamdi Marcelo": "حمدي المتولي مارسيلو",
+  "Hamdy Alaa": "حمدي علاء",
+  "Hamdy Fathy": "حمدي فتحي",
+  "Hamed Abdallah": "حامد عبد الله",
+  "Hamed El Gabry": "حامد خالد الجابري",
+  "Hamed Mohamed Mahmoud Hamdan": "حامد حمدان",
+  "Hamza Abdelkarim": "حمزة عبد الكريم",
+  "Hamza Abdelkerim": "حمزة عبد الكريم",
+  "Hamza Alaa": "حمزة علاء",
+  "Haris Belkebla": "هاريس بلقبلة",
+  "Harry Amass": "هاري أماس",
+  "Harry Kane": "هاري كين",
+  "Harry Maguire": "هاري ماغواير",
+  "Harry Winks": "هاري وينكس",
+  "Harvey Elliott": "هارفي إليوت",
+  "Hasan Tarek": "حسن طارق",
+  "Hassan Ali": "حسن علي",
+  "Hassan El Shazly": "حسن الشاذلي",
+  "Hassane Kamara": "حسن كامارا",
+  "Hatem Sukar": "حاتم محمد سكر",
+  "Hazem Abosena": "حازم أبو سنة",
+  "Hazem Gamal": "حازم جمال",
+  "Hazem Temsah": "حازم تمساح",
+  "Hema Mohamed": "إبراهيم محمد",
+  "Henrikh Mkhitaryan": "هنريخ مخيتاريان",
+  "Hesham Adel": "هشام عادل",
+  "Hesham Salah": "هشام صلاح",
+  "Himid Mao": "حميد ماو",
+  "Hossam Abdelmaguid": "حسام عبد المجيد",
+  "Hossam Abdelmeguid": "حسام عبد المجيد",
+  "Hossam Arafat": "حسام عرفات",
+  "Hossam Ashraf": "حسام أشرف",
+  "Hossam Awad": "حسام عوض الله",
+  "Hossam Ghanem": "حسام غانم",
+  "Hossam Greisha": "حسام جريشة",
+  "Hossam Hassan": "حسام حسن",
+  "Houssem Eddine Souissi": "حسام الدين السويسي",
+  "Hugo Duro": "هوغو دورو",
+  "Hugo Ekitike": "هيغو إيكيتيكي",
+  "Hussein El Sayed": "حسين السيد",
+  "Hussein El Shahat": "حسين الشحات",
+  "Hwang Hee-Chan": "هوانغ هي تشان",
+  "Héctor Bellerín": "هكتور بيليرين",
+  "Iago Aspas": "ياغو أسباس",
+  "Ian Maatsen": "إيان ماتسين",
+  "Ibrahim Adel": "إبراهيم عادل",
+  "Ibrahim El Bahnasi": "إبراهيم البهنسي",
+  "Ibrahim El Sayed": "إبراهيم السيد",
+  "Ibrahim Hassan": "إبراهيم حسن",
+  "Ibrahim Salah": "إبراهيم صلاح",
+  "Ibrahim Samy": "إبراهيم سامي",
+  "Ibrahima Konaté": "إبراهيما كوناتي",
+  "Ibrahima Koné": "إبراهيما كونيه",
+  "Idrissa Gueye": "إدريسا غي",
+  "Idrissa Touré": "إدريسا توريه",
+  "Igor Paixão": "إيغور غويليرمي باربوسا دا بايكساو",
+  "Igor Thiago": "إيغور تياغو",
+  "Igor Zubeldia": "إيغور زوبيلديا",
+  "Iker Losada": "ايكر لوسادا",
+  "Ilaix Moriba": "إيلاش موريبا",
+  "Iliman Ndiaye": "إليمان ندياي",
+  "Illan Meslier": "إيلان ميلييه",
+  "Illia Zabarnyi": "إيليا زابارني",
+  "Isac Lidberg": "إيزاك ليدبرغ",
+  "Isak Jansson": "أوتو جانسون",
+  "Isco": "إيسكو",
+  "Isi Palazón": "إيسي بالاثون",
+  "Islam Abdallah": "إسلام عبد الله",
+  "Islam Abdellah": "إسلام عبد اللاه",
+  "Islam Abou Salima": "إسلام أبو سليمة",
+  "Islam Adel": "إسلام عادل",
+  "Islam Gaber": "إسلام جابر",
+  "Islam Halima": "إسلام حليمة",
+  "Islam Issa": "إسلام عيسى",
+  "Islam Mohareb": "إسلام محارب",
+  "Islam Reisha": "اسلام ريشا",
+  "Islam Roshdi": "إسلام رشدي",
+  "Islam Tarek": "إسلام طارق",
+  "Ismael Boura": "إسماعيل بن بورا",
+  "Ismael Saibari": "إسماعيل صيباري",
+  "Ismail Ashraf": "إسماعيل أشرف",
+  "Ismaïl Ouro-Agoro": "إسماعيل أورو أجورو",
+  "Ismaïla Sarr": "إسماعيلا سار",
+  "Ivan Provedel": "إيفان بروفيديل",
+  "Iván Balliu": "إيفان باليو",
+  "Iván Villar": "إيفان فيلار",
+  "Iñigo Ruiz de Galarreta": "إينيغو رويز دي غالاريتا",
+  "Jack Butland": "جاك بوتلاند",
+  "Jack Grealish": "جاك غريليش",
+  "Jacob Murphy": "جاكوب ميرفي",
+  "Jake Bidwell": "جاك بيدويل",
+  "Jamal Musiala": "جمال موسيالا",
+  "James Tarkowski": "جيمس تاركوفسكي",
+  "Jan Oblak": "يان أوبلاك",
+  "Janik Haberer": "يانيك هابيرر",
+  "Janis Blaswich": "يانيس بلاسفيتش",
+  "Jannik Huth": "يانك هوت",
+  "Javi Galán": "خافي غالان",
+  "Jean Butez": "جان بوتيز",
+  "Jean-Philippe Mateta": "جون فيليب ماتيتا",
+  "Jean-Victor Makengo": "جين فكتور ماكينغو",
+  "Jeff Chabot": "جيف شابوت",
+  "Jefferson Lerma": "جيفرسون اندريس ليرما",
+  "Jeffrey Gouweleeuw": "جيفري خاوليو",
+  "Jens Grahl": "ينس غرال",
+  "Jens Odgaard": "ينز أودجارد",
+  "Jeremie Frimpong": "جيريمي فريمبونغ",
+  "Jeremy Toljan": "جيريمي توليان",
+  "Jesper Karlström": "يسبر كرلستروم",
+  "Jesse Bisiwu": "جيسي بيسيوو",
+  "Jhon Lucumí": "جون لوكومي",
+  "Joan Garcia": "جوان غارسيا",
+  "Joe Gomez": "جو غوميز",
+  "Joe Rodon": "جو رودون",
+  "Joe Scally": "جو سكالي",
+  "Joe Willock": "جوزيف ويلوك",
+  "Joel Monteiro": "جويل مونتيرو",
+  "Joelinton": "جويلينتون",
+  "Johan Mojica": "يوهان موخيكا",
+  "John Ebuka": "جون أوكويي إيبوكا",
+  "John McGinn": "جون مكغين",
+  "John Okoye Ebuka": "جون أوكويي إيبوكا",
+  "John Stones": "جون ستونز",
+  "Jonas Hofmann": "يوناس هوفمان",
+  "Jonas Urbig": "يوناس أوربيغ",
+  "Jonathan Gradit": "جوناثان غراديت",
+  "Jonathan Ikoné": "جوناثان أيكونيه",
+  "Jonathan Ngwem": "جوناثان نغويم",
+  "Jonathan Tah": "يوناتان تاه",
+  "Jordan Henderson": "جوردان هندرسون",
+  "Jordan Lefort": "جوردن ليفورت",
+  "Jordan Pickford": "جوردان بيكفورد",
+  "Josep Martínez": "جوسيب مارتينيز",
+  "Joseph Ochaya": "جوزيف أوشايا",
+  "Josh Eccles": "جوش إيكلس",
+  "Joshua Kimmich": "يوزوا كيميش",
+  "Joshua Zirkzee": "جوشوا زيركزي",
+  "Josip Juranovic": "جوزيب يورانوفيتش",
+  "Josip Stanišić": "جوسيب ستانيشيتش",
+  "José Gayà": "خوسيه غايا",
+  "José María Giménez": "خوسيه خيمينيز",
+  "João Cancelo": "جواو كانسيلو",
+  "João Neves": "جواو نيفيز",
+  "Joško Gvardiol": "يوشكو غفارديول",
+  "Juan Jesus": "خوان جيسوس",
+  "Juan Musso": "خوان موسو",
+  "Juani": "خوان خوسيه كاستيلو",
+  "Jude Bellingham": "جود بيلينغهام",
+  "Jules Koundé": "جول كوندي",
+  "Julian Alvarez": "خوليان ألفاريز",
+  "Julian Ryerson": "جوليان رايرسون",
+  "Julián Araujo": "جوليان أراوخو",
+  "Julián Álvarez": "خوليان ألفاريز",
+  "Junior Ajayi": "جونيور أجاي",
+  "Junior Firpo": "جونيور فيربو",
+  "Jurgen Ekkelenkamp": "يورغن إيكيلينكامب",
+  "Jurriën Timber": "جوراين تيمبير",
+  "Justin Bijlow": "جوستين بيلو",
+  "Justin Kluivert": "جاستن كلويفرت",
+  "Justin de Haas": "جاستن دي هاس",
+  "Jérémie Boga": "جيريمي بوجا",
+  "Jérémy Doku": "جيريمي دوكو",
+  "Jérémy Jacquet": "جيريمي جاكيه",
+  "Jørgen Strand Larsen": "يورغن ستراند لارسن",
+  "Kai Havertz": "كاي هافيرتس",
+  "Kalvin Phillips": "كالفين فيليبس",
+  "Kamal Aboul-Fetouh": "كمال أبو الفتوح",
+  "Kamel Kaboria": "كامل كابوريا",
+  "Kamil Grabara": "كاميل غرابارا",
+  "Karim Adeyemi": "كريم أديمي",
+  "Karim Bambo": "كريم بامبو",
+  "Karim Benzema": "كريم بنزيما",
+  "Karim El Debes": "كريم الدبيس",
+  "Karim El Deeb": "كريم الديب",
+  "Karim El Eraki": "كريم العراقي",
+  "Karim Emad": "كريم عماد",
+  "Karim Fouad": "كريم فؤاد",
+  "Karim Hafez": "كريم حافظ",
+  "Karim Nedved": "كريم نيدفيد",
+  "Karim Tarek": "كريم طارق",
+  "Karim Walid": "كريم نيدفيد",
+  "Karl Darlow": "كارل دارلو",
+  "Keita Baldé": "كيتا بالدي دياو",
+  "Kenan Karaman": "كنان قره مان",
+  "Kenan Yıldız": "كنان يلدز",
+  "Kenneth Semakula": "كينيث سيماكولا",
+  "Kenny Lala": "كيني لالا",
+  "Kenny Tete": "كيني تيتي",
+  "Kepa Arrizabalaga": "كيبا أريزابالاغا",
+  "Kerim Alajbegović": "كريم ألايبغوفيتش",
+  "Kevin Akpoguma": "كيفين أكبوغوما",
+  "Kevin De Bruyne": "كيفن دي بروين",
+  "Kevin Diks": "كيفين ديكس",
+  "Kevin Stöger": "كيفن شتوغر",
+  "Kevin Trapp": "كيفن تراب",
+  "Khaled Abdelaal": "خالد عبد العال",
+  "Khaled Abdelfattah": "خالد عبد الفتاح",
+  "Khaled Aboziada": "خالد أبو زيادة",
+  "Khaled Al-Nabris": "خالد النبريص",
+  "Khaled El Ghandour": "خالد متولي الغندور",
+  "Khaled Kamar": "خالد قمر",
+  "Khaled Mosaad": "خالد مسعد",
+  "Khaled Reda": "خالد رضا",
+  "Khaled Sobhi": "خالد صبحي",
+  "Khaled Stouhi": "خالد سطوحي",
+  "Khaled Waleed": "خالد وليد",
+  "Kheireddine Toual": "خير الدين طوال",
+  "Khvicha Kvaratskhelia": "خفيتشا كفاراتسخيليا",
+  "Khéphren Thuram": "كيفرين تورام",
+  "Kiko Femenía": "كيكو فيمينيا",
+  "Kingsley Ehizibue": "كينغسلي إهيزيبو",
+  "Klaus Gjasula": "كلاوس غجاسولا",
+  "Kobbie Mainoo": "كوبي ماينو",
+  "Koki Machida": "كوكي ماتشيدا",
+  "Koni De Winter": "كوني دي وينتر",
+  "Konrad Laimer": "كونراد لايمر",
+  "Kostas Tsimikas": "كوستاس تسيميكاس",
+  "Kou Itakura": "كو إيتاكورا",
+  "Kristoffer Ajer": "كريستوفر ايير",
+  "Kylian Mbappe": "كيليان مبابي",
+  "Kylian Mbappé": "كيليان مبابي",
+  "Lamine Yamal": "لامين جمال",
+  "Lassana Coulibaly": "لاسانا كوليبالي",
+  "Laurent Abergel": "لوران أبيرجيل",
+  "Lautaro Martinez": "لاوتارو مارتينيز",
+  "Lautaro Martínez": "لاوتارو مارتينيز",
+  "Leandro Cabrera": "لياندرو كابريرا",
+  "Lee Jae-Sung": "لي جاي سونغ",
+  "Lennart Karl": "لينارت كارل",
+  "Leny Yoro": "ليني يورو",
+  "Leo Østigard": "ليو أوستيغارد",
+  "Leon Goretzka": "ليون غوريتسكا",
+  "Leonardo Spinazzola": "ليوناردو سبيناتسولا",
+  "Leopold Zingerle": "ليوبولد زينغرل",
+  "Lewie Coyle": "ليوي كويل",
+  "Lewis Dunk": "لويس دانك",
+  "Lewis Ferguson": "لويس فيرغسون",
+  "Linton Maina": "لينتون ماينا",
+  "Lionel Messi": "ليونيل ميسي",
+  "Lisandro Martínez": "ليساندرو مارتينيز",
+  "Lloyd Kelly": "لويد كيلي",
+  "Lorenzo De Silvestri": "لورينزو دي سلفستري",
+  "Lorenzo Pellegrini": "لورينزو بيليغريني",
+  "Loris Karius": "لوريس كاريوس",
+  "Louay Wael": "لؤي وائل",
+  "Loïs Openda": "لويس أوبيندا",
+  "Luca Pfeiffer": "لوكا فايفر",
+  "Luca Ranieri": "لوكا رانييري",
+  "Luca Waldschmidt": "لوكا فالدشميت",
+  "Lucas Beraldo": "لوكاس بيرالدو",
+  "Lucas Boyé": "لوكاس بويه",
+  "Lucas Chevalier": "لوكاس شوفالييه",
+  "Lucas Da Cunha": "لوكاس دا كونا",
+  "Lucas Digne": "لوكا دين",
+  "Lucas Hernandez": "لوكاس هيرنانديز",
+  "Lucas Hernández": "لوكاس هيرنانديز",
+  "Lucas Höler": "لوكاس هولير",
+  "Lucas Torró": "لوكاس تورو",
+  "Lucas Tousart": "لوكا توزار",
+  "Lucas Vázquez": "لوكاس فاسكيز",
+  "Luis Hinestroza": "لويس هينستروزا",
+  "Luka Modric": "لوكا مودريتش",
+  "Luka Modrić": "لوكا مودريتش",
+  "Lukas Hradecky": "لوكاس راديكي",
+  "Lukas Klostermann": "لوكاس كلوسترمان",
+  "Lukas Kübler": "لوكاس كوبلر",
+  "Lukasz Skorupski": "لوكاس سكوربسكي",
+  "Luke Chambers": "لوك تشمبرز",
+  "Luke Shaw": "لوك شاو",
+  "Maata Magassa": "مُعط ماجاسا",
+  "Mabululu": "مابولولو",
+  "Maged Hany": "ماجد هاني",
+  "Maghnes Akliouche": "ماغنيس أكليوش",
+  "Mahdi Camara": "مهدي كمارا",
+  "Mahdy Soliman": "مهدي سليمان",
+  "Mahmoud Abdel Aati": "محمود عبد العاطي",
+  "Mahmoud Abdel Aziz": "محمود عبد العزيز",
+  "Mahmoud Abdelaziz": "محمود عبد العزيز",
+  "Mahmoud Abou El Saoud": "محمود أبو السعود",
+  "Mahmoud Adel": "محمود عادل",
+  "Mahmoud Al Sayed": "محمود السيد",
+  "Mahmoud Alaa": "محمود علاء",
+  "Mahmoud Bentayg": "محمود بنتايك",
+  "Mahmoud Diasty": "محمود دياسطي",
+  "Mahmoud El Badry": "محمود البدري",
+  "Mahmoud El Shenawy": "محمود الشناوي",
+  "Mahmoud El Zanfaly": "محمود الزنفلي",
+  "Mahmoud El-Wensh": "محمود حمدي الونش",
+  "Mahmoud Emad": "محمود عماد",
+  "Mahmoud Gad": "محمود جاد",
+  "Mahmoud Gehad": "محمد حمد",
+  "Mahmoud Genish": "محمود جنش",
+  "Mahmoud Hamada": "محمود حمادة",
+  "Mahmoud Hamdy": "محمود حمدي",
+  "Mahmoud Hassouna": "محمود حسونة",
+  "Mahmoud Hersha": "محمد حرشة",
+  "Mahmoud Kaoud": "محمود قاعود",
+  "Mahmoud Mamdouh": "محمود ممدوح",
+  "Mahmoud Marei": "محمود مرعي",
+  "Mahmoud Okal": "محمود عوكل",
+  "Mahmoud Ouka": "محمود اوكا",
+  "Mahmoud Rizk": "محمود رزق",
+  "Mahmoud Saber": "محمود صابر",
+  "Mahmoud Salah": "محمود صلاح",
+  "Mahmoud Shabana": "محمود شبانة",
+  "Mahmoud Shedid Kenawi": "محمود شديد قناوي",
+  "Mahmoud Tobah": "محمود توبة",
+  "Mahmoud Wadi": "محمود وادي",
+  "Mahmoud Wahid": "محمود وحيد",
+  "Mahmoud Zalaka": "محمود عبد الحفيظ زلاكة",
+  "Malek Baayou": "مالك بعيو",
+  "Mama Baldé": "ماما بالدي",
+  "Mamadou Bah": "سولاهانا مامادو باه",
+  "Mamadou Niass": "مامادو نديوكو نياس",
+  "Manu Koné": "كواديو كونيه",
+  "Manuel Akanji": "مانويل أكانجي",
+  "Manuel Lazzari": "مانويل لاتزاري",
+  "Manuel Locatelli": "مانويل لوكاتيلي",
+  "Manuel Neuer": "مانويل نوير",
+  "Marash Kumbulla": "ماراش كومبولا",
+  "Marawan Attia": "مروان عطية",
+  "Marc Bartra": "مارك بارترا",
+  "Marc Bernal": "مارك بيرنال",
+  "Marc Cucurella": "مارك كوكورييا",
+  "Marc Guéhi": "مارك غيهي",
+  "Marc Roca": "مارك روكا",
+  "Marc-Oliver Kempf": "مارك-اوليفييه كيمب",
+  "Marcel Sabitzer": "مارسيل زابيتسر",
+  "Marcell Washington": "ريان برتراند",
+  "Marco Bizot": "ماركو بيزوت",
+  "Marco Sportiello": "ماركو سبورتيلو",
+  "Marcos González": "ماركوس غونزاليس",
+  "Marcus Bettinelli": "ماركوس بتينلي",
+  "Marcus Rashford": "ماركوس راشفورد",
+  "Marcus Thuram": "ماركوس تورام",
+  "Mariano Díaz": "ماريانو دياز",
+  "Mario Gila": "ماريو غيلا",
+  "Mario Götze": "ماريو غوتزه",
+  "Mario Pasalic": "ماريو بازاليتش",
+  "Marius Wolf": "ماريوس وولف",
+  "Marko Dmitrovic": "ماركو دميتروفيتش",
+  "Markus Schubert": "ماركوس شوبيرت",
+  "Marouane Sahraoui": "مروان الصحراوي",
+  "Marquinhos": "ماركينيوس",
+  "Marten de Roon": "مارتن دي رون",
+  "Martin Dúbravka": "مارتن دوبرافكا",
+  "Martin Odegaard": "مارتين أوديغارد",
+  "Martin Terrier": "مارتن تيريير",
+  "Martin Ødegaard": "مارتين أوديغارد",
+  "Martín Zubimendi": "مارتن زوبيميندي",
+  "Marvin Friedrich": "مارفن فريدريتش",
+  "Marwan Attia": "مروان عطية",
+  "Marwan Dawoud": "مروان داوود",
+  "Marwan Hamdy": "مروان حمدي",
+  "Marwan Mohsen": "مروان محسن",
+  "Marwane Hajij": "مروان حجيج",
+  "Mason Mount": "ماسون ماونت",
+  "Mateo Kovacic": "ماتيو كوفاتشيتش",
+  "Mateo Kovačić": "ماتيو كوفاتشيتش",
+  "Matheus Cunha": "ماتيوس كونيا",
+  "Matheus Nunes": "ماتيوس نونيز",
+  "Mathew Ryan": "ماثيو رايان",
+  "Mathias Jensen": "ماثياس ينسن",
+  "Mathieu Gorgelin": "ماثيو غورغلين",
+  "Matt Crooks": "مات كروكس",
+  "Matt Grimes": "مات غرايمز",
+  "Matt Targett": "مات تارجيت",
+  "Matteo Darmian": "ماتيو دارميان",
+  "Matteo Gabbia": "ماتيو غابيا",
+  "Matteo Pisseri": "ماتيو بيسيري",
+  "Matteo Politano": "ماتيو بوليتانو",
+  "Matthias Ginter": "ماتياس غينتر",
+  "Matthijs de Ligt": "ماتيس دي ليخت",
+  "Matvey Safonov": "ماتفي سافونوف",
+  "Matz Sels": "ماتز سيلس",
+  "Matías Dituro": "ماتياس ديتورو",
+  "Mauro Vigorito": "ماورو فيجوريتو",
+  "Mawuli Wayo": "ماولي وايو",
+  "Maximilian Eggestein": "مكسيمليانو أيغيستين",
+  "Maximilian Mittelstädt": "مكسيمليان ميتلشتيت",
+  "Maximilian Wöber": "مكسيمليان ووبر",
+  "Mazen Osama": "مازن اسامة",
+  "Mbwana Samatta": "مبوانا ساماتا",
+  "Mees Kaandorp": "ميس كاندورب",
+  "Michael Gregoritsch": "ميشائيل غريغوريتش",
+  "Michael Olise": "مايكل أوليسه",
+  "Michael Zetterer": "ميكائيل زيترر",
+  "Michaël Cuisance": "ميكائيل كويزانس",
+  "Michel Aebischer": "مايكل أيبشير",
+  "Michele Di Gregorio": "ميكيلي دي غريغوريو",
+  "Mido Gaber": "ميدو جابر",
+  "Mido Mostafa": "ميدو مصطفى",
+  "Miguel Loureiro": "ميغيل لوريرو",
+  "Mika Godts": "ميكا غوتس",
+  "Mike Maignan": "مايك مينيان",
+  "Mikel Merino": "ميكل ميرينو",
+  "Mikel Oyarzabal": "ميكيل أويارزابال",
+  "Milad Termanini": "ميلاد ترمانيني",
+  "Milos Kerkez": "ميلوس كيركيز",
+  "Mitchell Weiser": "ميتشل فايزر",
+  "Moamen Mahmoud": "مؤمن محمود",
+  "Moamen Sherif": "مؤمن شريف",
+  "Moaz El Henawy": "معاذ الحناوي",
+  "Moaz Ibrahim": "معاذ إبراهيم",
+  "Mody Shalata": "مودي شلاطة",
+  "Mohab Samy": "مهاب سامي",
+  "Mohamed Abdallah": "محمد عبد الله مازدا",
+  "Mohamed Abdallah El Hadad": "محمد عبدالله",
+  "Mohamed Abdel Fatah": "محمد عبد الفتاح",
+  "Mohamed Abdel Moneim": "محمد عبد المنعم",
+  "Mohamed Abdel Monsef": "محمد عبد المنصف",
+  "Mohamed Abdel Razek": "محمد بازوكا",
+  "Mohamed Abdelaati": "محمد عبد العاطي",
+  "Mohamed Abdelmoneim": "محمد عبد المنعم",
+  "Mohamed Abdelmonem": "محمد عبد المنعم",
+  "Mohamed Abdelrahim": "محمد عبد الرحيم",
+  "Mohamed Abou Gabal": "محمد أبو جبل",
+  "Mohamed Alaa": "محمد علاء",
+  "Mohamed Ali Ben Hammouda": "محمد علي بن حمودة",
+  "Mohamed Ali Okasha": "محمد علي عكاشة",
+  "Mohamed Antar": "محمد عنتر",
+  "Mohamed Ashraf": "محمد أشرف بكري",
+  "Mohamed Awad": "محمد عواد",
+  "Mohamed Awad (Egyptian footballer)": "محمد عواد",
+  "Mohamed Bassam": "محمد بسام",
+  "Mohamed Chibi": "محمد الشيبي",
+  "Mohamed Diab": "محمد دياب",
+  "Mohamed Dodo": "محمد دودو",
+  "Mohamed Eid": "محمد عيد",
+  "Mohamed El Gabbas": "محمد الجباس",
+  "Mohamed El Kout": "محمد القط",
+  "Mohamed El Maghrabi": "محمد مغربي",
+  "Mohamed El Sayed": "محمد السيد",
+  "Mohamed El Shenawy": "محمد الشناوي",
+  "Mohamed El-Shenawy": "محمد الشناوي",
+  "Mohamed Elneny": "محمد النني",
+  "Mohamed Elshenawy": "محمد الشناوي",
+  "Mohamed Ezz": "محمد عز",
+  "Mohamed Fakhri": "محمد فخري",
+  "Mohamed Farag": "محمد فرج",
+  "Mohamed Farouk": "محمد فاروق",
+  "Mohamed Fathallah": "محمد فتح الله كماتشو",
+  "Mohamed Fathy": "محمد فتحي",
+  "Mohamed Gamal": "محمد جمال",
+  "Mohamed Hamdi": "محمد حمدي زكي",
+  "Mohamed Hamdy": "محمد حمدي",
+  "Mohamed Hamdy Zaky": "محمد حمدي زكي",
+  "Mohamed Hany": "محمد هاني",
+  "Mohamed Hashem": "محمد هاشم",
+  "Mohamed Helal": "محمد هلال",
+  "Mohamed Hesha": "محمد هشه",
+  "Mohamed Hussein": "محمد حسين",
+  "Mohamed Ibrahim": "محمد إبراهيم",
+  "Mohamed Ismail": "محمد إسماعيل",
+  "Mohamed Khalifa": "محمد خليفة",
+  "Mohamed Magdy": "محمد مجدي",
+  "Mohamed Makhlouf": "محمد مخلوف",
+  "Mohamed Mosaad": "محمد مسعد",
+  "Mohamed Naguib": "محمد نجيب",
+  "Mohamed Nasef": "محمد ناصف",
+  "Mohamed Nasr": "محمد نصر",
+  "Mohamed Raafat": "محمد رأفت",
+  "Mohamed Rabia": "محمد ربيعة",
+  "Mohamed Ragab": "محمد رجب",
+  "Mohamed Reda": "محمد رضا",
+  "Mohamed Rizk": "محمد رزق",
+  "Mohamed Sabry": "محمد صبري",
+  "Mohamed Sadek": "محمد صادق",
+  "Mohamed Salah": "محمد صلاح",
+  "Mohamed Salem": "محمد سالم",
+  "Mohamed Samir": "محمد سمير",
+  "Mohamed Seha": "محمد سيحا",
+  "Mohamed Shaaban": "محمد شعبان",
+  "Mohamed Shehata": "محمد شحاتة",
+  "Mohamed Sherif": "محمد شريف",
+  "Mohamed Shokry": "محمد شكري",
+  "Mohamed Sobhy": "محمد صبحي",
+  "Mohamed Tarek": "محمد طارق",
+  "Mohamed Tony": "محمد توني",
+  "Mohamed Yasser": "محمد ياسر",
+  "Mohamed Zaalouk": "محمد زعلوك",
+  "Mohammed El-Gabbas": "دودو الجباس",
+  "Mohammed Kudus": "محمد قدوس",
+  "Mohammed Mazzika": "محمد مزيكا",
+  "Mohammed Saleh": "محمد صالح",
+  "Mohanad Lasheen": "مهند لاشين",
+  "Mohanad Lashin": "مهند لاشين",
+  "Moi Gómez": "موي غوميز",
+  "Moise Kean": "مويس كين",
+  "Momen Awad": "مؤمن عوض",
+  "Momen Mahdy": "مؤمن مهدي",
+  "Momen Rady": "مؤمن راضي",
+  "Monsef Bakrar": "منصف بقرار",
+  "Morgan Gibbs-White": "مورغان جيبس وايت",
+  "Morgan Sanson": "مورغن ساسون",
+  "Moro Salifu": "مورو ساليفو",
+  "Moses Simon": "موسيس سيمون",
+  "Mostafa Abou El Khier": "مصطفى أبو الخير",
+  "Mostafa Ashraf": "مصطفي أشرف صبحي",
+  "Mostafa El Aash": "مصطفى العش",
+  "Mostafa El Badry": "مصطفى البدري",
+  "Mostafa El Khawaga": "مصطفى الخواجة",
+  "Mostafa El Zenary": "مصطفى الزناري",
+  "Mostafa Fathi": "مصطفى فتحي",
+  "Mostafa Gamal": "مصطفى جمال",
+  "Mostafa Hamada": "مصطفى حماده",
+  "Mostafa Ibrahim": "مصطفى إبراهيم",
+  "Mostafa Kalosha": "مصطفى كالوشا",
+  "Mostafa Mahmoud": "مصطفى محمود",
+  "Mostafa Makhlouf": "مصطفى مخلوف",
+  "Mostafa Moawad": "مصطفى معوض",
+  "Mostafa Mohamed": "مصطفى محمد",
+  "Mostafa Saad": "مصطفى سعد ميسي",
+  "Mostafa Sadafa": "مصطفى صدفة",
+  "Mostafa Shalaby": "مصطفى شلبي",
+  "Mostafa Shobeir": "مصطفى شوبير",
+  "Mostafa Shoubir": "مصطفى شوبير",
+  "Mostafa Soltan": "مصطفى سلطان",
+  "Mostafa Zico": "مصطفى زيكو",
+  "Mostafa Ziko": "مصطفى زيكو",
+  "Mouctar Diakhaby": "مختار دياكابي",
+  "Mounder Temine": "منذر طمين",
+  "Mousa Al-Tamari": "موسى التعمري",
+  "Moussa Diaby": "موسى ديابي",
+  "Moussa Diawara": "موسى دياوارا",
+  "Moussa Mohamed": "موسى محمد",
+  "Moussa Niakhaté": "موسى نياخات",
+  "Moustafa Zeidan": "مصطفى زيدان",
+  "Musab Al-Battat": "مصعب البطاط",
+  "Myles Lewis-Skelly": "مايلز لويس سكيلي",
+  "Mërgim Vojvoda": "ميرغيم فويفودا",
+  "Nabil Bentaleb": "نبيل بن طالب",
+  "Nabil Donga": "نبيل عماد",
+  "Nabil Emad": "نبيل عماد",
+  "Nabil Emad Donga": "نبيل عماد",
+  "Nadhir Benbouali": "نذير بن بوعلي",
+  "Nadiem Amiri": "نديم أميري",
+  "Nahuel Molina": "ناهويل مولينا",
+  "Nasser Maher": "ناصر ماهر",
+  "Nasser Mansi": "ناصر منسي",
+  "Neal Maupay": "نيال موباي",
+  "Nejc Gradišar": "نيتس غراديشار",
+  "Nemanja Gudelj": "نيمانيا غوديلي",
+  "Nemanja Matic": "نيمانيا ماتيتش",
+  "Neymar": "نيمار",
+  "Nick Woltemade": "نيك فولتماده",
+  "Niclas Füllkrug": "نيكلاس فولكروغ",
+  "Nico Elvedi": "نيكو إلفيدي",
+  "Nico O'Reilly": "نيكو أوريلي",
+  "Nico Williams": "نيكو وليمز",
+  "Nicolas Pépé": "نيكولاس بيبي",
+  "Nicolo Barella": "نيكولو باريلا",
+  "Nicolás Tagliafico": "نيكولاس تاغليافيكو",
+  "Nicolò Barella": "نيكولو باريلا",
+  "Nikita Contini": "نيكيتا بارانوفسكي كونتيني",
+  "Niklas Lomb": "نيكلاس لومب",
+  "Niklas Schmidt": "نيكلاس شميدت",
+  "Niklas Stark": "نيكلاس شتارك",
+  "Niko Kovac": "نيكو كوفاتش",
+  "Nikola Katic": "نيكولا كاتيك",
+  "Nikola Moro": "نيكولا مورو",
+  "Nikola Vlasic": "نيكولا فلاشيتش",
+  "Nikolas Nartey": "نيكولاس نارتي",
+  "Noa Lang": "نوا لانج",
+  "Noni Madueke": "نوني مادويكي",
+  "Nordi Mukiele": "نوردي موكيلي",
+  "Nour Alaa": "نور علاء",
+  "Nour El Sayed": "نور السيد",
+  "Noussair Mazraoui": "نصير مزراوي",
+  "Oday Dabbagh": "عدي الدباغ",
+  "Odeh Fakhoury": "عودة الفاخوري",
+  "Odisseas Vlachodimos": "أوديسياس فلاكوديموس",
+  "Odsonne Édouard": "أودسون إدوارد",
+  "Ola Aina": "أولا أينا",
+  "Oliver Baumann": "أوليفر باومان",
+  "Oliver Burke": "أوليفر بيرك",
+  "Oliver McBurnie": "أولي ماكبيرني",
+  "Olivier Boscagli": "أوليفر بوسكاجلي",
+  "Olivier Giroud": "أوليفييه جيرو",
+  "Omar Abdulaziz": "عمر عبد العزيز",
+  "Omar Adly": "عمر عدلي",
+  "Omar El Saaiy": "عمر الساعي",
+  "Omar El Said": "عمر السعيد",
+  "Omar Faraj": "عمر فرج",
+  "Omar Fayed": "عمر فايد",
+  "Omar Gaber": "عمر جابر",
+  "Omar Kamal": "عمر كمال عبد الواحد",
+  "Omar Khedr": "عمر خضر",
+  "Omar Marmoush": "عمر مرموش",
+  "Omar Moawad": "عمر سيد معوض",
+  "Omar Radwan": "عمر رضوان",
+  "Omar Reda": "عمر رضا",
+  "Omar Salah": "عمر صلاح",
+  "Omari Hutchinson": "أوماري هاتشينسون",
+  "Orel Mangala": "أوريل مانجالا",
+  "Osama Faisal": "أسامة فيصل",
+  "Osama Galal": "أسامة جلال",
+  "Oumar Solet": "عمر سوليت",
+  "Ousmane Dembele": "عثمان ديمبيلي",
+  "Ousmane Dembélé": "عثمان ديمبيلي",
+  "Pablo Fornals": "بابلو فورنالس",
+  "Pablo Ibáñez": "بابلو إيبانيز",
+  "Pablo Maffeo": "بابلو مافيو",
+  "Paddy McNair": "بادي ماكنير",
+  "Pape Matar Sarr": "باب ماتار سار",
+  "Pascal Gross": "باسكال غروس",
+  "Patrick Dorgu": "باتريك دورغو",
+  "Patrik Schick": "باتريك شيك",
+  "Patson Daka": "باتسون داكا",
+  "Pau Cubarsí": "باو كوبارسي",
+  "Paul Nardi": "باول ناردي",
+  "Paulin Voavy": "بولان فوافي",
+  "Paulo Dybala": "باولو ديبالا",
+  "Pedri": "بيدري",
+  "Pedro Bigas": "بيدرو بيغاس",
+  "Pere Milla": "بيري ميا",
+  "Pervis Estupiñán": "بيرفس إستوبينان",
+  "Petar Sučić": "بيتر سوتشيتش",
+  "Peter Gwargis": "بيتر كوركيس",
+  "Phil Foden": "فيل فودين",
+  "Philipp Lienhart": "فيليب لينهارت",
+  "Phillipp Mwene": "فيليب موين",
+  "Piero Hincapié": "بييرو هينكابي",
+  "Pierre Kalulu": "بيير كالولو",
+  "Pierre-Emerick Aubameyang": "بيير إيميريك أوباميانغ",
+  "Pierre-Emile Højbjerg": "بيير-إيميل هويبيرغ",
+  "Pietro Terracciano": "بيترو تيراكيانو",
+  "Piotr Zielinski": "بيوتر زيلينسكي",
+  "Piotr Zieliński": "بيوتر زيلينسكي",
+  "Przemyslaw Frankowski": "برزيميسلاف فرانكوفسكي",
+  "Péter Gulácsi": "بيتر غولاتشي",
+  "Quentin Ndjantou": "كوانتين ندجانتو",
+  "Rafaat Khalil": "رأفت خليل",
+  "Rafael Leao": "رفائيل لياو",
+  "Raffaele Di Gennaro": "رافاييل دي جينارو",
+  "Rafik Kabou": "رفيق كابوا",
+  "Ragab Nabil": "رجب نبيل",
+  "Ramadan Mostafa": "رمضان مصطفى",
+  "Ramadan Sobhi": "رمضان صبحي",
+  "Ramy Bensebaini": "رامي بن سبعيني",
+  "Ramy Najjarine": "رامي نجارين",
+  "Ramy Rabia": "رامي ربيعة",
+  "Ramzy Khaled": "رمزي خالد",
+  "Randal Kolo Muani": "راندال كولو مواني",
+  "Rani Khedira": "راني خضيرة",
+  "Raphinha": "رافينيا",
+  "Rashad El Metwaly": "رشاد المتولي",
+  "Rasheed Ahmed": "رشيد أحمد",
+  "Rayan Aït-Nouri": "ريان آيت نوري",
+  "Rayan Cherki": "ريان شرقي",
+  "Razack Cissé": "رزاق سيسيه",
+  "Raúl de Tomás": "راؤول دي توماس",
+  "Reda El Sayed": "رضا السيد",
+  "Reda El-Weshi": "رضا الويشي",
+  "Reda Salah": "رضا صلاح",
+  "Reda Slim": "رضا سليم",
+  "Renaud Ripart": "رونو ريبارت",
+  "Riccardo Calafiori": "ريكاردو كالافيوري",
+  "Richarlison": "ريتشارليسون",
+  "Rico Henry": "ريكو هنري",
+  "Rico Lewis": "ريكو لويس",
+  "Ridgeciano Haps": "ريدجسيانو هابس",
+  "Rio Ngumoha": "ريو نجوموها",
+  "Ritsu Doan": "ريتسو دوان",
+  "Riyad Mahrez": "رياض محرز",
+  "Robert Lewandowski": "روبرت ليفاندوفسكي",
+  "Robert Skov": "روبير سكوف",
+  "Roberto Gagliardini": "روبيرتو جاليارديني",
+  "Robin Gosens": "روبن غوسينس",
+  "Robin Koch": "روبن كوخ",
+  "Robin Zentner": "روبين زينتير",
+  "Rodri": "رودري",
+  "Rodrigo Bentancur": "رودريغو بنتانكور",
+  "Rodrygo": "رودريغو",
+  "Rolando Mandragora": "رولاندو ماندراغورا",
+  "Romain Del Castillo": "رومان ديل كاستيو",
+  "Romelu Lukaku": "روميلو لوكاكو",
+  "Ron-Robert Zieler": "رون روبرت تسيلر",
+  "Ronald Araújo": "رونالد أراوخو",
+  "Roony Bardghji": "روني بردغجي",
+  "Ross Barkley": "روس باركلي",
+  "Ruben Aguilar": "روبين أغويلار",
+  "Ruben Loftus-Cheek": "روبن لوفتوس-تشيك",
+  "Rudolf Mensah": "رودولف مينساه",
+  "Ryan Christie": "ريان كريستي",
+  "Ryan Gravenberch": "ريان خرافنبيرخ",
+  "Ryan Sessegnon": "ريان سيسيغنون",
+  "Ryan Yates": "ريان ييتس",
+  "Rémy Descamps": "ريمي ديسكامب",
+  "Rúben Dias": "روبن دياز",
+  "Saad Samir": "سعد سمير",
+  "Saber El Shimi": "صابر الشيمي",
+  "Sabri Raheel": "صبري رحيل",
+  "Sacha Boey": "ساشا بوي",
+  "Sadio Mane": "ساديو ماني",
+  "Salah Bouchama": "صلاح بوشامة",
+  "Salah Mohsen": "صلاح محسن",
+  "Sam Beukema": "سام بوكيما",
+  "Sameh Ibrahim": "سامح إبراهيم",
+  "Samir Mohamed": "سمير محمد",
+  "Samuel Chukwueze": "صامويل تشوكويزي",
+  "Samuel Yohou": "صامويل يوهو",
+  "Sander Berge": "ساندير بيرج",
+  "Sandi Lovric": "ساندي لوفريتش",
+  "Sandro Tonali": "ساندرو تونالي",
+  "Santi Comesaña": "سانتي كوميسانا",
+  "Sasa Lukic": "ساسا لوكيتش",
+  "Sayed Sobhy": "سيد صبحي",
+  "Saïdou Simporé": "سعيدو سيمبوري",
+  "Saúl Coco": "ساول كوكو",
+  "Scott McTominay": "سكوت ماكتوميني",
+  "Sead Kolasinac": "سياد كولاشيناتس",
+  "Sean Longstaff": "شون لونغستاف",
+  "Sebastian Klaas": "سيباستيان كلاس",
+  "Seif Gaafar": "سيف جعفر",
+  "Seif Oufa": "سيف أوفا",
+  "Seif Teka": "سيف تقا",
+  "Seifeddine Jaziri": "سيف الدين الجزيري",
+  "Semi Ajayi": "سيمي أجاي",
+  "Senne Lammens": "سيني لامنس",
+  "Senny Mayulu": "سيني مايولو",
+  "Serge Gnabry": "سيرج غنابري",
+  "Sergi Canós": "سيرجي كانوس",
+  "Sergio Canales": "سيرخيو كاناليس",
+  "Serhou Guirassy": "سيرهو جيراسي",
+  "Shady Maher": "شادي ماهر",
+  "Sharkia": "محمد أحمد شرقية",
+  "Sheraldo Becker": "شيرالدو بيكر",
+  "Sherif Ashraf": "شريف أشرف",
+  "Sherif Dabo": "شريف دابو",
+  "Sherif Ekramy": "شريف إكرامي",
+  "Shimelis Bekele": "شيمليس بيكيلي",
+  "Silvan Widmer": "سيلفان فيدمر",
+  "Sobhi Soliman": "صبحي سليمان",
+  "Sofyan Amrabat": "سفيان أمرابط",
+  "Son Heung-min": "سون هيونغ مين",
+  "Soufiane Benjdida": "سفيان بنجديدة",
+  "Stanislav Lobotka": "ستانيسلاف لوبوتكا",
+  "Stefan Bell": "شتيفان بيل",
+  "Stefan Posch": "شتيفان بوش",
+  "Stefano Sabelli": "ستيفانو سابيلي",
+  "Steffen Tigges": "ستيفان تيغس",
+  "Stephan El Shaarawy": "ستيفان الشعراوي",
+  "Steve Mounié": "ستيف موني",
+  "Stole Dimitrievski": "ستول ديميتريفسكي",
+  "Strahinja Pavlović": "ستراهينيا بافلوفيتش",
+  "Sven Ulreich": "زفن أولرايش",
+  "Sverre Nypan": "سفير نيبان",
+  "Taher Mohamed": "طاهر محمد طاهر",
+  "Taiwo Awoniyi": "تايوو أيونيي",
+  "Takefusa Kubo": "تاكيفوسا كوبو",
+  "Takehiro Tomiyasu": "تاكيهيرو تومياسو",
+  "Takumi Minamino": "تاكومي مينامينو",
+  "Tammy Abraham": "تامي أبراهام",
+  "Tarek Alaa": "طارق علاء",
+  "Tarek Mohamed": "طارق محمد",
+  "Tarek Taha": "طارق طه",
+  "Tawfik Mohamed": "توفيق محمد",
+  "Teun Koopmeiners": "تيون كووبميينيرز",
+  "Thiago Pitarch": "تياغو بيتارش",
+  "Thibaut Courtois": "تيبو كورتوا",
+  "Thomas Lemar": "توماس ليمار",
+  "Thomas Meunier": "توماس مونييه",
+  "Thorgan Hazard": "تورغان هازارد",
+  "Tim Boss": "تيم بوس",
+  "Tim Kleindienst": "تيم كلايندينست",
+  "Timothy Castagne": "تيموثي كاستان",
+  "Timothy Chandler": "تيموثي تشاندلر",
+  "Timothy Weah": "تيموثي ويا",
+  "Tobias Sippel": "توبياس سيبل",
+  "Tom Bischof": "توم بيشوف",
+  "Tom Cairney": "توم كايرني",
+  "Tom Heaton": "توم هيتون",
+  "Toma Basic": "توما باشيتش",
+  "Toni Martínez": "توني مارتينيز",
+  "Tosin Adarabioyo": "توسين أدارابيويو",
+  "Trent Alexander-Arnold": "ترنت ألكسندر-أرنولد",
+  "Trey Nyoni": "تري نيوني",
+  "Trezeguet": "محمود حسن تريزيجيه",
+  "Tyler Adams": "تايلر آدمز",
+  "Tyler Fletcher": "تايلر فلتشر",
+  "Tyrone Mings": "تايرون مينغز",
+  "Ulisses Garcia": "أوليسيس غارسيا",
+  "Umar Sadiq": "عمر صادق",
+  "Unai López": "أوناي لوبيز",
+  "Valentin Rongier": "فالنتين رونجيه",
+  "Valentin Rosier": "فالنتين روزر",
+  "Vanja Milinkovic-Savic": "فانيا ميلينكوفيتش-سافيتش",
+  "Vasilios Bouzas": "فاسيليوس بوزاس",
+  "Victor Lindelöf": "فكتور ليندلوف",
+  "Victor Osimhen": "فكتور أوسيمين",
+  "Viktor Gyökeres": "فكتور غيوكيريس",
+  "Vincent Marchetti": "فنسنت ماركيتي",
+  "Vincent Sasso": "فانسنت ساسو",
+  "Vincenzo Grifo": "فينتشينزو غريفو",
+  "Vinicius Junior": "فينيسيوس جونيور",
+  "Vinícius Júnior": "فينيسيوس جونيور",
+  "Virgil van Dijk": "فيرجيل فان دايك",
+  "Vitinha": "فيتينيا",
+  "Vitor Reis": "فيتور ريس",
+  "Vladimír Coufal": "فلاديمير سوفال",
+  "Vítězslav Jaroš": "فيتيزسلاف ياروش",
+  "Wajdi Nabhan": "وجدي نبهان",
+  "Waldemar Anton": "والديمار أنتون",
+  "Walid El Karti": "وليد الكرتي",
+  "Warren Zaïre-Emery": "وارن زائير إيمري",
+  "Wataru Endo": "واتارو إندو",
+  "Wessam Abou Ali": "وسام أبو علي",
+  "Weston McKennie": "وستون مكيني",
+  "Wilfried Teukeu": "ويلفرد تيكو",
+  "Will Hughes": "ويل هيوز",
+  "Willi Orbán": "فيلي أوربان",
+  "William Saliba": "وليم صليبا",
+  "Willian Pacho": "ويليان باتشو",
+  "Wladimiro Falcone": "فلاديميرو فالكوني",
+  "Wojciech Szczesny": "فويتشيك شتشيسني",
+  "Wojciech Szczęsny": "فويتشيك شتشيسني",
+  "Xavi Espart": "تشافي إسبارت",
+  "Yan Diomande": "يان ديوماندي",
+  "Yangel Herrera": "يانخيل هيريرا",
+  "Yann Bisseck": "يان أوريل بيسيك",
+  "Yasser Ibrahim": "ياسر إبراهيم",
+  "Yassin Marei": "ياسين مرعي",
+  "Yehia Mostafa": "يحيى مصطفى",
+  "Yehia Zakaria": "يحيى زكريا",
+  "Yehvann Diouf": "يهفان ضيوف",
+  "Yerry Mina": "ياري مينا",
+  "Yoane Wissa": "يوان ويسا",
+  "Youri Tielemans": "يوري تيليمانس",
+  "Youssef En-Nesyri": "يوسف النصيري",
+  "Youssef Ibrahim Mesho": "يوسف ميشو",
+  "Youssef Ibrahim Obama": "يوسف إبراهيم أوباما",
+  "Youssef Maleh": "يوسف مالح",
+  "Youssef Osama": "يوسف أسامة نبيه",
+  "Youssef Wael": "يوسف وائل",
+  "Yukhym Konoplia": "يوخيم كونوبليا",
+  "Yukinari Sugawara": "يوكيناري سوغاوارا",
+  "Yunus Musah": "يونس موسى",
+  "Yuri Berchiche": "يوري برشيش",
+  "Yussuf Poulsen": "يوسف بولسن",
+  "Yvon Mvogo": "إيفون مفوغو",
+  "Zacharie Boucher": "زاتشاري بوشير",
+  "Zaghloul El Zoughbi": "زغلول الزغبي",
+  "Zakaria Aboukhlal": "زكرياء أبوخلال",
+  "Zeki Çelik": "زكي شيليك",
+  "Ziad Askar": "زياد عسكر",
+  "Ziad Farag": "زياد فرج",
+  "Ziad Haytham": "زياد هيثم",
+  "Ziad Kamal": "زياد كمال",
+  "Ziad Tarek": "زياد طارق",
+  "Zian Flemming": "زيان فليمينغ",
+  "Zizo": "زيزو",
+  "Álex Berenguer": "ألكس بيرنجوير",
+  "Álex Pastor": "ألكس باستور",
+  "Álex Remiro": "ألكس ريميرو",
+  "Álvaro Carreras": "ألفارو كاريراس",
+  "Álvaro Odriozola": "ألفارو أودريوزولا",
+  "Éder Militão": "إيدر ميليتاو",
+  "Óscar Mingueza": "أوسكار مينجويزا",
+  "Óscar Valentín": "أوسكار فالنتين",
+  "Ørjan Nyland": "أوريان نيلاند"
+ },
+ "teams": {
+  "أبو قير للأسمدة": [],
+  "الأهلي": [
+   {
+    "name_en": "Mohamed El Shenawy",
+    "name_ar": "محمد الشناوي"
+   },
+   {
+    "name_en": "Yassin Marei",
+    "name_ar": "ياسين مرعي"
+   },
+   {
+    "name_en": "Achraf Dari",
+    "name_ar": "أشرف داري"
+   },
+   {
+    "name_en": "Ahmed Eid",
+    "name_ar": "أحمد عيد"
+   },
+   {
+    "name_en": "Hady Reyad",
+    "name_ar": "هادي رياض"
+   },
+   {
+    "name_en": "Yasser Ibrahim",
+    "name_ar": "ياسر إبراهيم"
+   },
+   {
+    "name_en": "Taher Mohamed",
+    "name_ar": "طاهر محمد طاهر"
+   },
+   {
+    "name_en": "Ahmed Reda Hashem",
+    "name_ar": "أحمد رضا"
+   },
+   {
+    "name_en": "Soufiane Benjdida",
+    "name_ar": "سفيان بنجديدة"
+   },
+   {
+    "name_en": "Monsef Bakrar",
+    "name_ar": "منصف بقرار"
+   },
+   {
+    "name_en": "Karim El Debes",
+    "name_ar": "كريم الدبيس"
+   },
+   {
+    "name_en": "Akram Tawfik",
+    "name_ar": "أكرم توفيق"
+   },
+   {
+    "name_en": "Marwan Attia",
+    "name_ar": "مروان عطية"
+   },
+   {
+    "name_en": "Hussein El Shahat",
+    "name_ar": "حسين الشحات"
+   },
+   {
+    "name_en": "Omar El Saaiy",
+    "name_ar": "عمر الساعي"
+   },
+   {
+    "name_en": "Achraf Bencharki",
+    "name_ar": "أشرف بن شرقي"
+   },
+   {
+    "name_en": "Mohamed Magdy",
+    "name_ar": "محمد مجدي أفشة"
+   },
+   {
+    "name_en": "Ali Mahmoud",
+    "name_ar": "علي محمود"
+   },
+   {
+    "name_en": "Emam Ashour",
+    "name_ar": "إمام عاشور"
+   },
+   {
+    "name_en": "Tawfik Mohamed",
+    "name_ar": "توفيق محمد"
+   },
+   {
+    "name_en": "Zizo",
+    "name_ar": "زيزو"
+   },
+   {
+    "name_en": "Amr El Gazar",
+    "name_ar": "عمرو الجزار"
+   },
+   {
+    "name_en": "Aqtay Abdallah",
+    "name_ar": "أقطاي عبد الله"
+   },
+   {
+    "name_en": "Karim Fouad",
+    "name_ar": "كريم فؤاد"
+   },
+   {
+    "name_en": "Reda Slim",
+    "name_ar": "رضا سليم"
+   },
+   {
+    "name_en": "Mohamed Hany",
+    "name_ar": "محمد هاني"
+   },
+   {
+    "name_en": "Mostafa Shobeir",
+    "name_ar": "مصطفى شوبير"
+   },
+   {
+    "name_en": "Hamza Alaa",
+    "name_ar": "حمزة علاء"
+   },
+   {
+    "name_en": "Ahmed Nabil Koka",
+    "name_ar": "أحمد نبيل كوكا"
+   },
+   {
+    "name_en": "Omar Moawad",
+    "name_ar": "عمر سيد معوض"
+   },
+   {
+    "name_en": "Mohamed Raafat",
+    "name_ar": "محمد رأفت"
+   },
+   {
+    "name_en": "Ahmed Khaled",
+    "name_ar": "كباكا"
+   },
+   {
+    "name_en": "Mohamed Abdallah El Hadad",
+    "name_ar": "محمد عبدالله"
+   },
+   {
+    "name_en": "Mahmoud Salah",
+    "name_ar": "محمود صلاح"
+   },
+   {
+    "name_en": "Nejc Gradišar",
+    "name_ar": "نيتس غراديشار"
+   },
+   {
+    "name_en": "Mohamed Sherif",
+    "name_ar": "محمد شريف"
+   },
+   {
+    "name_en": "Ahmed Abdin",
+    "name_ar": "أحمد عابدين"
+   },
+   {
+    "name_en": "Mohamed Seha",
+    "name_ar": "محمد سيحا"
+   }
+  ],
+  "الاتحاد السكندري": [
+   {
+    "name_en": "El Mahdy Soliman",
+    "name_ar": "مهدي سليمان"
+   },
+   {
+    "name_en": "Ibrahim Hassan",
+    "name_ar": "إبراهيم حسن"
+   },
+   {
+    "name_en": "Abdallah Nasib",
+    "name_ar": "عبد الله نصيب"
+   },
+   {
+    "name_en": "Mahmoud Alaa",
+    "name_ar": "محمود علاء"
+   },
+   {
+    "name_en": "Mohammed Saleh",
+    "name_ar": "محمد صالح"
+   },
+   {
+    "name_en": "Sabri Raheel",
+    "name_ar": "صبري رحيل"
+   },
+   {
+    "name_en": "Mabululu",
+    "name_ar": "مابولولو"
+   },
+   {
+    "name_en": "Khaled El Ghandour",
+    "name_ar": "خالد متولي الغندور"
+   },
+   {
+    "name_en": "Mahmoud Abdel Aziz",
+    "name_ar": "محمود عبد العزيز"
+   },
+   {
+    "name_en": "El Sayed Salem",
+    "name_ar": "السيد سالم"
+   },
+   {
+    "name_en": "Austin Amutu",
+    "name_ar": "أوستين أموتو"
+   },
+   {
+    "name_en": "Karim El Deeb",
+    "name_ar": "كريم الديب"
+   },
+   {
+    "name_en": "Moro Salifu",
+    "name_ar": "مورو ساليفو"
+   },
+   {
+    "name_en": "Marwan Attia",
+    "name_ar": "مروان عطية"
+   },
+   {
+    "name_en": "Khaled Sobhi",
+    "name_ar": "خالد صبحي"
+   },
+   {
+    "name_en": "Saïdou Simporé",
+    "name_ar": "سعيدو سيمبوري"
+   },
+   {
+    "name_en": "Ahmed Sayed Gharib",
+    "name_ar": "أحمد سيد غريب"
+   },
+   {
+    "name_en": "Sobhi Soliman",
+    "name_ar": "صبحي سليمان",
+    "no": "1"
+   },
+   {
+    "name_en": "Mostafa Ibrahim",
+    "name_ar": "مصطفى إبراهيم",
+    "no": "5"
+   },
+   {
+    "name_en": "Mido Mostafa",
+    "name_ar": "مصطفى ميدو",
+    "no": "7"
+   },
+   {
+    "name_en": "Mazen Osama",
+    "name_ar": "مازن اسامة",
+    "no": "20"
+   },
+   {
+    "name_en": "Moamen Sherif",
+    "name_ar": "مؤمن شريف",
+    "no": "12"
+   },
+   {
+    "name_en": "Nour Alaa",
+    "name_ar": "نور علاء",
+    "no": "22"
+   },
+   {
+    "name_en": "Mahmoud Emad",
+    "name_ar": "محمود عماد",
+    "no": "25"
+   },
+   {
+    "name_en": "Khaled Mosaad",
+    "name_ar": "خالد مسعد",
+    "no": "30"
+   },
+   {
+    "name_en": "Ali El Gabry",
+    "name_ar": "علي الجابري",
+    "no": "31"
+   },
+   {
+    "name_en": "Ahmed Atef",
+    "name_ar": "أحمد عاطف",
+    "no": "37"
+   },
+   {
+    "name_en": "Ahmed Eid",
+    "name_ar": "أحمد عيد",
+    "no": "77"
+   },
+   {
+    "name_en": "Islam Abdellah",
+    "name_ar": "إسلام عبد اللاه"
+   },
+   {
+    "name_en": "Mohamed Tony",
+    "name_ar": "محمد توني"
+   },
+   {
+    "name_en": "Anas Wael",
+    "name_ar": "أنس وائل"
+   },
+   {
+    "name_en": "Mohamed Fakhri",
+    "name_ar": "محمد فخري"
+   },
+   {
+    "name_en": "Ahmed El Arabi",
+    "name_ar": "أحمد العربي"
+   },
+   {
+    "name_en": "Ahmed El Sayed",
+    "name_ar": "أحمد السيد"
+   },
+   {
+    "name_en": "Momen Awad",
+    "name_ar": "مؤمن عوض"
+   },
+   {
+    "name_en": "Kenneth Semakula",
+    "name_ar": "كينيث سيماكولا"
+   },
+   {
+    "name_en": "Mostafa Moawad",
+    "name_ar": "مصطفى معوض"
+   }
+  ],
+  "المصري": [
+   {
+    "name_en": "Essam Tharwat",
+    "name_ar": "عصام ثروت"
+   },
+   {
+    "name_en": "Farid Shawky",
+    "name_ar": "فريد شوقي"
+   },
+   {
+    "name_en": "Karim El Eraki",
+    "name_ar": "كريم العراقي"
+   },
+   {
+    "name_en": "Elyes Jelassi",
+    "name_ar": "إلياس الجلاصي"
+   },
+   {
+    "name_en": "Hussein El Sayed",
+    "name_ar": "حسين السيد"
+   },
+   {
+    "name_en": "Islam Abou Salima",
+    "name_ar": "إسلام أبو سليمة"
+   },
+   {
+    "name_en": "Ziad Farag",
+    "name_ar": "زياد فرج"
+   },
+   {
+    "name_en": "Baher El Mohamady",
+    "name_ar": "باهر المحمدي"
+   },
+   {
+    "name_en": "Mohamed Shokry",
+    "name_ar": "محمد شكري"
+   },
+   {
+    "name_en": "Khaled Sobhi",
+    "name_ar": "خالد صبحي"
+   },
+   {
+    "name_en": "Mohamed Makhlouf",
+    "name_ar": "محمد مخلوف"
+   },
+   {
+    "name_en": "Hassan Ali",
+    "name_ar": "حسن علي"
+   },
+   {
+    "name_en": "Salah Mohsen",
+    "name_ar": "صلاح محسن"
+   },
+   {
+    "name_en": "Karim Bambo",
+    "name_ar": "كريم بامبو"
+   },
+   {
+    "name_en": "Mostafa Abou El Khier",
+    "name_ar": "مصطفى أبو الخير"
+   },
+   {
+    "name_en": "Amr El Saadawy",
+    "name_ar": "عمرو السعداوي"
+   },
+   {
+    "name_en": "Ahmed El Armouty",
+    "name_ar": "أحمد القرموطي"
+   },
+   {
+    "name_en": "Mahmoud Hamdy",
+    "name_ar": "محمود حمدي"
+   },
+   {
+    "name_en": "Ameed Sawafta",
+    "name_ar": "عميد صوافطة"
+   },
+   {
+    "name_en": "Kheireddine Toual",
+    "name_ar": "خير الدين طوال"
+   },
+   {
+    "name_en": "Moustafa Zeidan",
+    "name_ar": "مصطفى زيدان"
+   },
+   {
+    "name_en": "Mounder Temine",
+    "name_ar": "منذر طمين"
+   },
+   {
+    "name_en": "Mohamed Seha",
+    "name_ar": "محمد سيحا"
+   },
+   {
+    "name_en": "Mohamed Hashem",
+    "name_ar": "محمد هاشم"
+   },
+   {
+    "name_en": "Abderrahim Deghmoum",
+    "name_ar": "عبد الرحيم دغموم"
+   },
+   {
+    "name_en": "Mohamed Shehata",
+    "name_ar": "محمد شحاتة"
+   },
+   {
+    "name_en": "Mostafa El Aash",
+    "name_ar": "مصطفى العش"
+   },
+   {
+    "name_en": "Abdo Nader",
+    "name_ar": "عبد الوهاب نادر"
+   },
+   {
+    "name_en": "Ahmed Wahp",
+    "name_ar": "أحمد وهب"
+   }
+  ],
+  "المقاولون العرب": [
+   {
+    "name_en": "Mahmoud Abou El Saoud",
+    "name_ar": "محمود أبو السعود"
+   },
+   {
+    "name_en": "Louay Wael",
+    "name_ar": "لؤي وائل"
+   },
+   {
+    "name_en": "Mohamed Rizk",
+    "name_ar": "محمد رزق"
+   },
+   {
+    "name_en": "Fady Nagah",
+    "name_ar": "فادي نجاح"
+   },
+   {
+    "name_en": "Mohamed Salem",
+    "name_ar": "محمد سالم"
+   },
+   {
+    "name_en": "Ahmed Afifi",
+    "name_ar": "أحمد عفيفي"
+   },
+   {
+    "name_en": "Fady Farid",
+    "name_ar": "فادي فريد"
+   },
+   {
+    "name_en": "Mamadou Niass",
+    "name_ar": "مامادو نديوكو نياس"
+   },
+   {
+    "name_en": "Omar Fayed",
+    "name_ar": "عمر فايد"
+   }
+  ],
+  "بترول أسيوط": [
+   {
+    "name_en": "Ali Mahran",
+    "name_ar": "علي مهران",
+    "no": "4"
+   },
+   {
+    "name_en": "Mahmoud Alaa",
+    "name_ar": "محمود علاء أحمد",
+    "no": "5"
+   },
+   {
+    "name_en": "Ziad Tarek",
+    "name_ar": "زياد طارق",
+    "no": "12"
+   },
+   {
+    "name_en": "Ismail Ashraf",
+    "name_ar": "إسماعيل أشرف",
+    "no": "13"
+   },
+   {
+    "name_en": "Ahmed Arabi",
+    "name_ar": "أحمد عربي",
+    "no": "14"
+   },
+   {
+    "name_en": "Ahmed Khaled",
+    "name_ar": "أحمد خالد",
+    "no": "15"
+   },
+   {
+    "name_en": "Karim Emad",
+    "name_ar": "كريم عماد",
+    "no": "16"
+   },
+   {
+    "name_en": "Ahmed Hamzawi",
+    "name_ar": "أحمد حمزاوي",
+    "no": "17"
+   },
+   {
+    "name_en": "Abdo Keshkesh",
+    "name_ar": "عبد الرحمن عيسى كشكش",
+    "no": "18"
+   },
+   {
+    "name_en": "Ahmed Gamal",
+    "name_ar": "أحمد جمال",
+    "no": "23"
+   },
+   {
+    "name_en": "Abdelaziz Ahmed",
+    "name_ar": "عبد العزيز أحمد",
+    "no": "25"
+   },
+   {
+    "name_en": "Abdelrahman El Khamisi",
+    "name_ar": "عبد الرحمن الخميسي",
+    "no": "26"
+   },
+   {
+    "name_en": "Abdelrahman Medhat",
+    "name_ar": "عبدالرحمن مدحت",
+    "no": "30"
+   },
+   {
+    "name_en": "Alabi Salam",
+    "name_ar": "ألابي فلورين سلام",
+    "no": "31"
+   },
+   {
+    "name_en": "Khaled Abdelaal",
+    "name_ar": "خالد عبد العال",
+    "no": "34"
+   },
+   {
+    "name_en": "Mostafa Sadafa",
+    "name_ar": "مصطفى صدفة",
+    "no": "11"
+   },
+   {
+    "name_en": "Ahmed Shokry",
+    "name_ar": "أحمد شكري",
+    "no": "20"
+   },
+   {
+    "name_en": "Mahmoud Okal",
+    "name_ar": "محمود علي عوكل",
+    "no": "24"
+   },
+   {
+    "name_en": "Ahmed Magdy",
+    "name_ar": "أحمد مجدي"
+   },
+   {
+    "name_en": "Fathy Gamal",
+    "name_ar": "فتحي جمال"
+   },
+   {
+    "name_en": "Mohamed Hesha",
+    "name_ar": "محمد هشه"
+   },
+   {
+    "name_en": "Bakr Fawzi",
+    "name_ar": "أبو بكر فوزي"
+   }
+  ],
+  "سيراميكا كليوباترا": [
+   {
+    "name_en": "Mohamed Bassam",
+    "name_ar": "محمد بسام"
+   },
+   {
+    "name_en": "Mohamed Shokry",
+    "name_ar": "محمد شكري"
+   },
+   {
+    "name_en": "Mahmoud El Badry",
+    "name_ar": "محمود البدري"
+   },
+   {
+    "name_en": "Musab Al-Battat",
+    "name_ar": "مصعب البطاط"
+   },
+   {
+    "name_en": "Ahmed Yasser Rayyan",
+    "name_ar": "أحمد ياسر ريان"
+   },
+   {
+    "name_en": "Sherif Dabo",
+    "name_ar": "شريف دابو"
+   },
+   {
+    "name_en": "Mohamed Nasef",
+    "name_ar": "محمد ناصف"
+   },
+   {
+    "name_en": "Amer Mohamed",
+    "name_ar": "عامر عامر"
+   },
+   {
+    "name_en": "Ahmed Ramadan",
+    "name_ar": "أحمد رمضان"
+   },
+   {
+    "name_en": "John Okoye Ebuka",
+    "name_ar": "جون أوكويي إيبوكا"
+   },
+   {
+    "name_en": "Mohamed Ibrahim",
+    "name_ar": "محمد إبراهيم"
+   },
+   {
+    "name_en": "Mido Gaber",
+    "name_ar": "ميدو جابر"
+   },
+   {
+    "name_en": "Salah Mohsen",
+    "name_ar": "صلاح محسن"
+   },
+   {
+    "name_en": "Ahmed Hany",
+    "name_ar": "أحمد هاني"
+   },
+   {
+    "name_en": "Ragab Nabil",
+    "name_ar": "رجب نبيل"
+   },
+   {
+    "name_en": "Ahmed Belhadji",
+    "name_ar": "أحمد بلحاج"
+   },
+   {
+    "name_en": "Mohamed Tarek",
+    "name_ar": "محمد طارق"
+   },
+   {
+    "name_en": "Hema Mohamed",
+    "name_ar": "إبراهيم محمد"
+   },
+   {
+    "name_en": "Khaled Al-Nabris",
+    "name_ar": "خالد النبريص"
+   },
+   {
+    "name_en": "Hussein El Sayed",
+    "name_ar": "حسين السيد"
+   },
+   {
+    "name_en": "Amr Kalawa",
+    "name_ar": "عمرو قلاوة"
+   },
+   {
+    "name_en": "Mohamed El Maghrabi",
+    "name_ar": "محمد مغربي"
+   }
+  ],
+  "إنبي": [
+   {
+    "name_en": "Ali Fawzi",
+    "name_ar": "علي فوزي"
+   },
+   {
+    "name_en": "Ahmed Yousef",
+    "name_ar": "أحمد يوسف"
+   },
+   {
+    "name_en": "Hossam Arafat",
+    "name_ar": "حسام عرفات"
+   },
+   {
+    "name_en": "Dejan Meleg",
+    "name_ar": "ديان ميليج"
+   },
+   {
+    "name_en": "Shimelis Bekele",
+    "name_ar": "شيمليس بيكيلي"
+   },
+   {
+    "name_en": "Marwan Dawoud",
+    "name_ar": "مروان داود"
+   },
+   {
+    "name_en": "Eric Traoré",
+    "name_ar": "إيريك تراوري"
+   },
+   {
+    "name_en": "Ahmed Qasem",
+    "name_ar": "أحمد قاسم"
+   },
+   {
+    "name_en": "Ziad Kamal",
+    "name_ar": "زياد كمال"
+   },
+   {
+    "name_en": "Abdullah Adil",
+    "name_ar": "عبد الله عادل"
+   },
+   {
+    "name_en": "Mohamed Hamdy",
+    "name_ar": "محمد حمدي"
+   },
+   {
+    "name_en": "Abdelrahman Samir",
+    "name_ar": "عبد الرحمن سمير"
+   },
+   {
+    "name_en": "Ahmed Sabeha",
+    "name_ar": "أحمد صبيحة"
+   },
+   {
+    "name_en": "Hesham Adel",
+    "name_ar": "هشام عادل"
+   },
+   {
+    "name_en": "Emad Mayhoub",
+    "name_ar": "عماد ميهوب"
+   },
+   {
+    "name_en": "Reda El Sayed",
+    "name_ar": "رضا السيد"
+   },
+   {
+    "name_en": "Mohamed Samir",
+    "name_ar": "محمد سمير"
+   },
+   {
+    "name_en": "Hamed Abdallah",
+    "name_ar": "حامد عبد الله"
+   },
+   {
+    "name_en": "Ramadan Mostafa",
+    "name_ar": "رمضان مصطفى"
+   },
+   {
+    "name_en": "Hazem Temsah",
+    "name_ar": "حازم تمساح"
+   },
+   {
+    "name_en": "Hossam Ghanem",
+    "name_ar": "حسام غانم"
+   }
+  ],
+  "الجونة": [
+   {
+    "name_en": "Islam Tarek",
+    "name_ar": "إسلام طارق"
+   },
+   {
+    "name_en": "Amro Tarek",
+    "name_ar": "عمرو طارق"
+   },
+   {
+    "name_en": "Louay Wael",
+    "name_ar": "لؤي وائل"
+   },
+   {
+    "name_en": "Khaled Kamar",
+    "name_ar": "خالد قمر"
+   },
+   {
+    "name_en": "Islam Roshdi",
+    "name_ar": "إسلام رشدي"
+   },
+   {
+    "name_en": "Karim Tarek",
+    "name_ar": "كريم طارق"
+   },
+   {
+    "name_en": "Nour El Sayed",
+    "name_ar": "نور السيد"
+   },
+   {
+    "name_en": "Emad El Sayed",
+    "name_ar": "عماد السيد"
+   },
+   {
+    "name_en": "Amr Barakat",
+    "name_ar": "عمرو بركات"
+   },
+   {
+    "name_en": "Allan Kyambadde",
+    "name_ar": "ألان كيامبادي"
+   },
+   {
+    "name_en": "Shimelis Bekele",
+    "name_ar": "شيمليس بيكيلي"
+   },
+   {
+    "name_en": "Islam Mohareb",
+    "name_ar": "إسلام محارب"
+   },
+   {
+    "name_en": "Mohamed Naguib",
+    "name_ar": "محمد نجيب"
+   },
+   {
+    "name_en": "Saber El Shimi",
+    "name_ar": "صابر الشيمي",
+    "no": "5"
+   },
+   {
+    "name_en": "Reda Salah",
+    "name_ar": "رضا صلاح",
+    "no": "8"
+   },
+   {
+    "name_en": "Ahmed Zaki",
+    "name_ar": "أحمد زكي",
+    "no": "11"
+   },
+   {
+    "name_en": "Mahmoud Hassouna",
+    "name_ar": "محمود حسونة",
+    "no": "12"
+   },
+   {
+    "name_en": "Islam Reisha",
+    "name_ar": "اسلام ريشا",
+    "no": "16"
+   },
+   {
+    "name_en": "Ahmed Belia",
+    "name_ar": "أحمد بلية",
+    "no": "20"
+   },
+   {
+    "name_en": "Mohamed Reda",
+    "name_ar": "محمد رضا عطية",
+    "no": "22"
+   },
+   {
+    "name_en": "Ali El Zahdi",
+    "name_ar": "علي الزاهدي",
+    "no": "24"
+   },
+   {
+    "name_en": "Ziad Askar",
+    "name_ar": "زياد عسكر",
+    "no": "26"
+   },
+   {
+    "name_en": "David Simukonda",
+    "name_ar": "ديفيد سيموكوندا",
+    "no": "33"
+   },
+   {
+    "name_en": "Ahmed Gamal",
+    "name_ar": "أحمد جمال",
+    "no": "70"
+   },
+   {
+    "name_en": "Abdelgawad Taalab",
+    "name_ar": "عبدالجواد تعلب"
+   },
+   {
+    "name_en": "Marwan Mohsen",
+    "name_ar": "مروان محسن"
+   },
+   {
+    "name_en": "Belal El Sayed",
+    "name_ar": "بلال السيد"
+   },
+   {
+    "name_en": "AMarwan Essam",
+    "name_ar": "مروان عصام"
+   },
+   {
+    "name_en": "Wilfried Teukeu",
+    "name_ar": "ويلفرد تيكو"
+   },
+   {
+    "name_en": "Badreldin Walid",
+    "name_ar": "بدر الدين وليد"
+   }
+  ],
+  "القناة": [
+   {
+    "name_en": "Mostafa Mahmoud",
+    "name_ar": "مصطفى محمود",
+    "no": "1"
+   },
+   {
+    "name_en": "Ali Elfil",
+    "name_ar": "علي الفيل",
+    "no": "3"
+   },
+   {
+    "name_en": "Mahmoud Rizk",
+    "name_ar": "محمود رزق",
+    "no": "4"
+   },
+   {
+    "name_en": "Momen Rady",
+    "name_ar": "مؤمن راضي",
+    "no": "6"
+   },
+   {
+    "name_en": "Hossam Greisha",
+    "name_ar": "حسام جريشة",
+    "no": "7"
+   },
+   {
+    "name_en": "Hazem Abosena",
+    "name_ar": "حازم ابو سنة",
+    "no": "9"
+   },
+   {
+    "name_en": "Mody Shalata",
+    "name_ar": "مودي شلاطة",
+    "no": "10"
+   },
+   {
+    "name_en": "Mohab Samy",
+    "name_ar": "مهاب سامي",
+    "no": "15"
+   },
+   {
+    "name_en": "Mohamed Shaaban",
+    "name_ar": "محمد شعبان",
+    "no": "16"
+   },
+   {
+    "name_en": "Hafiz Ibrahim",
+    "name_ar": "حافظ إبراهيم",
+    "no": "20"
+   },
+   {
+    "name_en": "Islam Halima",
+    "name_ar": "إسلام حليمة",
+    "no": "21"
+   },
+   {
+    "name_en": "Mohamed Diab",
+    "name_ar": "محمد دياب",
+    "no": "24"
+   },
+   {
+    "name_en": "Ahmed Ali",
+    "name_ar": "احمد علي",
+    "no": "27"
+   },
+   {
+    "name_en": "Ibrahim Samy",
+    "name_ar": "إبراهيم سامي",
+    "no": "5"
+   },
+   {
+    "name_en": "Mahmoud Hersha",
+    "name_ar": "محمد حرشة",
+    "no": "8"
+   },
+   {
+    "name_en": "Mohamed Hamdi",
+    "name_ar": "محمد حمدي زكي",
+    "no": "11"
+   },
+   {
+    "name_en": "Rudolf Mensah",
+    "name_ar": "رودلف منساه",
+    "no": "17"
+   },
+   {
+    "name_en": "Mohamed Antar",
+    "name_ar": "محمد عنتر",
+    "no": "22"
+   },
+   {
+    "name_en": "Mostafa Hamada",
+    "name_ar": "مصطفي حمادة",
+    "no": "25"
+   },
+   {
+    "name_en": "Mohamed Sadek",
+    "name_ar": "محمد صادق",
+    "no": "33"
+   },
+   {
+    "name_en": "Mohamed Helal",
+    "name_ar": "محمد هلال",
+    "no": "66"
+   },
+   {
+    "name_en": "Momen Mahdy",
+    "name_ar": "مؤمن مهدي"
+   },
+   {
+    "name_en": "Mohamed El Kout",
+    "name_ar": "محمد القط"
+   },
+   {
+    "name_en": "Mawuli Wayo",
+    "name_ar": "ماولي وايو"
+   },
+   {
+    "name_en": "Ibrahim El Sayed",
+    "name_ar": "إبراهيم السيد"
+   },
+   {
+    "name_en": "Ahmed Castelo",
+    "name_ar": "أحمد كاستلو"
+   },
+   {
+    "name_en": "Hassan El Shazly",
+    "name_ar": "حسن الشاذلي"
+   }
+  ],
+  "غزل المحلة": [
+   {
+    "name_en": "Mohamed Fathallah",
+    "name_ar": "محمد فتح الله كماتشو"
+   },
+   {
+    "name_en": "Ibrahima Koné",
+    "name_ar": "إبراهيما كونيه"
+   },
+   {
+    "name_en": "Paulin Voavy",
+    "name_ar": "بولان فوافي"
+   },
+   {
+    "name_en": "Ibrahim Salah",
+    "name_ar": "إبراهيم صلاح"
+   },
+   {
+    "name_en": "Himid Mao",
+    "name_ar": "حميد ماو"
+   },
+   {
+    "name_en": "Mohamed Abdel Razek",
+    "name_ar": "محمد بازوكا"
+   },
+   {
+    "name_en": "Moaz El Henawy",
+    "name_ar": "معاذ الحناوي"
+   },
+   {
+    "name_en": "Mohamed Ashraf",
+    "name_ar": "محمد أشرف",
+    "no": "15"
+   },
+   {
+    "name_en": "Ahmed El Nafarawy",
+    "name_ar": "أحمد النفراوي"
+   },
+   {
+    "name_en": "Yehia Zakaria",
+    "name_ar": "يحيى زكريا"
+   },
+   {
+    "name_en": "Amer Mohamed",
+    "name_ar": "عامر محمد عامر"
+   }
+  ],
+  "مودرن سبورت": [
+   {
+    "name_en": "Basem Ali",
+    "name_ar": "باسم علي"
+   },
+   {
+    "name_en": "Hadji Barry",
+    "name_ar": "حاجي باري"
+   },
+   {
+    "name_en": "Mohamed Farouk",
+    "name_ar": "محمد فاروق"
+   },
+   {
+    "name_en": "Marwan Mohsen",
+    "name_ar": "مروان محسن"
+   },
+   {
+    "name_en": "Nasser Maher",
+    "name_ar": "ناصر ماهر"
+   },
+   {
+    "name_en": "Tarek Taha",
+    "name_ar": "طارق طه"
+   },
+   {
+    "name_en": "Abdallah Yaisien",
+    "name_ar": "عبد الله ياسين"
+   },
+   {
+    "name_en": "Jonathan Ngwem",
+    "name_ar": "جوناثان نغويم"
+   },
+   {
+    "name_en": "Mohanad Lasheen",
+    "name_ar": "مهند لاشين"
+   },
+   {
+    "name_en": "Aymen Sfaxi",
+    "name_ar": "أيمن الصفاقسي"
+   },
+   {
+    "name_en": "Mahmoud Genish",
+    "name_ar": "محمود جنش"
+   },
+   {
+    "name_en": "Karim Walid",
+    "name_ar": "كريم نيدفيد"
+   },
+   {
+    "name_en": "Omar El Said",
+    "name_ar": "عمر السعيد"
+   },
+   {
+    "name_en": "Mostafa El Badry",
+    "name_ar": "مصطفى البدري"
+   },
+   {
+    "name_en": "Saad Samir",
+    "name_ar": "سعد سمير"
+   },
+   {
+    "name_en": "Abdelkabir El Ouadi",
+    "name_ar": "عبد الكبير الوادي"
+   },
+   {
+    "name_en": "Mohamed Reda",
+    "name_ar": "محمد رضا بوبو"
+   },
+   {
+    "name_en": "Ghanam Mohamed",
+    "name_ar": "غنام محمد"
+   },
+   {
+    "name_en": "Ahmed Atef",
+    "name_ar": "أحمد عاطف"
+   },
+   {
+    "name_en": "Abdelrahman Rashdan",
+    "name_ar": "عبد الرحمن رشدان"
+   },
+   {
+    "name_en": "Mohamed Zaalouk",
+    "name_ar": "محمد زعلوك"
+   },
+   {
+    "name_en": "Ahmed Khaled",
+    "name_ar": "كباكا"
+   },
+   {
+    "name_en": "Sharkia",
+    "name_ar": "محمد أحمد شرقية",
+    "no": "3"
+   },
+   {
+    "name_en": "Khaled Reda",
+    "name_ar": "خالد رضا",
+    "no": "4"
+   },
+   {
+    "name_en": "Tarek Mohamed",
+    "name_ar": "طارق محمد",
+    "no": "5"
+   },
+   {
+    "name_en": "Mahmoud Mamdouh",
+    "name_ar": "محمود ممدوح",
+    "no": "9"
+   },
+   {
+    "name_en": "Ali Zazaa",
+    "name_ar": "علي زعزع",
+    "no": "22"
+   },
+   {
+    "name_en": "Hamdi Marcelo",
+    "name_ar": "حمدي المتولي مارسيلو",
+    "no": "33"
+   },
+   {
+    "name_en": "Arnold Eba",
+    "name_ar": "ارنولد ايبا",
+    "no": "38"
+   },
+   {
+    "name_en": "Kamel Kaboria",
+    "name_ar": "كامل كابوريا",
+    "no": "98"
+   },
+   {
+    "name_en": "Adham Nabil",
+    "name_ar": "أدهم نبيل",
+    "no": "66"
+   },
+   {
+    "name_en": "Mostafa Gamal",
+    "name_ar": "مصطفى جمال",
+    "no": "21"
+   },
+   {
+    "name_en": "Seif Oufa",
+    "name_ar": "سيف أوفا",
+    "no": "74"
+   },
+   {
+    "name_en": "Mohamed Sabry",
+    "name_ar": "محمد صبري"
+   },
+   {
+    "name_en": "Ahmed Youssef",
+    "name_ar": "أحمد يوسف"
+   },
+   {
+    "name_en": "Mostafa Ashraf",
+    "name_ar": "مصطفي أشرف صبحي"
+   },
+   {
+    "name_en": "Mahmoud El Zanfaly",
+    "name_ar": "محمود الزنفلي"
+   },
+   {
+    "name_en": "Mohamed Mosaad",
+    "name_ar": "محمد مسعد"
+   },
+   {
+    "name_en": "Mostafa Makhlouf",
+    "name_ar": "مصطفى مخلوف"
+   },
+   {
+    "name_en": "Sayed Sobhy",
+    "name_ar": "سيد صبحي"
+   }
+  ],
+  "البنك الأهلي": [
+   {
+    "name_en": "Mahmoud Kaoud",
+    "name_ar": "محمود قاعود"
+   },
+   {
+    "name_en": "Nasser Mansi",
+    "name_ar": "ناصر منسي"
+   },
+   {
+    "name_en": "Karim Bambo",
+    "name_ar": "كريم بامبو"
+   },
+   {
+    "name_en": "Razack Cissé",
+    "name_ar": "رزاق سيسيه"
+   },
+   {
+    "name_en": "Mohamed Abou Gabal",
+    "name_ar": "محمد أبو جبل"
+   },
+   {
+    "name_en": "Mahmoud El Zanfaly",
+    "name_ar": "محمود الزنفلي"
+   },
+   {
+    "name_en": "Islam Gaber",
+    "name_ar": "إسلام جابر"
+   },
+   {
+    "name_en": "Moussa Diawara",
+    "name_ar": "موسى دياوارا"
+   },
+   {
+    "name_en": "Hamdy Alaa",
+    "name_ar": "حمدي علاء"
+   },
+   {
+    "name_en": "Ahmed Yassin",
+    "name_ar": "أحمد ياسين"
+   },
+   {
+    "name_en": "Osama Faisal",
+    "name_ar": "أسامة فيصل"
+   },
+   {
+    "name_en": "Ahmed Sobhi",
+    "name_ar": "أحمد صبحي"
+   },
+   {
+    "name_en": "Mohamed Nasr",
+    "name_ar": "محمد نصر"
+   },
+   {
+    "name_en": "Hesham Salah",
+    "name_ar": "هشام صلاح"
+   },
+   {
+    "name_en": "Rashad El Metwaly",
+    "name_ar": "رشاد المتولي"
+   },
+   {
+    "name_en": "Ahmed Meteb",
+    "name_ar": "أحمد متعب"
+   },
+   {
+    "name_en": "Ali Hamdi",
+    "name_ar": "علي حمدي"
+   },
+   {
+    "name_en": "Salah Bouchama",
+    "name_ar": "صلاح بوشامة"
+   },
+   {
+    "name_en": "Amir Medhat",
+    "name_ar": "أمير مدحت"
+   },
+   {
+    "name_en": "Ahmed Madbouly",
+    "name_ar": "أحمد مدبولي"
+   },
+   {
+    "name_en": "Abdelaziz El Balouti",
+    "name_ar": "عبد العزيز البلعوطي"
+   },
+   {
+    "name_en": "Hatem Sukar",
+    "name_ar": "حاتم محمد سكر"
+   },
+   {
+    "name_en": "Ahmed Yasser Rayyan",
+    "name_ar": "أحمد ياسر ريان"
+   },
+   {
+    "name_en": "Ahmed Tarek Soliman",
+    "name_ar": "أحمد طارق سليمان"
+   },
+   {
+    "name_en": "Mohamed Reda",
+    "name_ar": "محمد رضا"
+   },
+   {
+    "name_en": "Mohamed Gamal",
+    "name_ar": "محمد جمال"
+   }
+  ],
+  "بتروجيت": [
+   {
+    "name_en": "Ahmed Subhi",
+    "name_ar": "أحمد صبحي"
+   },
+   {
+    "name_en": "Ahmad Abdulal",
+    "name_ar": "أحمد عبد العال"
+   },
+   {
+    "name_en": "Alaa Ali",
+    "name_ar": "علاء علي"
+   },
+   {
+    "name_en": "Himid Mao",
+    "name_ar": "حميد ماو"
+   },
+   {
+    "name_en": "Mohamed Salem",
+    "name_ar": "محمد سالم"
+   },
+   {
+    "name_en": "Mohamed Ali Okasha",
+    "name_ar": "محمد علي عكاشة",
+    "no": "8"
+   },
+   {
+    "name_en": "Bader Mousa",
+    "name_ar": "بدر موسى",
+    "no": "9"
+   },
+   {
+    "name_en": "Mohamed Dodo",
+    "name_ar": "محمد دودو",
+    "no": "11"
+   },
+   {
+    "name_en": "Ahmed Bahbah",
+    "name_ar": "أحمد بحبح",
+    "no": "15"
+   },
+   {
+    "name_en": "Abdelkafi Ragab",
+    "name_ar": "عبد الكافي رجب",
+    "no": "16"
+   },
+   {
+    "name_en": "Adham Hamed",
+    "name_ar": "أدهم حامد",
+    "no": "17"
+   },
+   {
+    "name_en": "Barakat Haggag",
+    "name_ar": "بركات حجاج",
+    "no": "25"
+   },
+   {
+    "name_en": "Ahmed Yassin",
+    "name_ar": "أحمد ياسين",
+    "no": "29"
+   },
+   {
+    "name_en": "Mohamed Khalifa",
+    "name_ar": "محمد خليفة",
+    "no": "77"
+   },
+   {
+    "name_en": "Samir Mohamed",
+    "name_ar": "سمير محمد",
+    "no": "99"
+   },
+   {
+    "name_en": "Islam Abdallah",
+    "name_ar": "إسلام عبد الله"
+   },
+   {
+    "name_en": "Mahmoud Shedid Kenawi",
+    "name_ar": "محمود شديد قناوي"
+   },
+   {
+    "name_en": "Mostafa El Badry",
+    "name_ar": "مصطفى البدري"
+   },
+   {
+    "name_en": "Omar Reda",
+    "name_ar": "عمر رضا"
+   }
+  ],
+  "بيراميدز": [
+   {
+    "name_en": "Ahmed El Shenawy",
+    "name_ar": "أحمد الشناوي",
+    "no": "1",
+    "pos": "GK"
+   },
+   {
+    "name_en": "Mahmoud Gad",
+    "name_ar": "محمود جاد",
+    "no": "28",
+    "pos": "GK"
+   },
+   {
+    "name_en": "Hazem Gamal",
+    "name_ar": "حازم جمال",
+    "no": "",
+    "pos": "GK"
+   },
+   {
+    "name_en": "Ziad Haytham",
+    "name_ar": "زياد هيثم",
+    "no": "16",
+    "pos": "GK"
+   },
+   {
+    "name_en": "Mohamed Chibi",
+    "name_ar": "محمد الشيبي",
+    "no": "15",
+    "pos": "DF"
+   },
+   {
+    "name_en": "Karim Hafez",
+    "name_ar": "كريم حافظ",
+    "no": "29",
+    "pos": "DF"
+   },
+   {
+    "name_en": "Ahmed Samy",
+    "name_ar": "أحمد سامي",
+    "no": "4",
+    "pos": "DF"
+   },
+   {
+    "name_en": "Mohamed Hamdy",
+    "name_ar": "محمد حمدي",
+    "no": "21",
+    "pos": "DF"
+   },
+   {
+    "name_en": "Osama Galal",
+    "name_ar": "أسامة جلال",
+    "no": "6",
+    "pos": "DF"
+   },
+   {
+    "name_en": "Mahmoud Marei",
+    "name_ar": "محمود مرعي",
+    "no": "3",
+    "pos": "DF"
+   },
+   {
+    "name_en": "Eyad El Askalany",
+    "name_ar": "إياد العسقلاني",
+    "no": "34",
+    "pos": "DF"
+   },
+   {
+    "name_en": "Ahmed Tawfik",
+    "name_ar": "أحمد توفيق",
+    "no": "12",
+    "pos": "MF"
+   },
+   {
+    "name_en": "Nasser Maher",
+    "name_ar": "ناصر ماهر",
+    "no": "22",
+    "pos": "MF"
+   },
+   {
+    "name_en": "Walid El Karti",
+    "name_ar": "وليد الكرتي",
+    "no": "18",
+    "pos": "MF"
+   },
+   {
+    "name_en": "Youssef Ibrahim Obama",
+    "name_ar": "يوسف إبراهيم أوباما",
+    "no": "7",
+    "pos": "MF"
+   },
+   {
+    "name_en": "Ewerton Paixao Da Silva",
+    "name_ar": "إيفرتون دا سيلفا",
+    "no": "32",
+    "pos": "MF"
+   },
+   {
+    "name_en": "Mahmoud Saber",
+    "name_ar": "محمود صابر",
+    "no": "8",
+    "pos": "MF"
+   },
+   {
+    "name_en": "Mohanad Lashin",
+    "name_ar": "مهند لاشين",
+    "no": "14",
+    "pos": "MF"
+   },
+   {
+    "name_en": "Ahmed Fawzy",
+    "name_ar": "أحمد فوزي",
+    "no": "35",
+    "pos": "MF"
+   },
+   {
+    "name_en": "Ahmed Atef",
+    "name_ar": "أحمد عاطف",
+    "no": "23",
+    "pos": "MF"
+   },
+   {
+    "name_en": "Hamed Mohamed Mahmoud Hamdan",
+    "name_ar": "حامد حمدان",
+    "no": "5",
+    "pos": "MF"
+   },
+   {
+    "name_en": "Mohammed El-Gabbas",
+    "name_ar": "دودو الجباس",
+    "no": "26",
+    "pos": "FW"
+   },
+   {
+    "name_en": "Abdelrahman Magdy",
+    "name_ar": "عبد الرحمن مجدي",
+    "no": "20",
+    "pos": "FW"
+   },
+   {
+    "name_en": "Nadhir Benbouali",
+    "name_ar": "نذير بن بوعلي",
+    "no": "",
+    "pos": "FW"
+   },
+   {
+    "name_en": "Mostafa Fathi",
+    "name_ar": "مصطفى فتحي",
+    "no": "11",
+    "pos": "FW"
+   },
+   {
+    "name_en": "Mostafa Zico",
+    "name_ar": "مصطفى زيكو",
+    "no": "30",
+    "pos": "FW"
+   },
+   {
+    "name_en": "Mahmoud Zalaka",
+    "name_ar": "محمود عبد الحفيظ زلاكة",
+    "no": "17",
+    "pos": "FW"
+   },
+   {
+    "name_en": "Odeh Fakhoury",
+    "name_ar": "عودة الفاخوري",
+    "no": "25",
+    "pos": "FW"
+   },
+   {
+    "name_en": "Hasan Tarek",
+    "name_ar": "حسن طارق",
+    "no": "",
+    "pos": "FW"
+   },
+   {
+    "name_en": "Youssef Ibrahim Mesho",
+    "name_ar": "يوسف ميشو",
+    "no": "",
+    "pos": "FW"
+   }
+  ],
+  "سموحة": [
+   {
+    "name_en": "El Hany Soliman",
+    "name_ar": "الهاني سليمان"
+   },
+   {
+    "name_en": "Khaled Abdelfattah",
+    "name_ar": "خالد عبد الفتاح"
+   },
+   {
+    "name_en": "Mahmoud Shabana",
+    "name_ar": "محمود شبانة"
+   },
+   {
+    "name_en": "Bahaa Magdy",
+    "name_ar": "بهاء مجدي"
+   },
+   {
+    "name_en": "Hossam Hassan",
+    "name_ar": "حسام حسن"
+   },
+   {
+    "name_en": "Malek Baayou",
+    "name_ar": "مالك بعيو"
+   },
+   {
+    "name_en": "Ahmed Gamal",
+    "name_ar": "أحمد جمال"
+   },
+   {
+    "name_en": "Omar Salah",
+    "name_ar": "عمر صلاح"
+   },
+   {
+    "name_en": "Junior Ajayi",
+    "name_ar": "جونيور أجاي"
+   }
+  ],
+  "طلائع الجيش": [
+   {
+    "name_en": "Ahmed Ayman Mansour",
+    "name_ar": "أحمد أيمن منصور"
+   },
+   {
+    "name_en": "Khaled Kamar",
+    "name_ar": "خالد قمر"
+   },
+   {
+    "name_en": "Karim Tarek",
+    "name_ar": "كريم طارق"
+   },
+   {
+    "name_en": "Islam Mohareb",
+    "name_ar": "إسلام محارب"
+   },
+   {
+    "name_en": "Mahmoud Wahid",
+    "name_ar": "محمود وحيد"
+   },
+   {
+    "name_en": "Emad El Sayed",
+    "name_ar": "عماد السيد"
+   },
+   {
+    "name_en": "Ahmed Samir",
+    "name_ar": "أحمد سمير"
+   },
+   {
+    "name_en": "Arabi Badr",
+    "name_ar": "العربي بدر"
+   },
+   {
+    "name_en": "Moamen Mahmoud",
+    "name_ar": "مؤمن محمود",
+    "no": "2"
+   },
+   {
+    "name_en": "Amro Tarek",
+    "name_ar": "عمرو طارق",
+    "no": "3"
+   },
+   {
+    "name_en": "Khaled Stouhi",
+    "name_ar": "خالد سطوحي",
+    "no": "6"
+   },
+   {
+    "name_en": "Ahmed Zola",
+    "name_ar": "أحمد عبدالرحمن زولا",
+    "no": "8"
+   },
+   {
+    "name_en": "Fares Hatem",
+    "name_ar": "فارس حاتم",
+    "no": "9"
+   },
+   {
+    "name_en": "Mahmoud Shabana",
+    "name_ar": "محمود شبانة",
+    "no": "15"
+   },
+   {
+    "name_en": "Mahmoud Abdelaziz",
+    "name_ar": "محمود عبد العزيز",
+    "no": "20"
+   },
+   {
+    "name_en": "Khaled Aboziada",
+    "name_ar": "خالد أبو زيادة",
+    "no": "21"
+   },
+   {
+    "name_en": "Ahmed Tarek",
+    "name_ar": "أحمد طارق",
+    "no": "25"
+   },
+   {
+    "name_en": "Ahmed Alaa",
+    "name_ar": "أحمد علاء",
+    "no": "27"
+   },
+   {
+    "name_en": "Ismaïl Ouro-Agoro",
+    "name_ar": "إسماعيل أورو أجورو",
+    "no": "28"
+   },
+   {
+    "name_en": "Ayman Amir Abdelaziz",
+    "name_ar": "أيمن أمير عبد العزيز",
+    "no": "33"
+   },
+   {
+    "name_en": "Omar Radwan",
+    "name_ar": "عمر رضوان"
+   },
+   {
+    "name_en": "Ahmed Wahid",
+    "name_ar": "أحمد وحيد"
+   },
+   {
+    "name_en": "Hamed El Gabry",
+    "name_ar": "حامد خالد الجابري"
+   },
+   {
+    "name_en": "Mostafa El Khawaga",
+    "name_ar": "مصطفى الخواجة"
+   },
+   {
+    "name_en": "Zaghloul El Zoughbi",
+    "name_ar": "زغلول الزغبي"
+   },
+   {
+    "name_en": "Mohamed Yasser",
+    "name_ar": "محمد ياسر"
+   },
+   {
+    "name_en": "Yehia Mostafa",
+    "name_ar": "يحيى مصطفى"
+   },
+   {
+    "name_en": "Hossam Awad",
+    "name_ar": "حسام عوض الله"
+   },
+   {
+    "name_en": "Mohamed Magdy",
+    "name_ar": "محمد مجدي"
+   }
+  ],
+  "وادي دجلة": [
+   {
+    "name_en": "Mohamed Abdel Monsef",
+    "name_ar": "محمد عبد المنصف"
+   },
+   {
+    "name_en": "Khaled Waleed",
+    "name_ar": "خالد وليد"
+   },
+   {
+    "name_en": "Mahmoud Marei",
+    "name_ar": "محمود مرعي"
+   },
+   {
+    "name_en": "Marwan Hamdy",
+    "name_ar": "مروان حمدي"
+   },
+   {
+    "name_en": "Mohamed Helal",
+    "name_ar": "محمد هلال"
+   },
+   {
+    "name_en": "Hossam Arafat",
+    "name_ar": "حسام عرفات"
+   },
+   {
+    "name_en": "Vasilios Bouzas",
+    "name_ar": "فاسيليوس بوزاس"
+   },
+   {
+    "name_en": "Abdelkabir El Ouadi",
+    "name_ar": "عبد الكبير الوادي"
+   },
+   {
+    "name_en": "Ahmed Ramadan",
+    "name_ar": "أحمد رمضان"
+   },
+   {
+    "name_en": "Mohamed Reda",
+    "name_ar": "محمد رضا بوبو"
+   },
+   {
+    "name_en": "Karim El Debes",
+    "name_ar": "كريم الدبيس"
+   },
+   {
+    "name_en": "Amr Hossam",
+    "name_ar": "عمرو حسام",
+    "no": "1"
+   },
+   {
+    "name_en": "Shady Maher",
+    "name_ar": "شادي ماهر",
+    "no": "2"
+   },
+   {
+    "name_en": "Ahmed Dahroug",
+    "name_ar": "أحمد دحروج",
+    "no": "5"
+   },
+   {
+    "name_en": "Kamal Aboul-Fetouh",
+    "name_ar": "كمال ابو الفتوح",
+    "no": "6"
+   },
+   {
+    "name_en": "Franck Boli",
+    "name_ar": "فرانك بولي",
+    "no": "9"
+   },
+   {
+    "name_en": "Mahmoud Diasty",
+    "name_ar": "محمود دياسطي",
+    "no": "10"
+   },
+   {
+    "name_en": "Mohamed Abdelrahim",
+    "name_ar": "محمد عبد الرحيم",
+    "no": "11"
+   },
+   {
+    "name_en": "Mohamed Abdelaati",
+    "name_ar": "محمد عبد العاطي",
+    "no": "14"
+   },
+   {
+    "name_en": "Greisha",
+    "name_ar": "محمد جريشة",
+    "no": "18"
+   },
+   {
+    "name_en": "Mahmoud Adel",
+    "name_ar": "محمود عادل",
+    "no": "19"
+   },
+   {
+    "name_en": "Ahmed Reda",
+    "name_ar": "أحمد رضا",
+    "no": "21"
+   },
+   {
+    "name_en": "Ibrahim El Bahnasi",
+    "name_ar": "إبراهيم البهنسي",
+    "no": "25"
+   },
+   {
+    "name_en": "Ahmed Refaat",
+    "name_ar": "أحمد رفعت",
+    "no": "27"
+   },
+   {
+    "name_en": "Seif Teka",
+    "name_ar": "سيف تقا",
+    "no": "28"
+   },
+   {
+    "name_en": "Ahmed Farouk",
+    "name_ar": "أحمد فاروق",
+    "no": "32"
+   },
+   {
+    "name_en": "Ahmed Abdin",
+    "name_ar": "أحمد عابدين",
+    "no": "40"
+   },
+   {
+    "name_en": "Ahmed El Shimi",
+    "name_ar": "احمد الشيمى",
+    "no": "44"
+   },
+   {
+    "name_en": "Omar Adly",
+    "name_ar": "عمر عدلي"
+   },
+   {
+    "name_en": "Islam Adel",
+    "name_ar": "إسلام عادل"
+   },
+   {
+    "name_en": "Ahmed Ayman",
+    "name_ar": "أحمد أيمن أحمد"
+   },
+   {
+    "name_en": "Mohamed Ragab",
+    "name_ar": "محمد رجب"
+   },
+   {
+    "name_en": "Mohamed Fathy",
+    "name_ar": "محمد فتحي"
+   },
+   {
+    "name_en": "Mees Kaandorp",
+    "name_ar": "ميس كاندورب"
+   },
+   {
+    "name_en": "Abdelrahman Qattawy",
+    "name_ar": "عبد الرحمن قطاوي"
+   }
+  ],
+  "زد": [
+   {
+    "name_en": "Ahmed Said",
+    "name_ar": "أحمد سعيد (أوكا)"
+   },
+   {
+    "name_en": "Mahmoud Shabana",
+    "name_ar": "محمود شبانة"
+   },
+   {
+    "name_en": "Reda El-Weshi",
+    "name_ar": "رضا الويشي"
+   },
+   {
+    "name_en": "Mostafa Soltan",
+    "name_ar": "مصطفى سلطان"
+   },
+   {
+    "name_en": "Mostafa Kalosha",
+    "name_ar": "مصطفى كالوشا"
+   },
+   {
+    "name_en": "Essam Tharwat",
+    "name_ar": "عصام ثروت"
+   },
+   {
+    "name_en": "Ahmed El Sheikh",
+    "name_ar": "أحمد الشيخ"
+   },
+   {
+    "name_en": "Mahmoud Al Sayed",
+    "name_ar": "محمود السيد"
+   },
+   {
+    "name_en": "Mahmoud Tobah",
+    "name_ar": "محمود توبة"
+   },
+   {
+    "name_en": "Sherif Ashraf",
+    "name_ar": "شريف أشرف"
+   },
+   {
+    "name_en": "Ramzy Khaled",
+    "name_ar": "رمزي خالد"
+   },
+   {
+    "name_en": "Ahmed Youssef",
+    "name_ar": "أحمد يوسف"
+   },
+   {
+    "name_en": "Abdallah Bakri",
+    "name_ar": "عبدالله بكري",
+    "no": "3"
+   },
+   {
+    "name_en": "Rafaat Khalil",
+    "name_ar": "رأفت خليل",
+    "no": "7"
+   },
+   {
+    "name_en": "Mostafa Saad",
+    "name_ar": "مصطفى سعد ميسي",
+    "no": "10"
+   },
+   {
+    "name_en": "Abdel Rahman El Banouby",
+    "name_ar": "عبدالرحمن البانوبي",
+    "no": "11"
+   },
+   {
+    "name_en": "Maged Hany",
+    "name_ar": "ماجد هاني",
+    "no": "12"
+   },
+   {
+    "name_en": "Amara Keita",
+    "name_ar": "أمارا كيتا",
+    "no": "13"
+   },
+   {
+    "name_en": "Ahmed Adel",
+    "name_ar": "احمد عادل ميسي",
+    "no": "14"
+   },
+   {
+    "name_en": "Sameh Ibrahim",
+    "name_ar": "سامح إبراهيم",
+    "no": "15"
+   },
+   {
+    "name_en": "Mamadou Bah",
+    "name_ar": "سولاهانا مامادو باه",
+    "no": "17"
+   },
+   {
+    "name_en": "Ahmed El Saghiri",
+    "name_ar": "أحمد الصغيري",
+    "no": "18"
+   },
+   {
+    "name_en": "Mohamed Ashraf",
+    "name_ar": "محمد أشرف بكري",
+    "no": "21"
+   },
+   {
+    "name_en": "Abdo Gouda",
+    "name_ar": "عبد الرحمن رضا جودة",
+    "no": "24"
+   },
+   {
+    "name_en": "Abdallah Bostangy",
+    "name_ar": "عبدالله بستانجي",
+    "no": "32"
+   },
+   {
+    "name_en": "Abdelmonem Tamer",
+    "name_ar": "عبد المنعم تامر",
+    "no": "36"
+   },
+   {
+    "name_en": "Maata Magassa",
+    "name_ar": "ماتا ماجاسا",
+    "no": "37"
+   },
+   {
+    "name_en": "Mahmoud Ouka",
+    "name_ar": "محمود اوكا",
+    "no": "74"
+   },
+   {
+    "name_en": "Mohamed Hussein",
+    "name_ar": "محمد حسين"
+   },
+   {
+    "name_en": "Ahmed Tarek",
+    "name_ar": "أحمد طارق"
+   },
+   {
+    "name_en": "Mohammed Mazzika",
+    "name_ar": "محمد مزيكا"
+   },
+   {
+    "name_en": "Mohamed Ezz",
+    "name_ar": "محمد عز"
+   },
+   {
+    "name_en": "Hamdy Alaa",
+    "name_ar": "حمدي علاء"
+   },
+   {
+    "name_en": "Mohamed Rabia",
+    "name_ar": "محمد ربيعة"
+   },
+   {
+    "name_en": "Rasheed Ahmed",
+    "name_ar": "رشيد أحمد"
+   },
+   {
+    "name_en": "Ahmed El Sayed",
+    "name_ar": "أحمد نادر السيد"
+   },
+   {
+    "name_en": "Moussa Mohamed",
+    "name_ar": "موسى محمد"
+   },
+   {
+    "name_en": "Omar Khedr",
+    "name_ar": "عمر خضر"
+   },
+   {
+    "name_en": "Marwane Hajij",
+    "name_ar": "مروان حجيج"
+   },
+   {
+    "name_en": "Wajdi Nabhan",
+    "name_ar": "وجدي نبهان"
+   }
+  ],
+  "الزمالك": [
+   {
+    "name_en": "Mohamed Awad",
+    "name_ar": "محمد عواد",
+    "no": "99",
+    "pos": "GK"
+   },
+   {
+    "name_en": "Mahdy Soliman",
+    "name_ar": "مهدي سليمان",
+    "no": "37",
+    "pos": "GK"
+   },
+   {
+    "name_en": "Mohamed Sobhy",
+    "name_ar": "محمد صبحي",
+    "no": "16",
+    "pos": "GK"
+   },
+   {
+    "name_en": "Mahmoud El Shenawy",
+    "name_ar": "محمود الشناوي",
+    "no": "46",
+    "pos": "GK"
+   },
+   {
+    "name_en": "Omar Gaber",
+    "name_ar": "عمر جابر",
+    "no": "4",
+    "pos": "DF"
+   },
+   {
+    "name_en": "Mahmoud El-Wensh",
+    "name_ar": "محمود حمدي الونش",
+    "no": "28",
+    "pos": "DF"
+   },
+   {
+    "name_en": "Ahmed Fatouh",
+    "name_ar": "أحمد أبو الفتوح",
+    "no": "13",
+    "pos": "DF"
+   },
+   {
+    "name_en": "Mostafa El Zenary",
+    "name_ar": "مصطفى الزناري",
+    "no": "",
+    "pos": "DF"
+   },
+   {
+    "name_en": "Mahmoud Bentayg",
+    "name_ar": "محمود بنتايك",
+    "no": "3",
+    "pos": "DF"
+   },
+   {
+    "name_en": "Ahmed Hossam",
+    "name_ar": "أحمد حسام",
+    "no": "2",
+    "pos": "DF"
+   },
+   {
+    "name_en": "Mohamed Ismail",
+    "name_ar": "محمد إسماعيل",
+    "no": "24",
+    "pos": "DF"
+   },
+   {
+    "name_en": "Ahmed Khodary",
+    "name_ar": "أحمد خضري",
+    "no": "40",
+    "pos": "DF"
+   },
+   {
+    "name_en": "Mohamed Farag",
+    "name_ar": "محمد فرج",
+    "no": "58",
+    "pos": "DF"
+   },
+   {
+    "name_en": "Abdallah Said",
+    "name_ar": "عبد الله السعيد",
+    "no": "19",
+    "pos": "MF"
+   },
+   {
+    "name_en": "Ahmed Esho",
+    "name_ar": "أحمد عبد الرحيم إيشو",
+    "no": "11",
+    "pos": "MF"
+   },
+   {
+    "name_en": "Mohamed Shehata",
+    "name_ar": "محمد شحاته",
+    "no": "17",
+    "pos": "MF"
+   },
+   {
+    "name_en": "Mahmoud Gehad",
+    "name_ar": "محمود جهاد",
+    "no": "6",
+    "pos": "MF"
+   },
+   {
+    "name_en": "Mohamed El Sayed",
+    "name_ar": "محمد السيد",
+    "no": "39",
+    "pos": "MF"
+   },
+   {
+    "name_en": "Mohamed Shehata",
+    "name_ar": "محمد شحاته",
+    "no": "",
+    "pos": "MF"
+   },
+   {
+    "name_en": "Ahmed Rabie",
+    "name_ar": "أحمد ربيع عطية",
+    "no": "12",
+    "pos": "MF"
+   },
+   {
+    "name_en": "El Sayed Osama",
+    "name_ar": "السيد أسامة",
+    "no": "43",
+    "pos": "MF"
+   },
+   {
+    "name_en": "Youssef Wael",
+    "name_ar": "يوسف وائل",
+    "no": "44",
+    "pos": "MF"
+   },
+   {
+    "name_en": "Ahmed Safwat",
+    "name_ar": "أحمد صفوت",
+    "no": "",
+    "pos": "MF"
+   },
+   {
+    "name_en": "Chico Banza",
+    "name_ar": "شيكو بانزا",
+    "no": "81",
+    "pos": "FW"
+   },
+   {
+    "name_en": "Oday Dabbagh",
+    "name_ar": "عدي دباغ",
+    "no": "98",
+    "pos": "FW"
+   },
+   {
+    "name_en": "Hossam Ashraf",
+    "name_ar": "حسام أشرف",
+    "no": "7",
+    "pos": "FW"
+   },
+   {
+    "name_en": "Nasser Mansi",
+    "name_ar": "ناصر منسي",
+    "no": "9",
+    "pos": "FW"
+   },
+   {
+    "name_en": "Adam Kaied",
+    "name_ar": "آدم كايد",
+    "no": "18",
+    "pos": "FW"
+   },
+   {
+    "name_en": "Ahmed Jafeli",
+    "name_ar": "أحمد الجفالي",
+    "no": "",
+    "pos": "FW"
+   },
+   {
+    "name_en": "Amr Nasser",
+    "name_ar": "عمرو ناصر",
+    "no": "90",
+    "pos": "FW"
+   },
+   {
+    "name_en": "Ahmed Sherif",
+    "name_ar": "أحمد شريف",
+    "no": "31",
+    "pos": "FW"
+   },
+   {
+    "name_en": "Moaz Ibrahim",
+    "name_ar": "معاذ إبراهيم",
+    "no": "",
+    "pos": "FW"
+   }
+  ],
+  "ميلان": [
+   {
+    "name_en": "Pietro Terracciano",
+    "name_ar": "بيترو تيراكيانو",
+    "no": "1"
+   },
+   {
+    "name_en": "Pervis Estupiñán",
+    "name_ar": "بيرفس إستوبينان",
+    "no": "2"
+   },
+   {
+    "name_en": "Koni De Winter",
+    "name_ar": "كوني دي وينتر",
+    "no": "5"
+   },
+   {
+    "name_en": "Ruben Loftus-Cheek",
+    "name_ar": "روبن لوفتوس-تشيك",
+    "no": "8"
+   },
+   {
+    "name_en": "Gonçalo Ramos",
+    "name_ar": "غونسالو راموس",
+    "no": "9"
+   },
+   {
+    "name_en": "Christian Pulisic",
+    "name_ar": "كريستيان بوليسيك",
+    "no": "11"
+   },
+   {
+    "name_en": "Adrien Rabiot",
+    "name_ar": "أدريان رابيو",
+    "no": "12"
+   },
+   {
+    "name_en": "Luka Modrić",
+    "name_ar": "لوكا مودريتش",
+    "no": "14"
+   },
+   {
+    "name_en": "Mike Maignan",
+    "name_ar": "مايك مينيان",
+    "no": "16"
+   },
+   {
+    "name_en": "Omari Hutchinson",
+    "name_ar": "أوماري هاتشينسون",
+    "no": "20"
+   },
+   {
+    "name_en": "Samuel Chukwueze",
+    "name_ar": "صامويل تشوكويزي",
+    "no": "21"
+   },
+   {
+    "name_en": "Diego Moreira",
+    "name_ar": "دييغو موريرا",
+    "no": "22"
+   },
+   {
+    "name_en": "Fikayo Tomori",
+    "name_ar": "فيكايو توموري",
+    "no": "23"
+   },
+   {
+    "name_en": "Ardon Jashari",
+    "name_ar": "أردون جاشاري",
+    "no": "30"
+   },
+   {
+    "name_en": "Strahinja Pavlović",
+    "name_ar": "ستراهينيا بافلوفيتش",
+    "no": "31"
+   },
+   {
+    "name_en": "Mario Gila",
+    "name_ar": "ماريو غيلا",
+    "no": "34"
+   },
+   {
+    "name_en": "Matteo Gabbia",
+    "name_ar": "ماتيو غابيا",
+    "no": "46"
+   },
+   {
+    "name_en": "Alexis Saelemaekers",
+    "name_ar": "ألكسيس سايليمايكرس",
+    "no": "56"
+   },
+   {
+    "name_en": "Yunus Musah",
+    "name_ar": "يونس موسى",
+    "no": "80"
+   }
+  ],
+  "أرسنال": [
+   {
+    "name_en": "David Raya",
+    "name_ar": "دافيد رايا",
+    "no": "1"
+   },
+   {
+    "name_en": "William Saliba",
+    "name_ar": "وليم صليبا",
+    "no": "2"
+   },
+   {
+    "name_en": "Cristhian Mosquera",
+    "name_ar": "كريستيان موسكيرا",
+    "no": "3"
+   },
+   {
+    "name_en": "Piero Hincapié",
+    "name_ar": "بييرو هينكابي",
+    "no": "5"
+   },
+   {
+    "name_en": "Gabriel Magalhães",
+    "name_ar": "غابرييل ماغالهايس",
+    "no": "6"
+   },
+   {
+    "name_en": "Bukayo Saka",
+    "name_ar": "بوكايو ساكا",
+    "no": "7"
+   },
+   {
+    "name_en": "Martin Ødegaard",
+    "name_ar": "مارتين أوديغارد",
+    "no": "8"
+   },
+   {
+    "name_en": "Eberechi Eze",
+    "name_ar": "إيبيريتشي إيزي",
+    "no": "10"
+   },
+   {
+    "name_en": "Jurriën Timber",
+    "name_ar": "جوراين تيمبير",
+    "no": "12"
+   },
+   {
+    "name_en": "Kepa Arrizabalaga",
+    "name_ar": "كيبا أريزابالاغا",
+    "no": "13"
+   },
+   {
+    "name_en": "Viktor Gyökeres",
+    "name_ar": "فكتور غيوكيريس",
+    "no": "14"
+   },
+   {
+    "name_en": "Ezri Konsa",
+    "name_ar": "إزري كونسا",
+    "no": "15"
+   },
+   {
+    "name_en": "Christos Tzolis",
+    "name_ar": "كريستوس تزوليس",
+    "no": "17"
+   },
+   {
+    "name_en": "Noni Madueke",
+    "name_ar": "نوني مادويكي",
+    "no": "20"
+   },
+   {
+    "name_en": "Mikel Merino",
+    "name_ar": "ميكل ميرينو",
+    "no": "23"
+   },
+   {
+    "name_en": "Kai Havertz",
+    "name_ar": "كاي هافيرتس",
+    "no": "29"
+   },
+   {
+    "name_en": "Illan Meslier",
+    "name_ar": "إيلان ميلييه",
+    "no": "30"
+   },
+   {
+    "name_en": "Riccardo Calafiori",
+    "name_ar": "ريكاردو كالافيوري",
+    "no": "33"
+   },
+   {
+    "name_en": "Martín Zubimendi",
+    "name_ar": "مارتن زوبيميندي",
+    "no": "36"
+   },
+   {
+    "name_en": "Bruno Guimarães",
+    "name_ar": "برونو غيمارايش",
+    "no": "39"
+   },
+   {
+    "name_en": "Declan Rice",
+    "name_ar": "ديكلان رايس",
+    "no": "41"
+   },
+   {
+    "name_en": "Myles Lewis-Skelly",
+    "name_ar": "مايلز لويس سكيلي",
+    "no": "49"
+   },
+   {
+    "name_en": "Ethan Nwaneri",
+    "name_ar": "إيثان نوانيري",
+    "no": "22"
+   }
+  ],
+  "برشلونة": [
+   {
+    "name_en": "Joan Garcia",
+    "name_ar": "جوان غارسيا",
+    "no": "1"
+   },
+   {
+    "name_en": "João Cancelo",
+    "name_ar": "جواو كانسيلو",
+    "no": "2"
+   },
+   {
+    "name_en": "Alejandro Balde",
+    "name_ar": "أليخاندرو بالدي",
+    "no": "3"
+   },
+   {
+    "name_en": "Brian Fariñas",
+    "name_ar": "بريان فاريناس",
+    "no": "4"
+   },
+   {
+    "name_en": "Pau Cubarsí",
+    "name_ar": "باو كوبارسي",
+    "no": "5"
+   },
+   {
+    "name_en": "Fermín López",
+    "name_ar": "فيرمين لوبيز",
+    "no": "7"
+   },
+   {
+    "name_en": "Pedri",
+    "name_ar": "بيدري",
+    "no": "8"
+   },
+   {
+    "name_en": "Gabriel Jesus",
+    "name_ar": "غابرييل جيسوس",
+    "no": "9"
+   },
+   {
+    "name_en": "Lamine Yamal",
+    "name_ar": "لامين جمال",
+    "no": "10"
+   },
+   {
+    "name_en": "Raphinha",
+    "name_ar": "رافينيا",
+    "no": "11"
+   },
+   {
+    "name_en": "Xavi Espart",
+    "name_ar": "تشافي إسبارت",
+    "no": "12"
+   },
+   {
+    "name_en": "Wojciech Szczęsny",
+    "name_ar": "فويتشيك شتشيسني",
+    "no": "13"
+   },
+   {
+    "name_en": "Karim Adeyemi",
+    "name_ar": "كريم أديمي",
+    "no": "14"
+   },
+   {
+    "name_en": "Andreas Christensen",
+    "name_ar": "أندرياس كريستنسن",
+    "no": "15"
+   },
+   {
+    "name_en": "Rodri",
+    "name_ar": "رودري",
+    "no": "16"
+   },
+   {
+    "name_en": "Roony Bardghji",
+    "name_ar": "روني بردغجي",
+    "no": "19"
+   },
+   {
+    "name_en": "Dani Olmo",
+    "name_ar": "داني أولمو",
+    "no": "20"
+   },
+   {
+    "name_en": "Frenkie de Jong",
+    "name_ar": "فرينكي دي يونغ",
+    "no": "21"
+   },
+   {
+    "name_en": "Marc Bernal",
+    "name_ar": "مارك بيرنال",
+    "no": "22"
+   },
+   {
+    "name_en": "Jules Koundé",
+    "name_ar": "جول كوندي",
+    "no": "23"
+   },
+   {
+    "name_en": "Dominik Livaković",
+    "name_ar": "دومينيك ليفاكوفيتش",
+    "no": "25"
+   },
+   {
+    "name_en": "Jesse Bisiwu",
+    "name_ar": "جيسي بيسيوو",
+    "no": "27"
+   },
+   {
+    "name_en": "Hamza Abdelkarim",
+    "name_ar": "حمزة عبد الكريم",
+    "no": "29"
+   }
+  ],
+  "بايرن ميونخ": [
+   {
+    "name_en": "Manuel Neuer",
+    "name_ar": "مانويل نوير",
+    "no": "1"
+   },
+   {
+    "name_en": "Dayot Upamecano",
+    "name_ar": "دايوت أوباميكانو",
+    "no": "2"
+   },
+   {
+    "name_en": "Jonathan Tah",
+    "name_ar": "يوناتان تاه",
+    "no": "4"
+   },
+   {
+    "name_en": "Joshua Kimmich",
+    "name_ar": "يوزوا كيميش",
+    "no": "6"
+   },
+   {
+    "name_en": "Serge Gnabry",
+    "name_ar": "سيرج غنابري",
+    "no": "7"
+   },
+   {
+    "name_en": "Tom Bischof",
+    "name_ar": "توم بيشوف",
+    "no": "8"
+   },
+   {
+    "name_en": "Harry Kane",
+    "name_ar": "هاري كين",
+    "no": "9"
+   },
+   {
+    "name_en": "Jamal Musiala",
+    "name_ar": "جمال موسيالا",
+    "no": "10"
+   },
+   {
+    "name_en": "Michael Olise",
+    "name_ar": "مايكل أوليسه",
+    "no": "17"
+   },
+   {
+    "name_en": "Alphonso Davies",
+    "name_ar": "ألفونسو ديفيز",
+    "no": "19"
+   },
+   {
+    "name_en": "Sacha Boey",
+    "name_ar": "ساشا بوي",
+    "no": "23"
+   },
+   {
+    "name_en": "Sven Ulreich",
+    "name_ar": "زفن أولرايش",
+    "no": "26"
+   },
+   {
+    "name_en": "Konrad Laimer",
+    "name_ar": "كونراد لايمر",
+    "no": "27"
+   },
+   {
+    "name_en": "Ismael Saibari",
+    "name_ar": "إسماعيل صيباري",
+    "no": "34"
+   },
+   {
+    "name_en": "Bara Sapoko Ndiaye",
+    "name_ar": "بارا سابوكو ندياي",
+    "no": "39"
+   },
+   {
+    "name_en": "Jonas Urbig",
+    "name_ar": "يوناس أوربيغ",
+    "no": "40"
+   },
+   {
+    "name_en": "Lennart Karl",
+    "name_ar": "لينارت كارل",
+    "no": "42"
+   },
+   {
+    "name_en": "Josip Stanišić",
+    "name_ar": "جوسيب ستانيشيتش",
+    "no": "44"
+   }
+  ],
+  "إنتر ميلان": [
+   {
+    "name_en": "Josep Martínez",
+    "name_ar": "جوسيب مارتينيز",
+    "no": "1"
+   },
+   {
+    "name_en": "John Stones",
+    "name_ar": "جون ستونز",
+    "no": "6"
+   },
+   {
+    "name_en": "Piotr Zieliński",
+    "name_ar": "بيوتر زيلينسكي",
+    "no": "7"
+   },
+   {
+    "name_en": "Petar Sučić",
+    "name_ar": "بيتر سوتشيتش",
+    "no": "8"
+   },
+   {
+    "name_en": "Marcus Thuram",
+    "name_ar": "ماركوس تورام",
+    "no": "9"
+   },
+   {
+    "name_en": "Lautaro Martínez",
+    "name_ar": "لاوتارو مارتينيز",
+    "no": "10"
+   },
+   {
+    "name_en": "Raffaele Di Gennaro",
+    "name_ar": "رافاييل دي جينارو",
+    "no": "12"
+   },
+   {
+    "name_en": "Ange-Yoan Bonny",
+    "name_ar": "أنجي يوان بوني",
+    "no": "14"
+   },
+   {
+    "name_en": "Andy Diouf",
+    "name_ar": "أندي ضيوف",
+    "no": "17"
+   },
+   {
+    "name_en": "Hakan Çalhanoğlu",
+    "name_ar": "خاقان جال خان أوغلي",
+    "no": "20"
+   },
+   {
+    "name_en": "Henrikh Mkhitaryan",
+    "name_ar": "هنريخ مخيتاريان",
+    "no": "22"
+   },
+   {
+    "name_en": "Nicolò Barella",
+    "name_ar": "نيكولو باريلا",
+    "no": "23"
+   },
+   {
+    "name_en": "Manuel Akanji",
+    "name_ar": "مانويل أكانجي",
+    "no": "25"
+   },
+   {
+    "name_en": "Benjamin Pavard",
+    "name_ar": "بنجامين بافار",
+    "no": "28"
+   },
+   {
+    "name_en": "Federico Dimarco",
+    "name_ar": "فيديريكو ديماركو",
+    "no": "32"
+   },
+   {
+    "name_en": "Ivan Provedel",
+    "name_ar": "إيفان بروفيديل",
+    "no": "49"
+   },
+   {
+    "name_en": "Alessandro Bastoni",
+    "name_ar": "أليساندرو باستوني",
+    "no": "95"
+   },
+   {
+    "name_en": "Djed Spence",
+    "name_ar": "جد سبينس",
+    "no": "99"
+   }
+  ],
+  "يوفنتوس": [
+   {
+    "name_en": "Kamil Grabara",
+    "name_ar": "كاميل غرابارا",
+    "no": "1"
+   },
+   {
+    "name_en": "Zeki Çelik",
+    "name_ar": "زكي شيليك",
+    "no": "2"
+   },
+   {
+    "name_en": "Federico Gatti",
+    "name_ar": "فيديريكو غاتي",
+    "no": "4"
+   },
+   {
+    "name_en": "Manuel Locatelli",
+    "name_ar": "مانويل لوكاتيلي",
+    "no": "5"
+   },
+   {
+    "name_en": "Lloyd Kelly",
+    "name_ar": "لويد كيلي",
+    "no": "6"
+   },
+   {
+    "name_en": "Francisco Conceição",
+    "name_ar": "فرانسيسكو كونسيساو",
+    "no": "7"
+   },
+   {
+    "name_en": "Teun Koopmeiners",
+    "name_ar": "تيون كووبميينيرز",
+    "no": "8"
+   },
+   {
+    "name_en": "Randal Kolo Muani",
+    "name_ar": "راندال كولو مواني",
+    "no": "9"
+   },
+   {
+    "name_en": "Kenan Yıldız",
+    "name_ar": "كنان يلدز",
+    "no": "10"
+   },
+   {
+    "name_en": "Edon Zhegrova",
+    "name_ar": "إيدون زيغروفا",
+    "no": "11"
+   },
+   {
+    "name_en": "Douglas Luiz",
+    "name_ar": "دوجلاس لويز سواريس",
+    "no": "12"
+   },
+   {
+    "name_en": "Jérémie Boga",
+    "name_ar": "جيريمي بوجا",
+    "no": "13"
+   },
+   {
+    "name_en": "Arkadiusz Milik",
+    "name_ar": "أركاديوش ميليك",
+    "no": "14"
+   },
+   {
+    "name_en": "Pierre Kalulu",
+    "name_ar": "بيير كالولو",
+    "no": "15"
+   },
+   {
+    "name_en": "Kerim Alajbegović",
+    "name_ar": "كريم ألايبغوفيتش",
+    "no": "17"
+   },
+   {
+    "name_en": "Khéphren Thuram",
+    "name_ar": "كيفرين تورام",
+    "no": "19"
+   },
+   {
+    "name_en": "Andrea Cambiaso",
+    "name_ar": "أندريا كامبياسو",
+    "no": "20"
+   },
+   {
+    "name_en": "Weston McKennie",
+    "name_ar": "وستون مكيني",
+    "no": "22"
+   },
+   {
+    "name_en": "Carlo Pinsoglio",
+    "name_ar": "كارلو بنسوليو",
+    "no": "23"
+   },
+   {
+    "name_en": "Daniele Rugani",
+    "name_ar": "دانييلي روغاني",
+    "no": "24"
+   },
+   {
+    "name_en": "Guglielmo Vicario",
+    "name_ar": "غولييلمو فيكاريو",
+    "no": "25"
+   },
+   {
+    "name_en": "Jhon Lucumí",
+    "name_ar": "جون لوكومي",
+    "no": "26"
+   },
+   {
+    "name_en": "Nick Woltemade",
+    "name_ar": "نيك فولتماده",
+    "no": "27"
+   },
+   {
+    "name_en": "Pape Matar Sarr",
+    "name_ar": "باب ماتار سار",
+    "no": "29"
+   }
+  ],
+  "ليفربول": [
+   {
+    "name_en": "Alisson Becker",
+    "name_ar": "أليسون بيكر",
+    "no": "1"
+   },
+   {
+    "name_en": "Joe Gomez",
+    "name_ar": "جو غوميز",
+    "no": "2"
+   },
+   {
+    "name_en": "Wataru Endo",
+    "name_ar": "واتارو إندو",
+    "no": "3"
+   },
+   {
+    "name_en": "Virgil van Dijk",
+    "name_ar": "فيرجيل فان دايك",
+    "no": "4"
+   },
+   {
+    "name_en": "Jérémy Jacquet",
+    "name_ar": "جيريمي جاكيه",
+    "no": "5"
+   },
+   {
+    "name_en": "Milos Kerkez",
+    "name_ar": "ميلوس كيركيز",
+    "no": "6"
+   },
+   {
+    "name_en": "Florian Wirtz",
+    "name_ar": "فلوريان فيرتز",
+    "no": "7"
+   },
+   {
+    "name_en": "Dominik Szoboszlai",
+    "name_ar": "دومينيك سوبوسلاي",
+    "no": "8"
+   },
+   {
+    "name_en": "Alexander Isak",
+    "name_ar": "ألكسندر إيساك",
+    "no": "9"
+   },
+   {
+    "name_en": "Alexis Mac Allister",
+    "name_ar": "ألكسيس ماك أليستير",
+    "no": "10"
+   },
+   {
+    "name_en": "Conor Bradley",
+    "name_ar": "كونور برادلي",
+    "no": "12"
+   },
+   {
+    "name_en": "Federico Chiesa",
+    "name_ar": "فيديريكو كييزا",
+    "no": "14"
+   },
+   {
+    "name_en": "Giovanni Leoni",
+    "name_ar": "جيوفاني ليوني",
+    "no": "15"
+   },
+   {
+    "name_en": "Cody Gakpo",
+    "name_ar": "كودي خاكبو",
+    "no": "18"
+   },
+   {
+    "name_en": "Kostas Tsimikas",
+    "name_ar": "كوستاس تسيميكاس",
+    "no": "21"
+   },
+   {
+    "name_en": "Hugo Ekitike",
+    "name_ar": "هيغو إيكيتيكي",
+    "no": "22"
+   },
+   {
+    "name_en": "Giorgi Mamardashvili",
+    "name_ar": "جيورجي مامارداشفيلي",
+    "no": "25"
+   },
+   {
+    "name_en": "Freddie Woodman",
+    "name_ar": "فريدري ودمان",
+    "no": "28"
+   },
+   {
+    "name_en": "Bradley Barcola",
+    "name_ar": "برادلي باركولا",
+    "no": "29"
+   },
+   {
+    "name_en": "Jeremie Frimpong",
+    "name_ar": "جيريمي فريمبونغ",
+    "no": "30"
+   },
+   {
+    "name_en": "Ronald Araújo",
+    "name_ar": "رونالد أراوخو",
+    "no": "33"
+   },
+   {
+    "name_en": "Ryan Gravenberch",
+    "name_ar": "ريان خرافنبيرخ",
+    "no": "38"
+   },
+   {
+    "name_en": "Trey Nyoni",
+    "name_ar": "تري نيوني",
+    "no": "42"
+   },
+   {
+    "name_en": "Vítězslav Jaroš",
+    "name_ar": "فيتيزسلاف ياروش",
+    "no": "56"
+   },
+   {
+    "name_en": "Rio Ngumoha",
+    "name_ar": "ريو نجوموها",
+    "no": "73"
+   },
+   {
+    "name_en": "Harvey Elliott",
+    "name_ar": "هارفي إليوت",
+    "no": "19"
+   },
+   {
+    "name_en": "Calvin Ramsay",
+    "name_ar": "كالفين رامزي",
+    "no": "47"
+   }
+  ],
+  "مانشستر سيتي": [
+   {
+    "name_en": "Gianluigi Donnarumma",
+    "name_ar": "جانلويجي دوناروما",
+    "no": "1"
+   },
+   {
+    "name_en": "Rúben Dias",
+    "name_ar": "روبن دياز",
+    "no": "3"
+   },
+   {
+    "name_en": "Elliot Anderson",
+    "name_ar": "إليوت أندرسون",
+    "no": "5"
+   },
+   {
+    "name_en": "Marc Guéhi",
+    "name_ar": "مارك غيهي",
+    "no": "6"
+   },
+   {
+    "name_en": "Iliman Ndiaye",
+    "name_ar": "إليمان ندياي",
+    "no": "7"
+   },
+   {
+    "name_en": "Mateo Kovačić",
+    "name_ar": "ماتيو كوفاتشيتش",
+    "no": "8"
+   },
+   {
+    "name_en": "Erling Haaland",
+    "name_ar": "إيرلينغ هالاند",
+    "no": "9"
+   },
+   {
+    "name_en": "Rayan Cherki",
+    "name_ar": "ريان شرقي",
+    "no": "10"
+   },
+   {
+    "name_en": "Jérémy Doku",
+    "name_ar": "جيريمي دوكو",
+    "no": "11"
+   },
+   {
+    "name_en": "Marcus Bettinelli",
+    "name_ar": "ماركوس بتينلي",
+    "no": "13"
+   },
+   {
+    "name_en": "Enzo Fernández",
+    "name_ar": "إينزو فرنانديز",
+    "no": "17"
+   },
+   {
+    "name_en": "Rayan Aït-Nouri",
+    "name_ar": "ريان آيت نوري",
+    "no": "21"
+   },
+   {
+    "name_en": "Vitor Reis",
+    "name_ar": "فيتور ريس",
+    "no": "22"
+   },
+   {
+    "name_en": "Joško Gvardiol",
+    "name_ar": "يوشكو غفارديول",
+    "no": "24"
+   },
+   {
+    "name_en": "Matheus Nunes",
+    "name_ar": "ماتيوس نونيز",
+    "no": "27"
+   },
+   {
+    "name_en": "Gerónimo Rulli",
+    "name_ar": "جيرونيمو رولي",
+    "no": "28"
+   },
+   {
+    "name_en": "Ayyoub Bouaddi",
+    "name_ar": "أيوب بوعدي",
+    "no": "32"
+   },
+   {
+    "name_en": "Nico O'Reilly",
+    "name_ar": "نيكو أوريلي",
+    "no": "33"
+   },
+   {
+    "name_en": "Antoine Semenyo",
+    "name_ar": "أنطوان سيمينيو",
+    "no": "42"
+   },
+   {
+    "name_en": "Abdukodir Khusanov",
+    "name_ar": "عبد القادر خوسانوف",
+    "no": "45"
+   },
+   {
+    "name_en": "Phil Foden",
+    "name_ar": "فيل فودين",
+    "no": "47"
+   },
+   {
+    "name_en": "Rico Lewis",
+    "name_ar": "ريكو لويس",
+    "no": "82"
+   },
+   {
+    "name_en": "Jack Grealish",
+    "name_ar": "جاك غريليش",
+    "no": "18"
+   },
+   {
+    "name_en": "Claudio Echeverri",
+    "name_ar": "كلاوديو إتشيفيري",
+    "no": "30"
+   },
+   {
+    "name_en": "Sverre Nypan",
+    "name_ar": "سفير نيبان",
+    "no": "41"
+   },
+   {
+    "name_en": "Kalvin Phillips",
+    "name_ar": "كالفين فيليبس",
+    "no": "44"
+   },
+   {
+    "name_en": "Omar Marmoush",
+    "name_ar": "عمر مرموش",
+    "no": null
+   }
+  ],
+  "مانشستر يونايتد": [
+   {
+    "name_en": "Senne Lammens",
+    "name_ar": "سيني لامنس",
+    "no": "1"
+   },
+   {
+    "name_en": "Diogo Dalot",
+    "name_ar": "ديوغو دالوت",
+    "no": "2"
+   },
+   {
+    "name_en": "Noussair Mazraoui",
+    "name_ar": "نصير مزراوي",
+    "no": "3"
+   },
+   {
+    "name_en": "Matthijs de Ligt",
+    "name_ar": "ماتيس دي ليخت",
+    "no": "4"
+   },
+   {
+    "name_en": "Harry Maguire",
+    "name_ar": "هاري ماغواير",
+    "no": "5"
+   },
+   {
+    "name_en": "Lisandro Martínez",
+    "name_ar": "ليساندرو مارتينيز",
+    "no": "6"
+   },
+   {
+    "name_en": "Mason Mount",
+    "name_ar": "ماسون ماونت",
+    "no": "7"
+   },
+   {
+    "name_en": "Bruno Fernandes",
+    "name_ar": "برونو فيرنانديز",
+    "no": "8"
+   },
+   {
+    "name_en": "Marcus Rashford",
+    "name_ar": "ماركوس راشفورد",
+    "no": "9"
+   },
+   {
+    "name_en": "Matheus Cunha",
+    "name_ar": "ماتيوس كونيا",
+    "no": "10"
+   },
+   {
+    "name_en": "Joshua Zirkzee",
+    "name_ar": "جوشوا زيركزي",
+    "no": "11"
+   },
+   {
+    "name_en": "Karl Darlow",
+    "name_ar": "كارل دارلو",
+    "no": "12"
+   },
+   {
+    "name_en": "Patrick Dorgu",
+    "name_ar": "باتريك دورغو",
+    "no": "13"
+   },
+   {
+    "name_en": "Leny Yoro",
+    "name_ar": "ليني يورو",
+    "no": "15"
+   },
+   {
+    "name_en": "Amad Diallo",
+    "name_ar": "أماد ديالو",
+    "no": "16"
+   },
+   {
+    "name_en": "Andrey Santos",
+    "name_ar": "أندري سانتوس",
+    "no": "17"
+   },
+   {
+    "name_en": "Youri Tielemans",
+    "name_ar": "يوري تيليمانس",
+    "no": "18"
+   },
+   {
+    "name_en": "Bryan Mbeumo",
+    "name_ar": "بريان مبويمو",
+    "no": "19"
+   },
+   {
+    "name_en": "Carlos Baleba",
+    "name_ar": "كارلوس باليبا",
+    "no": "20"
+   },
+   {
+    "name_en": "Tom Heaton",
+    "name_ar": "توم هيتون",
+    "no": "22"
+   },
+   {
+    "name_en": "Luke Shaw",
+    "name_ar": "لوك شاو",
+    "no": "23"
+   },
+   {
+    "name_en": "Ayden Heaven",
+    "name_ar": "آيدن هيفن",
+    "no": "26"
+   },
+   {
+    "name_en": "Benjamin Šeško",
+    "name_ar": "بينجامين سيسكو",
+    "no": "30"
+   },
+   {
+    "name_en": "Kobbie Mainoo",
+    "name_ar": "كوبي ماينو",
+    "no": "37"
+   },
+   {
+    "name_en": "Tyler Fletcher",
+    "name_ar": "تايلر فلتشر",
+    "no": "39"
+   },
+   {
+    "name_en": "Harry Amass",
+    "name_ar": "هاري أماس",
+    "no": "41"
+   },
+   {
+    "name_en": "André Onana",
+    "name_ar": "أندريه أونانا",
+    "no": "24"
+   },
+   {
+    "name_en": "Altay Bayındır",
+    "name_ar": "ألتاي بايندير",
+    "no": null
+   }
+  ],
+  "ريال مدريد": [
+   {
+    "name_en": "Thibaut Courtois",
+    "name_ar": "تيبو كورتوا",
+    "no": "1"
+   },
+   {
+    "name_en": "Éder Militão",
+    "name_ar": "إيدر ميليتاو",
+    "no": "3"
+   },
+   {
+    "name_en": "Dean Huijsen",
+    "name_ar": "دين هاوسن",
+    "no": "4"
+   },
+   {
+    "name_en": "Jude Bellingham",
+    "name_ar": "جود بيلينغهام",
+    "no": "5"
+   },
+   {
+    "name_en": "Eduardo Camavinga",
+    "name_ar": "إدواردو كامافينغا",
+    "no": "6"
+   },
+   {
+    "name_en": "Vinícius Júnior",
+    "name_ar": "فينيسيوس جونيور",
+    "no": "7"
+   },
+   {
+    "name_en": "Federico Valverde",
+    "name_ar": "فيديريكو فالفيردي",
+    "no": "8"
+   },
+   {
+    "name_en": "Endrick",
+    "name_ar": "إندريك",
+    "no": "9"
+   },
+   {
+    "name_en": "Kylian Mbappé",
+    "name_ar": "كيليان مبابي",
+    "no": "10"
+   },
+   {
+    "name_en": "Rodrygo",
+    "name_ar": "رودريغو",
+    "no": "11"
+   },
+   {
+    "name_en": "Trent Alexander-Arnold",
+    "name_ar": "ترنت ألكسندر-أرنولد",
+    "no": "12"
+   },
+   {
+    "name_en": "Andriy Lunin",
+    "name_ar": "أندري لونين",
+    "no": "13"
+   },
+   {
+    "name_en": "Aurélien Tchouaméni",
+    "name_ar": "أوريلين تشواميني",
+    "no": "14"
+   },
+   {
+    "name_en": "Arda Güler",
+    "name_ar": "أردا غولر",
+    "no": "15"
+   },
+   {
+    "name_en": "Ibrahima Konaté",
+    "name_ar": "إبراهيما كوناتي",
+    "no": "16"
+   },
+   {
+    "name_en": "Marc Cucurella",
+    "name_ar": "مارك كوكورييا",
+    "no": "17"
+   },
+   {
+    "name_en": "Álvaro Carreras",
+    "name_ar": "ألفارو كاريراس",
+    "no": "18"
+   },
+   {
+    "name_en": "Carlos Espí",
+    "name_ar": "كارلوس إسبي",
+    "no": "19"
+   },
+   {
+    "name_en": "Bernardo Silva",
+    "name_ar": "برناردو سيلفا",
+    "no": "20"
+   },
+   {
+    "name_en": "Brahim Díaz",
+    "name_ar": "إبراهيم دياز",
+    "no": "21"
+   },
+   {
+    "name_en": "Antonio Rüdiger",
+    "name_ar": "أنطونيو روديغر",
+    "no": "22"
+   },
+   {
+    "name_en": "Ferland Mendy",
+    "name_ar": "فيرلاند ميندي",
+    "no": "23"
+   },
+   {
+    "name_en": "Denzel Dumfries",
+    "name_ar": "دنزل دومفريس",
+    "no": "24"
+   },
+   {
+    "name_en": "Yan Diomande",
+    "name_ar": "يان ديوماندي",
+    "no": "25"
+   },
+   {
+    "name_en": "Thiago Pitarch",
+    "name_ar": "تياغو بيتارش",
+    "no": "27"
+   }
+  ],
+  "باريس سان جيرمان": [
+   {
+    "name_en": "Achraf Hakimi",
+    "name_ar": "أشرف حكيمي",
+    "no": "2"
+   },
+   {
+    "name_en": "Lucas Beraldo",
+    "name_ar": "لوكاس بيرالدو",
+    "no": "4"
+   },
+   {
+    "name_en": "Marquinhos",
+    "name_ar": "ماركينيوس",
+    "no": "5"
+   },
+   {
+    "name_en": "Illia Zabarnyi",
+    "name_ar": "إيليا زابارني",
+    "no": "6"
+   },
+   {
+    "name_en": "Khvicha Kvaratskhelia",
+    "name_ar": "خفيتشا كفاراتسخيليا",
+    "no": "7"
+   },
+   {
+    "name_en": "Fabián Ruiz",
+    "name_ar": "فابيان رويز",
+    "no": "8"
+   },
+   {
+    "name_en": "Ferran Torres",
+    "name_ar": "فيران توريس",
+    "no": "9"
+   },
+   {
+    "name_en": "Ousmane Dembélé",
+    "name_ar": "عثمان ديمبيلي",
+    "no": "10"
+   },
+   {
+    "name_en": "Maghnes Akliouche",
+    "name_ar": "ماغنيس أكليوش",
+    "no": "11"
+   },
+   {
+    "name_en": "Lucas Digne",
+    "name_ar": "لوكا دين",
+    "no": "12"
+   },
+   {
+    "name_en": "Désiré Doué",
+    "name_ar": "ديزيري دوي",
+    "no": "14"
+   },
+   {
+    "name_en": "Alessandro Longoni",
+    "name_ar": "أليساندرو لونغوني",
+    "no": "16"
+   },
+   {
+    "name_en": "Vitinha",
+    "name_ar": "فيتينيا",
+    "no": "17"
+   },
+   {
+    "name_en": "Lucas Hernandez",
+    "name_ar": "لوكاس هيرنانديز",
+    "no": "21"
+   },
+   {
+    "name_en": "Mika Godts",
+    "name_ar": "ميكا غوتس",
+    "no": "22"
+   },
+   {
+    "name_en": "Senny Mayulu",
+    "name_ar": "سيني مايولو",
+    "no": "24"
+   },
+   {
+    "name_en": "Dro Fernández",
+    "name_ar": "درو فرنانديز",
+    "no": "27"
+   },
+   {
+    "name_en": "Lucas Chevalier",
+    "name_ar": "لوكاس شوفالييه",
+    "no": "30"
+   },
+   {
+    "name_en": "Warren Zaïre-Emery",
+    "name_ar": "وارن زائير إيمري",
+    "no": "33"
+   },
+   {
+    "name_en": "Matvey Safonov",
+    "name_ar": "ماتفي سافونوف",
+    "no": "39"
+   },
+   {
+    "name_en": "Quentin Ndjantou",
+    "name_ar": "كوانتين ندجانتو",
+    "no": "47"
+   },
+   {
+    "name_en": "Willian Pacho",
+    "name_ar": "ويليان باتشو",
+    "no": "51"
+   },
+   {
+    "name_en": "João Neves",
+    "name_ar": "جواو نيفيز",
+    "no": "87"
+   }
+  ],
+  "منتخب مصر": [
+   {
+    "name_en": "Mohamed El Shenawy",
+    "name_ar": "محمد الشناوي"
+   },
+   {
+    "name_en": "El Mahdy Soliman",
+    "name_ar": "مهدي سليمان"
+   },
+   {
+    "name_en": "Mostafa Shobeir",
+    "name_ar": "مصطفى شوبير"
+   },
+   {
+    "name_en": "Mohamed Alaa",
+    "name_ar": "محمد علاء"
+   },
+   {
+    "name_en": "Yasser Ibrahim",
+    "name_ar": "ياسر إبراهيم"
+   },
+   {
+    "name_en": "Mohamed Hany",
+    "name_ar": "محمد هاني"
+   },
+   {
+    "name_en": "Hossam Abdelmaguid",
+    "name_ar": "حسام عبد المجيد"
+   },
+   {
+    "name_en": "Ramy Rabia",
+    "name_ar": "رامي ربيعة"
+   },
+   {
+    "name_en": "Mohamed Abdelmonem",
+    "name_ar": "محمد عبد المنعم"
+   },
+   {
+    "name_en": "Ahmed Fatouh",
+    "name_ar": "أحمد أبو الفتوح"
+   },
+   {
+    "name_en": "Karim Hafez",
+    "name_ar": "كريم حافظ"
+   },
+   {
+    "name_en": "Tarek Alaa",
+    "name_ar": "طارق علاء"
+   },
+   {
+    "name_en": "Emam Ashour",
+    "name_ar": "إمام عاشور"
+   },
+   {
+    "name_en": "Mostafa Ziko",
+    "name_ar": "مصطفى زيكو"
+   },
+   {
+    "name_en": "Hamdy Fathy",
+    "name_ar": "حمدي فتحي"
+   },
+   {
+    "name_en": "Mohanad Lasheen",
+    "name_ar": "مهند لاشين"
+   },
+   {
+    "name_en": "Nabil Emad",
+    "name_ar": "نبيل عماد"
+   },
+   {
+    "name_en": "Marwan Attia",
+    "name_ar": "مروان عطية"
+   },
+   {
+    "name_en": "Mahmoud Saber",
+    "name_ar": "محمود صابر"
+   },
+   {
+    "name_en": "Hamza Abdelkarim",
+    "name_ar": "حمزة عبد الكريم"
+   },
+   {
+    "name_en": "Mohamed Salah",
+    "name_ar": "محمد صلاح"
+   },
+   {
+    "name_en": "Haissem Hassan",
+    "name_ar": "هيثم حسن"
+   },
+   {
+    "name_en": "Ibrahim Adel",
+    "name_ar": "إبراهيم عادل"
+   },
+   {
+    "name_en": "Omar Marmoush",
+    "name_ar": "عمر مرموش"
+   },
+   {
+    "name_en": "Trezeguet",
+    "name_ar": "محمود حسن تريزيجيه",
+    "aliases": [
+     "Trézéguet",
+     "Mahmoud Hassan",
+     "Mahmoud Hassan Trezeguet"
+    ]
+   }
+  ]
+ },
+ "coverage": {
+  "أبو قير للأسمدة": "0/13",
+  "الأهلي": "39/36",
+  "الاتحاد السكندري": "28/28",
+  "المصري": "7/32",
+  "المقاولون العرب": "9/28",
+  "بترول أسيوط": "18/30",
+  "سيراميكا كليوباترا": "13/33",
+  "إنبي": "11/31",
+  "الجونة": "24/30",
+  "القناة": "21/31",
+  "غزل المحلة": "8/32",
+  "مودرن سبورت": "33/32",
+  "البنك الأهلي": "11/28",
+  "بتروجيت": "15/27",
+  "بيراميدز": "30/32",
+  "سموحة": "9/0",
+  "طلائع الجيش": "20/30",
+  "وادي دجلة": "28/32",
+  "زد": "28/36",
+  "الزمالك": "32/35"
+ },
+ "aliases": {
+  "Trézéguet": "Trezeguet",
+  "Mahmoud Hassan": "Trezeguet"
+ }
+}
