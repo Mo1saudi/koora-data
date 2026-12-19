@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:57:00+02:00",
+ "updated": "2026-12-19T16:00:00+02:00",
  "source": "أسماء وشعارات: egy-teams.json (thesportsdb) — تشكيلات: ESPN roster (caf.champions) + filgoal للأندية الصغيرة — مباريات: koora-egypt-league.json — بطولات: Transfermarkt عبر trophies.json",
  "note": "محدّث: founded + stadium لكل الـ20 نادي من إنفوبوكس ويكيبيديا. بطولات الأهلي وبيراميدز متحققة من جدول ويكيبيديا؛ الزمالك والمصري من ترانسفير ماركت ولسه محتاجين تحقق. التشكيلات من ESPN/filgoal، والمباريات من ملف الدوري الحالي (دورين بس).",
  "count": 20,
@@ -180,7 +180,10 @@
      "position": "Midfielder",
      "position_ar": "",
      "age": 29,
-     "photo": ""
+     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Aliou%20Dieng%20VS%20C.F.%20Monterrey%20in%202021%20FIFA%20Club%20World%20Cup.jpg?width=400",
+     "photo_source": "wikimedia_commons",
+     "photo_credit": "Wikimedia Commons: Aliou Dieng VS C.F. Monterrey in 2021 FIFA Club World Cup.jpg",
+     "dob": "1997-10-16"
     },
     {
      "name_en": "Hussein El Shahat",
@@ -199,7 +202,10 @@
      "position": "Midfielder",
      "position_ar": "",
      "age": 27,
-     "photo": ""
+     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mohamed%20Ali%20Ben%20Romdhane.jpg?width=400",
+     "photo_source": "wikimedia_commons",
+     "photo_credit": "Wikimedia Commons: Mohamed Ali Ben Romdhane.jpg",
+     "dob": "1999-09-06"
     },
     {
      "name_en": "Emam Ashour",
@@ -239,7 +245,10 @@
      "position": "Midfielder",
      "position_ar": "",
      "age": 32,
-     "photo": ""
+     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Trezeguet%20Argentina%20v%20Egypt%207%20July%202026-008.jpg?width=400",
+     "photo_source": "wikimedia_commons",
+     "photo_credit": "Wikimedia Commons: Trezeguet Argentina v Egypt 7 July 2026-008.jpg",
+     "dob": "1994-10-01"
     },
     {
      "name_en": "Mohamed Sherif",
@@ -248,7 +257,10 @@
      "position": "Forward",
      "position_ar": "",
      "age": 30,
-     "photo": ""
+     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mohamed%20Sherif.png?width=400",
+     "photo_source": "wikimedia_commons",
+     "photo_credit": "Wikimedia Commons: Mohamed Sherif.png",
+     "dob": "1996-02-04"
     },
     {
      "name_en": "Taher Mohamed",
