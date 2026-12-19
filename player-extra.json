@@ -1,0 +1,6693 @@
+{
+ "updated": "2026-12-19T18:16:48+02:00",
+ "players": {
+  "Mohamed El Shenawy": {
+   "nationality": "مصري",
+   "age": 38,
+   "height": 191,
+   "position": "حارس مرمى",
+   "market_value": "€400K",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.3
+    },
+    {
+     "date": "2026-09-15",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-09-09",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-05-28",
+     "opponent": "روسيا",
+     "competition": "مباراة ودية",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-03-27",
+     "opponent": "السعودية",
+     "competition": "مباراة ودية",
+     "rating": 6.5
+    }
+   ]
+  },
+  "Yassin Marei": {
+   "nationality": "مصري",
+   "age": 25,
+   "height": 180,
+   "position": "قلب دفاع",
+   "market_value": "€600K",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    },
+    {
+     "date": "2026-10-21",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 4.8
+    },
+    {
+     "date": "2026-10-11",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-09-15",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    }
+   ]
+  },
+  "Achraf Dari": {
+   "nationality": "مغربي",
+   "age": 27,
+   "height": 188,
+   "position": "قلب دفاع",
+   "market_value": "€1.00M",
+   "recent": [
+    {
+     "date": "2026-12-10",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "أسكو كارا",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 8.2
+    },
+    {
+     "date": "2026-11-29",
+     "opponent": "بريميرو دي أغوستو",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 7.7
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.4
+    },
+    {
+     "date": "2026-10-21",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    }
+   ]
+  },
+  "Ahmed Eid": {
+   "nationality": "مصري",
+   "age": 25,
+   "height": 178,
+   "position": "ظهير أيمن",
+   "market_value": "€150K",
+   "recent": [
+    {
+     "date": "2026-10-29",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.5
+    },
+    {
+     "date": "2026-03-05",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-02-03",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-01-31",
+     "opponent": "يانغ أفريكانز",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 6.2
+    },
+    {
+     "date": "2025-12-29",
+     "opponent": "أنغولا",
+     "competition": "كأس الأمم الأفريقية",
+     "rating": 6.5
+    }
+   ]
+  },
+  "Hady Reyad": {
+   "nationality": "مصري",
+   "age": 28,
+   "height": 187,
+   "position": "قلب دفاع",
+   "market_value": "€700K",
+   "recent": [
+    {
+     "date": "2026-10-29",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.7
+    },
+    {
+     "date": "2026-09-15",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-09-09",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    },
+    {
+     "date": "2026-08-28",
+     "opponent": "زد",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.3
+    },
+    {
+     "date": "2026-08-23",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    }
+   ]
+  },
+  "Yasser Ibrahim": {
+   "nationality": "مصري",
+   "age": 33,
+   "height": 185,
+   "position": "قلب دفاع",
+   "market_value": "€250K",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "أسكو كارا",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 8.9
+    },
+    {
+     "date": "2026-11-29",
+     "opponent": "بريميرو دي أغوستو",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    }
+   ]
+  },
+  "Taher Mohamed": {
+   "nationality": "مصري",
+   "age": 29,
+   "height": 186,
+   "position": "جناح أيمن",
+   "market_value": "€450K",
+   "recent": [
+    {
+     "date": "2026-11-29",
+     "opponent": "بريميرو دي أغوستو",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 9.0
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-09-03",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-08-28",
+     "opponent": "زد",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.9
+    },
+    {
+     "date": "2026-08-23",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    }
+   ]
+  },
+  "Ahmed Reda Hashem": {
+   "nationality": "مصري",
+   "age": 26,
+   "height": 185,
+   "position": "وسط ملعب",
+   "market_value": "€500K",
+   "recent": [
+    {
+     "date": "2026-09-15",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-09-09",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-08-28",
+     "opponent": "زد",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-05-29",
+     "opponent": "الاتحاد السكندري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-05-22",
+     "opponent": "فاركو",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    }
+   ]
+  },
+  "Soufiane Benjdida": {
+   "nationality": "مغربي",
+   "age": 25,
+   "height": 178,
+   "position": "مهاجم صريح",
+   "market_value": "€2.20M",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.9
+    },
+    {
+     "date": "2026-10-11",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-09-15",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.3
+    },
+    {
+     "date": "2026-09-09",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    }
+   ]
+  },
+  "Monsef Bakrar": {
+   "nationality": "جزائري",
+   "age": 25,
+   "height": 183,
+   "position": "مهاجم صريح",
+   "market_value": "€3.00M",
+   "recent": [
+    {
+     "date": "2026-11-23",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-11-17",
+     "opponent": "توغو",
+     "competition": "تصفيات كأس الأمم الأفريقية",
+     "rating": 5.8
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    },
+    {
+     "date": "2026-10-21",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-10-11",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    }
+   ]
+  },
+  "Karim El Debes": {
+   "nationality": "مصري",
+   "age": 23,
+   "height": 176,
+   "position": "ظهير أيسر",
+   "market_value": "€200K",
+   "recent": [
+    {
+     "date": "2026-08-23",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-05-20",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-05-05",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.5
+    },
+    {
+     "date": "2026-05-01",
+     "opponent": "المصري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-04-22",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    }
+   ]
+  },
+  "Akram Tawfik": {
+   "nationality": "مصري",
+   "age": 29,
+   "height": 183,
+   "position": "وسط مدافع",
+   "market_value": "€800K",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.8
+    },
+    {
+     "date": "2026-11-29",
+     "opponent": "بريميرو دي أغوستو",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    }
+   ]
+  },
+  "Marwan Attia": {
+   "nationality": "مصري",
+   "age": 28,
+   "height": 176,
+   "position": "وسط ملعب",
+   "market_value": "€2.48M",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.4
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "أسكو كارا",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 7.8
+    },
+    {
+     "date": "2026-11-29",
+     "opponent": "بريميرو دي أغوستو",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 8.2
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-11-17",
+     "opponent": "مالاوي",
+     "competition": "تصفيات كأس الأمم الأفريقية",
+     "rating": 7.3
+    }
+   ]
+  },
+  "Hussein El Shahat": {
+   "nationality": "مصري",
+   "age": 34,
+   "height": 171,
+   "position": "جناح أيسر",
+   "market_value": "€250K",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.3
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "أسكو كارا",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 7.3
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    }
+   ]
+  },
+  "Omar El Saaiy": {
+   "nationality": "مصري",
+   "age": 23,
+   "height": 182,
+   "position": "وسط ملعب",
+   "market_value": "€500K"
+  },
+  "Achraf Bencharki": {
+   "nationality": "مغربي",
+   "age": 32,
+   "height": 176,
+   "position": "جناح أيسر",
+   "market_value": "€2.20M",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.0
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "أسكو كارا",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 7.9
+    },
+    {
+     "date": "2026-11-29",
+     "opponent": "بريميرو دي أغوستو",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 8.2
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    }
+   ]
+  },
+  "Ali Mahmoud": {
+   "nationality": "مصري",
+   "age": 21,
+   "position": "وسط ملعب",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.5
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.3
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "أسكو كارا",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-11-29",
+     "opponent": "بريميرو دي أغوستو",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 8.4
+    },
+    {
+     "date": "2026-09-09",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    }
+   ]
+  },
+  "Emam Ashour": {
+   "nationality": "مصري",
+   "age": 28,
+   "height": 180,
+   "position": "وسط ملعب",
+   "market_value": "€5.00M",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.1
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "أسكو كارا",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-10-21",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    }
+   ]
+  },
+  "Tawfik Mohamed": {
+   "nationality": "مصري",
+   "age": 26,
+   "position": "مدافع",
+   "market_value": "€426K",
+   "recent": [
+    {
+     "date": "2026-11-29",
+     "opponent": "بريميرو دي أغوستو",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.4
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.3
+    },
+    {
+     "date": "2026-10-21",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-10-11",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.4
+    }
+   ]
+  },
+  "Zizo": {
+   "nationality": "مصري",
+   "age": 30,
+   "height": 175,
+   "position": "جناح أيمن",
+   "market_value": "€3.50M",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.0
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "أسكو كارا",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-11-29",
+     "opponent": "بريميرو دي أغوستو",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 7.3
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    }
+   ]
+  },
+  "Amr El Gazar": {
+   "nationality": "مصري",
+   "age": 27,
+   "height": 181,
+   "position": "قلب دفاع",
+   "market_value": "€550K",
+   "recent": [
+    {
+     "date": "2026-09-09",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-09-03",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.8
+    },
+    {
+     "date": "2026-08-28",
+     "opponent": "زد",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.3
+    },
+    {
+     "date": "2026-08-23",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    }
+   ]
+  },
+  "Aqtay Abdallah": {
+   "nationality": "مصري",
+   "age": 23,
+   "height": 182,
+   "position": "مهاجم صريح",
+   "market_value": "€450K",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "أسكو كارا",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 7.4
+    },
+    {
+     "date": "2026-11-29",
+     "opponent": "بريميرو دي أغوستو",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 5.9
+    },
+    {
+     "date": "2026-05-01",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    }
+   ]
+  },
+  "Karim Fouad": {
+   "nationality": "مصري",
+   "age": 27,
+   "height": 174,
+   "position": "ظهير أيسر",
+   "market_value": "€200K",
+   "recent": [
+    {
+     "date": "2026-12-10",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "أسكو كارا",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 7.7
+    },
+    {
+     "date": "2026-11-29",
+     "opponent": "بريميرو دي أغوستو",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 7.3
+    },
+    {
+     "date": "2026-09-15",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-08-23",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    }
+   ]
+  },
+  "Reda Slim": {
+   "nationality": "مغربي",
+   "age": 27,
+   "height": 176,
+   "position": "جناح أيمن",
+   "market_value": "€900K",
+   "recent": [
+    {
+     "date": "2026-05-24",
+     "opponent": "ماميلودي صنداونز",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-05-17",
+     "opponent": "ماميلودي صنداونز",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 5.9
+    },
+    {
+     "date": "2026-04-18",
+     "opponent": "نهضة بركان",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-04-11",
+     "opponent": "نهضة بركان",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-03-21",
+     "opponent": "بيراميدز",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 8.3
+    }
+   ]
+  },
+  "Mohamed Hany": {
+   "nationality": "مصري",
+   "age": 30,
+   "height": 180,
+   "position": "ظهير أيمن",
+   "market_value": "€1.50M",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.2
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "أسكو كارا",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 7.7
+    },
+    {
+     "date": "2026-11-29",
+     "opponent": "بريميرو دي أغوستو",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 7.7
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    }
+   ]
+  },
+  "Mostafa Shobeir": {
+   "nationality": "مصري",
+   "age": 26,
+   "height": 195,
+   "position": "حارس مرمى",
+   "recent": [
+    {
+     "date": "2026-12-10",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "أسكو كارا",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 7.3
+    },
+    {
+     "date": "2026-11-29",
+     "opponent": "بريميرو دي أغوستو",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 7.5
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.3
+    },
+    {
+     "date": "2026-11-17",
+     "opponent": "مالاوي",
+     "competition": "تصفيات كأس الأمم الأفريقية",
+     "rating": 7.3
+    }
+   ]
+  },
+  "Hamza Alaa": {
+   "nationality": "مصري",
+   "age": 25,
+   "height": 189,
+   "position": "حارس مرمى",
+   "market_value": "€75K"
+  },
+  "Ahmed Nabil Koka": {
+   "nationality": "مصري",
+   "age": 25,
+   "height": 178,
+   "position": "وسط مدافع",
+   "market_value": "€1.20M",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-09-09",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.7
+    },
+    {
+     "date": "2026-09-03",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    }
+   ]
+  },
+  "Omar Moawad": {
+   "nationality": "مصري",
+   "age": 20,
+   "height": 174,
+   "position": "جناح أيمن",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.9
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "أسكو كارا",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-05-05",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    }
+   ]
+  },
+  "Mohamed Raafat": {
+   "nationality": "مصري",
+   "age": 21,
+   "height": 187,
+   "position": "مهاجم صريح"
+  },
+  "Mohamed Abdallah El Hadad": {
+   "nationality": "مصري",
+   "age": 21,
+   "height": 180,
+   "position": "جناح أيمن",
+   "market_value": "€150K",
+   "recent": [
+    {
+     "date": "2026-05-01",
+     "opponent": "المصري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.8
+    },
+    {
+     "date": "2026-04-22",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-04-11",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.9
+    },
+    {
+     "date": "2026-02-05",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-01-28",
+     "opponent": "المصري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    }
+   ]
+  },
+  "Mahmoud Salah": {
+   "nationality": "مصري",
+   "age": 19,
+   "height": 177,
+   "position": "جناح أيسر",
+   "market_value": "€600K",
+   "recent": [
+    {
+     "date": "2026-12-10",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "أسكو كارا",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-11-29",
+     "opponent": "بريميرو دي أغوستو",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-05-29",
+     "opponent": "حرس الحدود",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.9
+    },
+    {
+     "date": "2026-05-23",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    }
+   ]
+  },
+  "Mohamed Awad": {
+   "nationality": "مصري",
+   "age": 34,
+   "height": 184,
+   "position": "حارس مرمى",
+   "market_value": "€100K",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-12-09",
+     "opponent": "المصري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.8
+    },
+    {
+     "date": "2026-12-04",
+     "opponent": "مولودية الجزائر",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.8
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "النادي الإفريقي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.7
+    }
+   ]
+  },
+  "Mohamed Sobhy": {
+   "nationality": "مصري",
+   "age": 27,
+   "height": 185,
+   "position": "حارس مرمى",
+   "market_value": "€250K",
+   "recent": [
+    {
+     "date": "2026-03-22",
+     "opponent": "أسيوتو",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 5.8
+    },
+    {
+     "date": "2026-03-14",
+     "opponent": "أسيوتو",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-03-01",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.2
+    },
+    {
+     "date": "2026-02-04",
+     "opponent": "كهرباء الإسماعيلية",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-02-01",
+     "opponent": "المصري",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 6.3
+    }
+   ]
+  },
+  "Mahmoud El Shenawy": {
+   "nationality": "مصري",
+   "age": 22,
+   "height": 193,
+   "position": "حارس مرمى",
+   "market_value": "€25K"
+  },
+  "Omar Gaber": {
+   "nationality": "مصري",
+   "age": 34,
+   "height": 174,
+   "position": "ظهير أيمن",
+   "market_value": "€100K",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-12-09",
+     "opponent": "المصري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-12-04",
+     "opponent": "مولودية الجزائر",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "النادي الإفريقي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 8.0
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "الجونة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.3
+    }
+   ]
+  },
+  "Mahmoud El-Wensh": {
+   "nationality": "مصري",
+   "age": 31,
+   "height": 184,
+   "position": "قلب دفاع",
+   "market_value": "€600K",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-12-04",
+     "opponent": "مولودية الجزائر",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "النادي الإفريقي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.5
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "الجونة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-10-28",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    }
+   ]
+  },
+  "Ahmed Fatouh": {
+   "nationality": "مصري",
+   "age": 28,
+   "height": 177,
+   "position": "ظهير أيسر",
+   "market_value": "€1.00M",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.3
+    },
+    {
+     "date": "2026-12-09",
+     "opponent": "المصري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.3
+    },
+    {
+     "date": "2026-12-04",
+     "opponent": "مولودية الجزائر",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "النادي الإفريقي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.8
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "الجونة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    }
+   ]
+  },
+  "Mostafa El Zenary": {
+   "nationality": "مصري",
+   "age": 27,
+   "height": 185,
+   "position": "قلب دفاع",
+   "market_value": "€300K",
+   "recent": [
+    {
+     "date": "2026-10-20",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-05-29",
+     "opponent": "الاتحاد السكندري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-05-22",
+     "opponent": "فاركو",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-05-17",
+     "opponent": "الجونة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-05-13",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    }
+   ]
+  },
+  "Mahmoud Bentayg": {
+   "nationality": "مغربي",
+   "age": 27,
+   "height": 181,
+   "position": "ظهير أيسر",
+   "market_value": "€1.20M",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-12-09",
+     "opponent": "المصري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-12-04",
+     "opponent": "مولودية الجزائر",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-10-11",
+     "opponent": "الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-09-16",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.0
+    }
+   ]
+  },
+  "Ahmed Hossam": {
+   "nationality": "مصري",
+   "age": 25,
+   "height": 184,
+   "position": "قلب دفاع",
+   "market_value": "€150K",
+   "recent": [
+    {
+     "date": "2026-12-09",
+     "opponent": "المصري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.0
+    }
+   ]
+  },
+  "Mohamed Ismail": {
+   "nationality": "مصري",
+   "age": 27,
+   "height": 180,
+   "position": "قلب دفاع",
+   "market_value": "€1.50M",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-12-04",
+     "opponent": "مولودية الجزائر",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.3
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "النادي الإفريقي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "الجونة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.4
+    },
+    {
+     "date": "2026-10-28",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.5
+    }
+   ]
+  },
+  "Ahmed Khodary": {
+   "nationality": "مصري",
+   "age": 21,
+   "position": "ظهير أيسر",
+   "recent": [
+    {
+     "date": "2026-02-08",
+     "opponent": "زيسكو يونايتد",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-02-04",
+     "opponent": "كهرباء الإسماعيلية",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-02-01",
+     "opponent": "المصري",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-01-28",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.5
+    }
+   ]
+  },
+  "Mohamed Farag": {
+   "nationality": "مصري",
+   "age": 18,
+   "position": "ظهير أيمن",
+   "recent": [
+    {
+     "date": "2026-10-20",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    }
+   ]
+  },
+  "Abdallah Said": {
+   "nationality": "مصري",
+   "age": 41,
+   "height": 176,
+   "position": "وسط ملعب",
+   "market_value": "€75K",
+   "recent": [
+    {
+     "date": "2026-12-09",
+     "opponent": "المصري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.4
+    },
+    {
+     "date": "2026-12-04",
+     "opponent": "مولودية الجزائر",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "النادي الإفريقي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.5
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "الجونة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.5
+    },
+    {
+     "date": "2026-10-28",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    }
+   ]
+  },
+  "Ahmed Esho": {
+   "nationality": "مصري",
+   "age": 23,
+   "height": 179,
+   "position": "جناح أيمن",
+   "market_value": "€200K",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-12-09",
+     "opponent": "المصري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "النادي الإفريقي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 5.9
+    },
+    {
+     "date": "2026-10-28",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.4
+    }
+   ]
+  },
+  "Mohamed Shehata": {
+   "nationality": "مصري",
+   "age": 25,
+   "height": 170,
+   "position": "وسط ملعب",
+   "market_value": "€1.80M",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.9
+    },
+    {
+     "date": "2026-12-09",
+     "opponent": "المصري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.5
+    },
+    {
+     "date": "2026-12-04",
+     "opponent": "مولودية الجزائر",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "النادي الإفريقي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.8
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "الجونة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.3
+    }
+   ]
+  },
+  "Mahmoud Gehad": {
+   "nationality": "مصري",
+   "age": 25,
+   "height": 185,
+   "position": "وسط مدافع",
+   "market_value": "€100K",
+   "recent": [
+    {
+     "date": "2026-10-20",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    }
+   ]
+  },
+  "Mohamed El Sayed": {
+   "nationality": "مصري",
+   "age": 20,
+   "height": 181,
+   "position": "وسط ملعب",
+   "market_value": "€500K",
+   "recent": [
+    {
+     "date": "2026-09-08",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-08-31",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    },
+    {
+     "date": "2026-08-26",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.4
+    },
+    {
+     "date": "2026-08-21",
+     "opponent": "الاتحاد السكندري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-05-20",
+     "opponent": "سيراميكا كليوباترا",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    }
+   ]
+  },
+  "Ahmed Rabie": {
+   "nationality": "مصري",
+   "age": 25,
+   "height": 185,
+   "position": "وسط مدافع",
+   "market_value": "€350K",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-12-09",
+     "opponent": "المصري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-12-04",
+     "opponent": "مولودية الجزائر",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "النادي الإفريقي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 5.9
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "الجونة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    }
+   ]
+  },
+  "El Sayed Osama": {
+   "nationality": "مصري",
+   "age": 20,
+   "height": 183,
+   "position": "قلب دفاع",
+   "market_value": "€100K",
+   "recent": [
+    {
+     "date": "2026-12-09",
+     "opponent": "المصري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-05-20",
+     "opponent": "سيراميكا كليوباترا",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    },
+    {
+     "date": "2026-02-11",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.4
+    },
+    {
+     "date": "2026-02-08",
+     "opponent": "زيسكو يونايتد",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-02-04",
+     "opponent": "كهرباء الإسماعيلية",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.7
+    }
+   ]
+  },
+  "Youssef Wael": {
+   "nationality": "مصري",
+   "age": 21,
+   "position": "وسط ملعب",
+   "recent": [
+    {
+     "date": "2026-03-11",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-02-08",
+     "opponent": "زيسكو يونايتد",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-02-04",
+     "opponent": "كهرباء الإسماعيلية",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    }
+   ]
+  },
+  "Ahmed Safwat": {
+   "nationality": "مصري",
+   "age": 17,
+   "position": "صانع ألعاب",
+   "recent": [
+    {
+     "date": "2026-12-01",
+     "opponent": "كولومبيا تحت 17",
+     "competition": "كأس العالم تحت 17",
+     "rating": 5.9
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "بنما تحت 17",
+     "competition": "كأس العالم تحت 17",
+     "rating": 8.6
+    },
+    {
+     "date": "2026-11-22",
+     "opponent": "قطر تحت 17",
+     "competition": "كأس العالم تحت 17",
+     "rating": 8.5
+    },
+    {
+     "date": "2026-11-19",
+     "opponent": "اليونان تحت 17",
+     "competition": "كأس العالم تحت 17",
+     "rating": 7.5
+    }
+   ]
+  },
+  "Chico Banza": {
+   "nationality": "أنغولي",
+   "age": 28,
+   "height": 182,
+   "position": "جناح أيسر",
+   "market_value": "€800K",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-12-09",
+     "opponent": "المصري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.7
+    },
+    {
+     "date": "2026-12-04",
+     "opponent": "مولودية الجزائر",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.5
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "النادي الإفريقي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 8.1
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "الجونة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.3
+    }
+   ]
+  },
+  "Oday Dabbagh": {
+   "nationality": "فلسطيني",
+   "age": 28,
+   "height": 183,
+   "position": "جناح أيمن",
+   "market_value": "€1.80M",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "النادي الإفريقي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "الجونة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.8
+    },
+    {
+     "date": "2026-10-28",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.3
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    }
+   ]
+  },
+  "Hossam Ashraf": {
+   "nationality": "مصري",
+   "age": 25,
+   "position": "مهاجم صريح",
+   "market_value": "€250K",
+   "recent": [
+    {
+     "date": "2026-11-28",
+     "opponent": "النادي الإفريقي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-10-28",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-10-11",
+     "opponent": "الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    },
+    {
+     "date": "2026-09-16",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    }
+   ]
+  },
+  "Nasser Mansi": {
+   "nationality": "مصري",
+   "age": 29,
+   "height": 183,
+   "position": "مهاجم صريح",
+   "market_value": "€1.00M",
+   "recent": [
+    {
+     "date": "2026-12-09",
+     "opponent": "المصري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-12-04",
+     "opponent": "مولودية الجزائر",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 6.1
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "الجونة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    },
+    {
+     "date": "2026-08-31",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.9
+    },
+    {
+     "date": "2026-08-26",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    }
+   ]
+  },
+  "Adam Kaied": {
+   "nationality": "فلسطيني",
+   "age": 24,
+   "height": 177,
+   "position": "وسط ملعب",
+   "market_value": "€200K",
+   "recent": [
+    {
+     "date": "2026-11-28",
+     "opponent": "النادي الإفريقي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "الجونة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-08-31",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-08-26",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-08-21",
+     "opponent": "الاتحاد السكندري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    }
+   ]
+  },
+  "Ahmed Jafeli": {
+   "nationality": "تونسي",
+   "age": 23,
+   "position": "جناح أيسر",
+   "market_value": "€75K"
+  },
+  "Amr Nasser": {
+   "nationality": "مصري",
+   "age": 27,
+   "height": 183,
+   "position": "مهاجم صريح",
+   "market_value": "€200K"
+  },
+  "Ahmed Sherif": {
+   "nationality": "مصري",
+   "age": 23,
+   "height": 184,
+   "position": "جناح أيسر",
+   "market_value": "€250K",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-12-09",
+     "opponent": "المصري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-12-04",
+     "opponent": "مولودية الجزائر",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.7
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "النادي الإفريقي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "الجونة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    }
+   ]
+  },
+  "Moaz Ibrahim": {
+   "nationality": "مصري",
+   "position": "مهاجم",
+   "recent": [
+    {
+     "date": "2026-11-23",
+     "opponent": "الجونة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    }
+   ]
+  },
+  "Ahmed El Shenawy": {
+   "nationality": "مصري",
+   "age": 35,
+   "height": 188,
+   "position": "حارس مرمى",
+   "market_value": "€300K",
+   "recent": [
+    {
+     "date": "2026-12-18",
+     "opponent": "الهلال السوداني",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-12-14",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.0
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "هورويا",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "المغرب الفاسي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.1
+    }
+   ]
+  },
+  "Mahmoud Gad": {
+   "nationality": "مصري",
+   "age": 28,
+   "height": 191,
+   "position": "حارس مرمى",
+   "market_value": "€400K",
+   "recent": [
+    {
+     "date": "2026-02-14",
+     "opponent": "باور دايناموز",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-02-08",
+     "opponent": "ريفرز يونايتد",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.3
+    }
+   ]
+  },
+  "Hazem Gamal": {
+   "nationality": "مصري",
+   "age": 21,
+   "height": 189,
+   "position": "حارس مرمى"
+  },
+  "Ziad Haytham": {
+   "nationality": "مصري",
+   "age": 20,
+   "position": "حارس مرمى",
+   "market_value": "€50K"
+  },
+  "Mohamed Chibi": {
+   "nationality": "مغربي",
+   "age": 33,
+   "height": 179,
+   "position": "ظهير أيمن",
+   "market_value": "€1.00M",
+   "recent": [
+    {
+     "date": "2026-12-18",
+     "opponent": "الهلال السوداني",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.9
+    },
+    {
+     "date": "2026-12-14",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.7
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.7
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "هورويا",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 8.4
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "المغرب الفاسي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.7
+    }
+   ]
+  },
+  "Karim Hafez": {
+   "nationality": "مصري",
+   "age": 30,
+   "height": 174,
+   "position": "ظهير أيسر",
+   "market_value": "€800K",
+   "recent": [
+    {
+     "date": "2026-12-18",
+     "opponent": "الهلال السوداني",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-12-14",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "هورويا",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.2
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "المغرب الفاسي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.7
+    }
+   ]
+  },
+  "Ahmed Samy": {
+   "nationality": "مصري",
+   "age": 34,
+   "height": 184,
+   "position": "قلب دفاع",
+   "market_value": "€350K",
+   "recent": [
+    {
+     "date": "2026-12-18",
+     "opponent": "الهلال السوداني",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 8.1
+    },
+    {
+     "date": "2026-12-14",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "هورويا",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "المغرب الفاسي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.1
+    }
+   ]
+  },
+  "Mohamed Hamdy": {
+   "nationality": "مصري",
+   "age": 31,
+   "height": 174,
+   "position": "ظهير أيسر",
+   "market_value": "€1.20M",
+   "recent": [
+    {
+     "date": "2026-09-09",
+     "opponent": "الجونة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-01-05",
+     "opponent": "بنين",
+     "competition": "كأس الأمم الأفريقية",
+     "rating": 6.3
+    },
+    {
+     "date": "2025-12-26",
+     "opponent": "جنوب أفريقيا",
+     "competition": "كأس الأمم الأفريقية",
+     "rating": 7.7
+    },
+    {
+     "date": "2025-12-22",
+     "opponent": "زيمبابوي",
+     "competition": "كأس الأمم الأفريقية",
+     "rating": 8.3
+    }
+   ]
+  },
+  "Osama Galal": {
+   "nationality": "مصري",
+   "age": 29,
+   "height": 184,
+   "position": "قلب دفاع",
+   "market_value": "€400K",
+   "recent": [
+    {
+     "date": "2026-08-31",
+     "opponent": "المصري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-05-10",
+     "opponent": "زد",
+     "competition": "كأس مصر",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-05-05",
+     "opponent": "سيراميكا كليوباترا",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-05-01",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-04-27",
+     "opponent": "الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.5
+    }
+   ]
+  },
+  "Mahmoud Marei": {
+   "nationality": "مصري",
+   "age": 28,
+   "height": 185,
+   "position": "قلب دفاع",
+   "market_value": "€1.50M",
+   "recent": [
+    {
+     "date": "2026-12-18",
+     "opponent": "الهلال السوداني",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.3
+    },
+    {
+     "date": "2026-12-14",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "هورويا",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "المغرب الفاسي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    }
+   ]
+  },
+  "Eyad El Askalany": {
+   "nationality": "مصري",
+   "age": 21,
+   "height": 179,
+   "position": "قلب دفاع",
+   "market_value": "€350K",
+   "recent": [
+    {
+     "date": "2026-12-10",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.4
+    },
+    {
+     "date": "2026-10-12",
+     "opponent": "سيراميكا كليوباترا",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    },
+    {
+     "date": "2026-09-17",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.4
+    },
+    {
+     "date": "2026-09-09",
+     "opponent": "الجونة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    }
+   ]
+  },
+  "Ahmed Tawfik": {
+   "nationality": "مصري",
+   "age": 35,
+   "height": 175,
+   "position": "وسط مدافع",
+   "market_value": "€75K",
+   "recent": [
+    {
+     "date": "2026-12-10",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "هورويا",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 5.9
+    },
+    {
+     "date": "2026-03-14",
+     "opponent": "الجيش الملكي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-03-09",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-02-14",
+     "opponent": "باور دايناموز",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.2
+    }
+   ]
+  },
+  "Nasser Maher": {
+   "nationality": "مصري",
+   "age": 29,
+   "height": 172,
+   "position": "صانع ألعاب",
+   "market_value": "€1.80M",
+   "recent": [
+    {
+     "date": "2026-12-18",
+     "opponent": "الهلال السوداني",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-12-14",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.4
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "هورويا",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "المغرب الفاسي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 6.2
+    }
+   ]
+  },
+  "Walid El Karti": {
+   "nationality": "مغربي",
+   "age": 32,
+   "height": 184,
+   "position": "وسط ملعب",
+   "market_value": "€800K",
+   "recent": [
+    {
+     "date": "2026-12-18",
+     "opponent": "الهلال السوداني",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-12-14",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "وادي دجلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.0
+    }
+   ]
+  },
+  "Youssef Ibrahim Obama": {
+   "nationality": "مصري",
+   "age": 31,
+   "height": 178,
+   "position": "مهاجم صريح",
+   "market_value": "€350K",
+   "recent": [
+    {
+     "date": "2026-12-18",
+     "opponent": "الهلال السوداني",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-12-14",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.0
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "هورويا",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.9
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "المغرب الفاسي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 6.6
+    }
+   ]
+  },
+  "Ewerton Paixao Da Silva": {
+   "nationality": "برازيلي",
+   "age": 29,
+   "height": 175,
+   "position": "جناح أيسر",
+   "market_value": "€1.50M",
+   "recent": [
+    {
+     "date": "2026-12-18",
+     "opponent": "الهلال السوداني",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 5.9
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "المغرب الفاسي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-08-22",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    },
+    {
+     "date": "2026-05-01",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.8
+    },
+    {
+     "date": "2026-04-03",
+     "opponent": "إنبي",
+     "competition": "كأس مصر",
+     "rating": 5.8
+    }
+   ]
+  },
+  "Mahmoud Saber": {
+   "nationality": "مصري",
+   "age": 25,
+   "height": 170,
+   "position": "صانع ألعاب",
+   "market_value": "€1.80M",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.3
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "هورويا",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "المغرب الفاسي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.8
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-11-17",
+     "opponent": "مالاوي",
+     "competition": "تصفيات كأس الأمم الأفريقية",
+     "rating": 6.7
+    }
+   ]
+  },
+  "Mohanad Lashin": {
+   "nationality": "مصري",
+   "age": 30,
+   "height": 180,
+   "position": "وسط مدافع",
+   "market_value": "€3.00M",
+   "recent": [
+    {
+     "date": "2026-12-18",
+     "opponent": "الهلال السوداني",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.2
+    },
+    {
+     "date": "2026-12-14",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.8
+    },
+    {
+     "date": "2026-11-17",
+     "opponent": "مالاوي",
+     "competition": "تصفيات كأس الأمم الأفريقية",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-11-13",
+     "opponent": "مالاوي",
+     "competition": "تصفيات كأس الأمم الأفريقية",
+     "rating": 7.5
+    }
+   ]
+  },
+  "Ahmed Fawzy": {
+   "nationality": "مصري",
+   "age": 24,
+   "height": 182,
+   "position": "وسط مدافع",
+   "market_value": "€250K",
+   "recent": [
+    {
+     "date": "2026-12-10",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-05-05",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.9
+    },
+    {
+     "date": "2026-03-07",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-03-01",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-02-16",
+     "opponent": "الاتحاد السكندري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    }
+   ]
+  },
+  "Hamed Mohamed Mahmoud Hamdan": {
+   "nationality": "فلسطيني",
+   "age": 26,
+   "height": 178,
+   "position": "وسط مدافع",
+   "market_value": "€1.20M",
+   "recent": [
+    {
+     "date": "2026-12-18",
+     "opponent": "الهلال السوداني",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 6.0
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "المغرب الفاسي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.7
+    },
+    {
+     "date": "2026-10-02",
+     "opponent": "الصين",
+     "competition": "مباراة ودية",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-08-31",
+     "opponent": "المصري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-08-27",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    }
+   ]
+  },
+  "Mohammed El-Gabbas": {
+   "nationality": "مصري",
+   "age": 38,
+   "height": 178,
+   "position": "مهاجم",
+   "recent": [
+    {
+     "date": "2026-12-10",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    }
+   ]
+  },
+  "Abdelrahman Magdy": {
+   "nationality": "مصري",
+   "age": 29,
+   "height": 184,
+   "position": "جناح أيمن",
+   "market_value": "€300K"
+  },
+  "Nadhir Benbouali": {
+   "nationality": "جزائري",
+   "age": 26,
+   "height": 190,
+   "position": "مهاجم صريح",
+   "market_value": "€2.20M",
+   "recent": [
+    {
+     "date": "2026-10-20",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    },
+    {
+     "date": "2026-10-12",
+     "opponent": "سيراميكا كليوباترا",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-09-09",
+     "opponent": "الجونة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-06-23",
+     "opponent": "الأردن",
+     "competition": "كأس العالم",
+     "rating": 7.5
+    },
+    {
+     "date": "2026-06-03",
+     "opponent": "هولندا",
+     "competition": "مباراة ودية",
+     "rating": 6.1
+    }
+   ]
+  },
+  "Mostafa Fathi": {
+   "nationality": "مصري",
+   "age": 32,
+   "height": 169,
+   "position": "جناح أيمن",
+   "market_value": "€700K",
+   "recent": [
+    {
+     "date": "2026-12-18",
+     "opponent": "الهلال السوداني",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-12-14",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.4
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "هورويا",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.9
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "المغرب الفاسي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.7
+    }
+   ]
+  },
+  "Mostafa Zico": {
+   "nationality": "مصري",
+   "age": 29,
+   "height": 179,
+   "position": "جناح أيسر",
+   "market_value": "€2.20M",
+   "recent": [
+    {
+     "date": "2026-12-18",
+     "opponent": "الهلال السوداني",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-12-14",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.7
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "هورويا",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "المغرب الفاسي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 6.0
+    }
+   ]
+  },
+  "Mahmoud Zalaka": {
+   "nationality": "مصري",
+   "age": 27,
+   "height": 184,
+   "position": "جناح أيمن",
+   "market_value": "€1.50M",
+   "recent": [
+    {
+     "date": "2026-12-10",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "هورويا",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "المغرب الفاسي",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 7.4
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.9
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "وادي دجلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    }
+   ]
+  },
+  "Odeh Fakhoury": {
+   "nationality": "أردني",
+   "age": 21,
+   "height": 180,
+   "position": "مهاجم",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.3
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "هورويا",
+     "competition": "دوري أبطال أفريقيا",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-08-31",
+     "opponent": "المصري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-08-27",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.8
+    }
+   ]
+  },
+  "Hasan Tarek": {
+   "nationality": "مصري",
+   "age": 21,
+   "position": "وسط ملعب"
+  },
+  "Youssef Ibrahim Mesho": {
+   "nationality": "مصري",
+   "age": 21,
+   "position": "جناح أيمن"
+  },
+  "Essam Tharwat": {
+   "nationality": "مصري",
+   "age": 37,
+   "height": 187,
+   "position": "حارس مرمى",
+   "market_value": "€75K",
+   "recent": [
+    {
+     "date": "2026-04-22",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.6
+    },
+    {
+     "date": "2026-04-11",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.4
+    },
+    {
+     "date": "2026-04-05",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 4.3
+    },
+    {
+     "date": "2026-03-21",
+     "opponent": "شباب بلوزداد",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-03-14",
+     "opponent": "شباب بلوزداد",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 6.0
+    }
+   ]
+  },
+  "Karim El Eraki": {
+   "nationality": "مصري",
+   "age": 29,
+   "height": 173,
+   "position": "ظهير أيمن",
+   "market_value": "€500K",
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    },
+    {
+     "date": "2026-12-09",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    },
+    {
+     "date": "2026-10-28",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.0
+    },
+    {
+     "date": "2026-10-19",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.6
+    }
+   ]
+  },
+  "Baher El Mohamady": {
+   "nationality": "مصري",
+   "age": 29,
+   "height": 184,
+   "position": "قلب دفاع",
+   "market_value": "€600K",
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.3
+    },
+    {
+     "date": "2026-12-09",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    },
+    {
+     "date": "2026-10-28",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-10-19",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    }
+   ]
+  },
+  "Mohamed Shokry": {
+   "nationality": "مصري",
+   "age": 27,
+   "height": 170,
+   "position": "ظهير أيسر",
+   "market_value": "€500K",
+   "recent": [
+    {
+     "date": "2026-11-24",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.4
+    },
+    {
+     "date": "2026-10-28",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.8
+    },
+    {
+     "date": "2026-10-19",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.5
+    },
+    {
+     "date": "2026-10-11",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.5
+    },
+    {
+     "date": "2026-09-15",
+     "opponent": "الاتحاد السكندري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    }
+   ]
+  },
+  "Khaled Sobhi": {
+   "nationality": "مصري",
+   "age": 31,
+   "height": 187,
+   "position": "قلب دفاع",
+   "market_value": "€450K",
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-12-09",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-09-07",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-08-31",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-08-27",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    }
+   ]
+  },
+  "Mohamed Makhlouf": {
+   "nationality": "مصري",
+   "age": 28,
+   "position": "وسط مدافع",
+   "market_value": "€600K",
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.0
+    },
+    {
+     "date": "2026-12-09",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.3
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-10-28",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-10-11",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.2
+    }
+   ]
+  },
+  "Hassan Ali": {
+   "nationality": "مصري",
+   "age": 28,
+   "height": 172,
+   "position": "وسط ملعب",
+   "market_value": "€200K",
+   "recent": [
+    {
+     "date": "2026-11-24",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-10-19",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-10-11",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-08-22",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-02-08",
+     "opponent": "كايزر تشيفز",
+     "competition": "كأس الكونفدرالية الأفريقية",
+     "rating": 6.7
+    }
+   ]
+  },
+  "Salah Mohsen": {
+   "nationality": "مصري",
+   "age": 28,
+   "height": 184,
+   "position": "مهاجم صريح",
+   "market_value": "€800K",
+   "recent": [
+    {
+     "date": "2026-11-24",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.5
+    },
+    {
+     "date": "2026-10-28",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.0
+    },
+    {
+     "date": "2026-10-19",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.9
+    },
+    {
+     "date": "2026-10-11",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.5
+    },
+    {
+     "date": "2026-09-15",
+     "opponent": "الاتحاد السكندري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    }
+   ]
+  },
+  "Karim Bambo": {
+   "nationality": "مصري",
+   "age": 33,
+   "height": 175,
+   "position": "مهاجم صريح",
+   "market_value": "€250K",
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    },
+    {
+     "date": "2026-08-31",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    },
+    {
+     "date": "2026-08-27",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-05-20",
+     "opponent": "الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-05-01",
+     "opponent": "سيراميكا كليوباترا",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    }
+   ]
+  },
+  "Mostafa Abou El Khier": {
+   "nationality": "مصري",
+   "age": 22,
+   "position": "وسط ملعب"
+  },
+  "Amr El Saadawy": {
+   "nationality": "مصري",
+   "age": 29,
+   "height": 172,
+   "position": "ظهير أيسر",
+   "market_value": "€400K",
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.7
+    },
+    {
+     "date": "2026-09-07",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-08-31",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-08-27",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-08-22",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    }
+   ]
+  },
+  "Ahmed El Armouty": {
+   "nationality": "مصري",
+   "age": 27,
+   "height": 169,
+   "position": "جناح أيمن",
+   "market_value": "€150K",
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-12-09",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.3
+    },
+    {
+     "date": "2026-10-19",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-08-31",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-08-27",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    }
+   ]
+  },
+  "Mahmoud Hamdy": {
+   "nationality": "مصري",
+   "age": 33,
+   "height": 185,
+   "position": "حارس مرمى",
+   "market_value": "€200K",
+   "recent": [
+    {
+     "date": "2026-10-11",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.4
+    },
+    {
+     "date": "2026-09-15",
+     "opponent": "الاتحاد السكندري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-08-31",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-08-27",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.6
+    },
+    {
+     "date": "2026-08-22",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.0
+    }
+   ]
+  },
+  "Ameed Sawafta": {
+   "nationality": "فلسطيني",
+   "age": 26,
+   "height": 183,
+   "position": "وسط ملعب",
+   "market_value": "€200K",
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-12-09",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.4
+    },
+    {
+     "date": "2026-10-02",
+     "opponent": "الصين",
+     "competition": "مباراة ودية",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-04-27",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.5
+    }
+   ]
+  },
+  "Moustafa Zeidan": {
+   "nationality": "فلسطيني",
+   "age": 28,
+   "height": 174,
+   "position": "صانع ألعاب",
+   "market_value": "€200K",
+   "recent": [
+    {
+     "date": "2026-03-10",
+     "opponent": "الجونة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-03-06",
+     "opponent": "الإسماعيلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    }
+   ]
+  },
+  "Mounder Temine": {
+   "nationality": "جزائري",
+   "age": 25,
+   "position": "مهاجم صريح",
+   "market_value": "€400K",
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-12-09",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-10-11",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-08-22",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    }
+   ]
+  },
+  "Mohamed Seha": {
+   "nationality": "مصري",
+   "age": 25,
+   "height": 194,
+   "position": "حارس مرمى",
+   "market_value": "€150K",
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    },
+    {
+     "date": "2026-12-09",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.9
+    },
+    {
+     "date": "2026-10-28",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-10-19",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    }
+   ]
+  },
+  "Mohamed Hashem": {
+   "nationality": "مصري",
+   "age": 31,
+   "position": "قلب دفاع",
+   "market_value": "€200K",
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-10-11",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-08-27",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-05-01",
+     "opponent": "سيراميكا كليوباترا",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-04-27",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    }
+   ]
+  },
+  "Abderrahim Deghmoum": {
+   "nationality": "جزائري",
+   "age": 28,
+   "height": 178,
+   "position": "صانع ألعاب",
+   "market_value": "€1.20M",
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.3
+    },
+    {
+     "date": "2026-12-09",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.1
+    },
+    {
+     "date": "2026-10-28",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-10-19",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    }
+   ]
+  },
+  "Mostafa El Aash": {
+   "nationality": "مصري",
+   "age": 26,
+   "height": 182,
+   "position": "قلب دفاع",
+   "market_value": "€500K",
+   "recent": [
+    {
+     "date": "2026-12-09",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.5
+    },
+    {
+     "date": "2026-10-28",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.3
+    },
+    {
+     "date": "2026-10-19",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    },
+    {
+     "date": "2026-10-11",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    }
+   ]
+  },
+  "Abdo Nader": {
+   "nationality": "مصري",
+   "age": 21,
+   "position": "ظهير أيمن",
+   "market_value": "€200K"
+  },
+  "Ahmed Wahp": {
+   "nationality": "مصري",
+   "age": 21,
+   "height": 189,
+   "position": "حارس مرمى",
+   "market_value": "€25K"
+  },
+  "Sobhi Soliman": {
+   "nationality": "مصري",
+   "age": 28,
+   "position": "حارس مرمى",
+   "market_value": "€349K",
+   "recent": [
+    {
+     "date": "2026-12-15",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.5
+    },
+    {
+     "date": "2026-12-08",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "وادي دجلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-10-30",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-10-21",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.9
+    }
+   ]
+  },
+  "Mostafa Ibrahim": {
+   "nationality": "مصري",
+   "age": 26,
+   "height": 183,
+   "position": "قلب دفاع",
+   "market_value": "€600K",
+   "recent": [
+    {
+     "date": "2026-12-15",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.3
+    },
+    {
+     "date": "2026-12-08",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "وادي دجلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-10-30",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-10-21",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    }
+   ]
+  },
+  "Mido Mostafa": {
+   "nationality": "مصري",
+   "age": 33,
+   "height": 184,
+   "position": "قلب دفاع",
+   "market_value": "€400K"
+  },
+  "Mazen Osama": {
+   "nationality": "مصري",
+   "age": 23,
+   "position": "ظهير أيسر",
+   "recent": [
+    {
+     "date": "2026-12-15",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.1
+    },
+    {
+     "date": "2026-12-08",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "وادي دجلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    }
+   ]
+  },
+  "Moamen Sherif": {
+   "nationality": "مصري",
+   "age": 20,
+   "height": 180,
+   "position": "ظهير أيسر",
+   "market_value": "€100K",
+   "recent": [
+    {
+     "date": "2026-08-21",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-05-29",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    }
+   ]
+  },
+  "Nour Alaa": {
+   "nationality": "مصري",
+   "age": 24,
+   "position": "جناح أيسر",
+   "market_value": "€368K",
+   "recent": [
+    {
+     "date": "2026-12-15",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-12-08",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "وادي دجلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.5
+    },
+    {
+     "date": "2026-10-30",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-10-21",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    }
+   ]
+  },
+  "Mahmoud Emad": {
+   "nationality": "مصري",
+   "age": 28,
+   "height": 180,
+   "position": "وسط مدافع",
+   "market_value": "€450K",
+   "recent": [
+    {
+     "date": "2026-12-15",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.9
+    },
+    {
+     "date": "2026-12-08",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "وادي دجلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-10-30",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    },
+    {
+     "date": "2026-10-21",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    }
+   ]
+  },
+  "Khaled Mosaad": {
+   "nationality": "مصري",
+   "age": 26,
+   "position": "ظهير أيسر",
+   "market_value": "€200K",
+   "recent": [
+    {
+     "date": "2026-12-08",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    },
+    {
+     "date": "2026-10-30",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-10-21",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-10-13",
+     "opponent": "الجونة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-09-15",
+     "opponent": "المصري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.3
+    }
+   ]
+  },
+  "Ali El Gabry": {
+   "nationality": "مصري",
+   "age": 25,
+   "height": 190,
+   "position": "حارس مرمى",
+   "market_value": "€150K",
+   "recent": [
+    {
+     "date": "2026-05-23",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.9
+    },
+    {
+     "date": "2026-05-18",
+     "opponent": "حرس الحدود",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.8
+    },
+    {
+     "date": "2026-05-12",
+     "opponent": "الجونة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.9
+    },
+    {
+     "date": "2026-05-08",
+     "opponent": "فاركو",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.5
+    },
+    {
+     "date": "2026-05-04",
+     "opponent": "وادي دجلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    }
+   ]
+  },
+  "Ahmed Atef": {
+   "nationality": "مصري",
+   "age": 21,
+   "height": 172,
+   "position": "وسط ملعب",
+   "market_value": "€150K",
+   "recent": [
+    {
+     "date": "2026-09-07",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-09-02",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-08-28",
+     "opponent": "سيراميكا كليوباترا",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.8
+    },
+    {
+     "date": "2026-08-21",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.9
+    },
+    {
+     "date": "2026-05-29",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.9
+    }
+   ]
+  },
+  "Islam Abdellah": {
+   "nationality": "مصري",
+   "age": 25,
+   "position": "قلب دفاع",
+   "market_value": "€175K",
+   "recent": [
+    {
+     "date": "2026-12-15",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.7
+    },
+    {
+     "date": "2026-12-08",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.6
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "وادي دجلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-05-23",
+     "opponent": "كهرباء الإسماعيلية",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-05-18",
+     "opponent": "وادي دجلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    }
+   ]
+  },
+  "Mohamed Tony": {
+   "nationality": "مصري",
+   "age": 30,
+   "height": 178,
+   "position": "وسط مدافع",
+   "market_value": "€400K",
+   "recent": [
+    {
+     "date": "2026-12-15",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.5
+    },
+    {
+     "date": "2026-10-30",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    },
+    {
+     "date": "2026-10-21",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-10-13",
+     "opponent": "الجونة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.8
+    },
+    {
+     "date": "2026-09-15",
+     "opponent": "المصري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    }
+   ]
+  },
+  "Anas Wael": {
+   "nationality": "مصري",
+   "age": 21,
+   "position": "جناح أيمن",
+   "recent": [
+    {
+     "date": "2026-12-15",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    }
+   ]
+  },
+  "Mohamed Fakhri": {
+   "nationality": "مصري",
+   "age": 27,
+   "height": 185,
+   "position": "وسط ملعب",
+   "market_value": "€300K",
+   "recent": [
+    {
+     "date": "2026-12-15",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-12-08",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "وادي دجلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-10-30",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    },
+    {
+     "date": "2026-10-21",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    }
+   ]
+  },
+  "Ahmed El Arabi": {
+   "nationality": "مصري",
+   "age": 34,
+   "position": "حارس مرمى",
+   "market_value": "€333K"
+  },
+  "Ahmed El Sayed": {
+   "nationality": "مصري",
+   "age": 27,
+   "height": 175,
+   "position": "وسط ملعب"
+  },
+  "Momen Awad": {
+   "nationality": "مصري",
+   "age": 25,
+   "position": "ظهير أيمن",
+   "market_value": "€250K",
+   "recent": [
+    {
+     "date": "2026-12-15",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "وادي دجلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-10-30",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-10-21",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-10-13",
+     "opponent": "الجونة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.3
+    }
+   ]
+  },
+  "Kenneth Semakula": {
+   "nationality": "أوغندي",
+   "age": 24,
+   "height": 180,
+   "position": "وسط مدافع",
+   "market_value": "€300K",
+   "recent": [
+    {
+     "date": "2026-11-14",
+     "opponent": "بوتسوانا",
+     "competition": "تصفيات كأس الأمم الأفريقية",
+     "rating": 7.3
+    },
+    {
+     "date": "2026-09-29",
+     "opponent": "ليبيا",
+     "competition": "تصفيات كأس الأمم الأفريقية",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-09-24",
+     "opponent": "تونس",
+     "competition": "تصفيات كأس الأمم الأفريقية",
+     "rating": 7.7
+    },
+    {
+     "date": "2026-09-15",
+     "opponent": "المصري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-09-07",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    }
+   ]
+  },
+  "Mostafa Moawad": {
+   "nationality": "مصري",
+   "age": 29,
+   "height": 183,
+   "position": "قلب دفاع",
+   "market_value": "€225K",
+   "recent": [
+    {
+     "date": "2025-12-24",
+     "opponent": "الوصل",
+     "competition": "دوري أبطال آسيا 2",
+     "rating": 7.7
+    }
+   ]
+  },
+  "Ghanam Mohamed": {
+   "nationality": "مصري",
+   "age": 29,
+   "position": "وسط ملعب",
+   "market_value": "€515K",
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-12-09",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.9
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "زد",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    }
+   ]
+  },
+  "Sharkia": {
+   "nationality": "مصري",
+   "age": 23,
+   "position": "قلب دفاع",
+   "recent": [
+    {
+     "date": "2026-10-20",
+     "opponent": "زد",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    },
+    {
+     "date": "2026-10-12",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-09-15",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.8
+    },
+    {
+     "date": "2026-09-09",
+     "opponent": "وادي دجلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-09-02",
+     "opponent": "سيراميكا كليوباترا",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    }
+   ]
+  },
+  "Khaled Reda": {
+   "nationality": "مصري",
+   "age": 37,
+   "position": "قلب دفاع",
+   "market_value": "€217K",
+   "recent": [
+    {
+     "date": "2026-10-29",
+     "opponent": "الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "زد",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-10-12",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-09-15",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-09-09",
+     "opponent": "وادي دجلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    }
+   ]
+  },
+  "Tarek Mohamed": {
+   "nationality": "مصري",
+   "age": 26,
+   "position": "قلب دفاع",
+   "recent": [
+    {
+     "date": "2026-11-25",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-10-12",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-09-09",
+     "opponent": "وادي دجلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-05-23",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.4
+    }
+   ]
+  },
+  "Mahmoud Mamdouh": {
+   "nationality": "مصري",
+   "age": 24,
+   "position": "مهاجم",
+   "market_value": "€448K",
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.7
+    },
+    {
+     "date": "2026-12-09",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "زد",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.8
+    }
+   ]
+  },
+  "Ali Zazaa": {
+   "nationality": "مصري",
+   "age": 25,
+   "position": "مهاجم",
+   "market_value": "€515K",
+   "recent": [
+    {
+     "date": "2026-10-29",
+     "opponent": "الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "زد",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    },
+    {
+     "date": "2026-05-12",
+     "opponent": "فاركو",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-05-08",
+     "opponent": "الاتحاد السكندري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.5
+    },
+    {
+     "date": "2026-05-03",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    }
+   ]
+  },
+  "Hamdi Marcelo": {
+   "nationality": "مصري",
+   "age": 23,
+   "position": "ظهير أيسر",
+   "recent": [
+    {
+     "date": "2026-05-23",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    },
+    {
+     "date": "2026-05-17",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.8
+    },
+    {
+     "date": "2026-05-12",
+     "opponent": "فاركو",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.5
+    },
+    {
+     "date": "2026-04-29",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    },
+    {
+     "date": "2026-04-24",
+     "opponent": "الإسماعيلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.3
+    }
+   ]
+  },
+  "Arnold Eba": {
+   "nationality": "كاميروني",
+   "age": 23,
+   "height": 176,
+   "position": "مهاجم",
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.1
+    },
+    {
+     "date": "2026-12-09",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "زد",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.8
+    }
+   ]
+  },
+  "Kamel Kaboria": {
+   "nationality": "مصري",
+   "age": 29,
+   "position": "وسط ملعب",
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-12-09",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "زد",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.9
+    }
+   ]
+  },
+  "Adham Nabil": {
+   "nationality": "مصري",
+   "age": 21,
+   "position": "مدافع"
+  },
+  "Seif Oufa": {
+   "nationality": "مصري",
+   "age": 23,
+   "position": "مهاجم",
+   "recent": [
+    {
+     "date": "2026-12-09",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    }
+   ]
+  },
+  "Mohamed Sabry": {
+   "nationality": "مصري",
+   "age": 26,
+   "position": "وسط ملعب",
+   "market_value": "€432K",
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-12-09",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "زد",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-10-12",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    }
+   ]
+  },
+  "Ahmed Youssef": {
+   "nationality": "مصري",
+   "age": 27,
+   "position": "وسط ملعب",
+   "market_value": "€366K",
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    },
+    {
+     "date": "2026-12-09",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.3
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "زد",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    }
+   ]
+  },
+  "Mostafa Ashraf": {
+   "nationality": "مصري",
+   "age": 25,
+   "position": "مدافع"
+  },
+  "Mohamed Mosaad": {
+   "nationality": "مصري",
+   "age": 25,
+   "position": "مهاجم",
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.9
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "زد",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-10-12",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.5
+    }
+   ]
+  },
+  "Mostafa Makhlouf": {
+   "nationality": "مصري",
+   "age": 23,
+   "height": 185,
+   "position": "حارس مرمى",
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-12-09",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    },
+    {
+     "date": "2026-10-29",
+     "opponent": "الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "زد",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    }
+   ]
+  },
+  "Sayed Sobhy": {
+   "nationality": "مصري",
+   "age": 25,
+   "position": "حارس مرمى"
+  },
+  "Mahmoud Al Sayed": {
+   "nationality": "مصري",
+   "age": 23,
+   "position": "وسط ملعب",
+   "market_value": "€400K",
+   "recent": [
+    {
+     "date": "2026-11-24",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-10-31",
+     "opponent": "سيراميكا كليوباترا",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.5
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-10-12",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.3
+    },
+    {
+     "date": "2026-09-17",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    }
+   ]
+  },
+  "Abdallah Bakri": {
+   "nationality": "مصري",
+   "age": 32,
+   "height": 187,
+   "position": "قلب دفاع",
+   "market_value": "€233K",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.5
+    },
+    {
+     "date": "2026-10-31",
+     "opponent": "سيراميكا كليوباترا",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.5
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-10-12",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    }
+   ]
+  },
+  "Rafaat Khalil": {
+   "nationality": "مصري",
+   "age": 22,
+   "position": "مهاجم صريح",
+   "market_value": "€704K",
+   "recent": [
+    {
+     "date": "2026-11-24",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-10-31",
+     "opponent": "سيراميكا كليوباترا",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.4
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.9
+    },
+    {
+     "date": "2026-10-12",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-08-28",
+     "opponent": "الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.7
+    }
+   ]
+  },
+  "Mostafa Saad": {
+   "nationality": "مصري",
+   "age": 25,
+   "height": 164,
+   "position": "مهاجم",
+   "market_value": "€392K",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-10-12",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    }
+   ]
+  },
+  "Maged Hany": {
+   "nationality": "مصري",
+   "age": 23,
+   "position": "مهاجم صريح",
+   "market_value": "€336K",
+   "recent": [
+    {
+     "date": "2026-04-06",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-03-22",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    },
+    {
+     "date": "2026-02-23",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    },
+    {
+     "date": "2026-02-16",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    },
+    {
+     "date": "2026-02-04",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    }
+   ]
+  },
+  "Amara Keita": {
+   "nationality": "سيراليوني",
+   "age": 21,
+   "position": "ظهير أيسر",
+   "recent": [
+    {
+     "date": "2026-05-29",
+     "opponent": "كهرباء الإسماعيلية",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.0
+    },
+    {
+     "date": "2026-05-17",
+     "opponent": "الإسماعيلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-05-07",
+     "opponent": "حرس الحدود",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    }
+   ]
+  },
+  "Sameh Ibrahim": {
+   "nationality": "مصري",
+   "age": 29,
+   "height": 166,
+   "position": "مدافع",
+   "market_value": "€316K",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-10-31",
+     "opponent": "سيراميكا كليوباترا",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.7
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.8
+    },
+    {
+     "date": "2026-05-21",
+     "opponent": "وادي دجلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.8
+    }
+   ]
+  },
+  "Ahmed El Saghiri": {
+   "nationality": "مصري",
+   "age": 28,
+   "position": "وسط ملعب",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.2
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-09-17",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.9
+    },
+    {
+     "date": "2026-09-09",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    }
+   ]
+  },
+  "Mohamed Ashraf": {
+   "nationality": "مصري",
+   "age": 25,
+   "position": "ظهير أيسر",
+   "market_value": "€724K"
+  },
+  "Abdelmonem Tamer": {
+   "nationality": "مصري",
+   "age": 20,
+   "height": 184,
+   "position": "حارس مرمى"
+  },
+  "Maata Magassa": {
+   "nationality": "موريتاني",
+   "age": 23,
+   "height": 175,
+   "position": "وسط ملعب",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.4
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.9
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-11-17",
+     "opponent": "بوركينا فاسو",
+     "competition": "تصفيات كأس الأمم الأفريقية",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-11-13",
+     "opponent": "بوركينا فاسو",
+     "competition": "تصفيات كأس الأمم الأفريقية",
+     "rating": 7.3
+    }
+   ]
+  },
+  "Mohamed Hussein": {
+   "nationality": "مصري",
+   "age": 22,
+   "position": "قلب دفاع",
+   "recent": [
+    {
+     "date": "2026-10-31",
+     "opponent": "سيراميكا كليوباترا",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-10-12",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-09-09",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-09-01",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    }
+   ]
+  },
+  "Ahmed Tarek": {
+   "nationality": "مصري",
+   "age": 25,
+   "position": "قلب دفاع",
+   "market_value": "€490K",
+   "recent": [
+    {
+     "date": "2026-05-10",
+     "opponent": "بيراميدز",
+     "competition": "كأس مصر",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-05-03",
+     "opponent": "الجونة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-04-24",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    },
+    {
+     "date": "2026-04-19",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-04-14",
+     "opponent": "الاتحاد السكندري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    }
+   ]
+  },
+  "Mohammed Mazzika": {
+   "nationality": "مصري",
+   "age": 32,
+   "height": 186,
+   "position": "حارس مرمى",
+   "recent": [
+    {
+     "date": "2026-05-13",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-05-07",
+     "opponent": "حرس الحدود",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-04-28",
+     "opponent": "فاركو",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.8
+    },
+    {
+     "date": "2026-04-24",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    },
+    {
+     "date": "2026-03-22",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.7
+    }
+   ]
+  },
+  "Mohamed Ezz": {
+   "nationality": "مصري",
+   "age": 23,
+   "position": "وسط ملعب",
+   "market_value": "€353K",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-10-12",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-09-17",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-08-28",
+     "opponent": "الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    }
+   ]
+  },
+  "Hamdy Alaa": {
+   "nationality": "مصري",
+   "age": 26,
+   "position": "مهاجم صريح",
+   "market_value": "€347K",
+   "recent": [
+    {
+     "date": "2026-05-21",
+     "opponent": "وادي دجلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-05-17",
+     "opponent": "الإسماعيلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.5
+    },
+    {
+     "date": "2026-05-13",
+     "opponent": "غزل المحلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-05-07",
+     "opponent": "حرس الحدود",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.7
+    },
+    {
+     "date": "2026-04-28",
+     "opponent": "فاركو",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    }
+   ]
+  },
+  "Mohamed Rabia": {
+   "nationality": "مصري",
+   "age": 30,
+   "position": "مدافع",
+   "market_value": "€349K",
+   "recent": [
+    {
+     "date": "2026-11-24",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.5
+    },
+    {
+     "date": "2026-10-12",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-09-17",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-09-09",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-09-01",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.5
+    }
+   ]
+  },
+  "Rasheed Ahmed": {
+   "nationality": "نيجيري",
+   "age": 26,
+   "position": "مهاجم صريح",
+   "recent": [
+    {
+     "date": "2026-05-28",
+     "opponent": "الجونة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-05-23",
+     "opponent": "حرس الحدود",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    },
+    {
+     "date": "2026-05-17",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    },
+    {
+     "date": "2026-05-13",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    },
+    {
+     "date": "2026-05-08",
+     "opponent": "وادي دجلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    }
+   ]
+  },
+  "Moussa Mohamed": {
+   "nationality": "مصري",
+   "age": 22,
+   "position": "قلب دفاع",
+   "recent": [
+    {
+     "date": "2026-12-10",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-11-24",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.4
+    },
+    {
+     "date": "2026-10-31",
+     "opponent": "سيراميكا كليوباترا",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-10-12",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.4
+    }
+   ]
+  },
+  "Omar Khedr": {
+   "nationality": "مصري",
+   "age": 20,
+   "height": 175,
+   "position": "جناح أيسر",
+   "market_value": "€361K",
+   "recent": [
+    {
+     "date": "2026-09-09",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    },
+    {
+     "date": "2026-09-01",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    },
+    {
+     "date": "2026-02-06",
+     "opponent": "نيوكاسل يونايتد",
+     "competition": "الدوري الإنجليزي تحت 21",
+     "rating": 6.0
+    }
+   ]
+  },
+  "Marwane Hajij": {
+   "nationality": "فرنسي",
+   "age": 25,
+   "height": 176,
+   "position": "مهاجم",
+   "market_value": "€379K",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-10-12",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-09-17",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-09-09",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    }
+   ]
+  },
+  "Wajdi Nabhan": {
+   "nationality": "فلسطيني",
+   "age": 25,
+   "height": 186,
+   "position": "ظهير أيسر",
+   "market_value": "€399K",
+   "recent": [
+    {
+     "date": "2026-10-12",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    },
+    {
+     "date": "2026-10-02",
+     "opponent": "الصين",
+     "competition": "مباراة ودية",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-09-17",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 8.1
+    },
+    {
+     "date": "2026-09-09",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.7
+    },
+    {
+     "date": "2026-08-21",
+     "opponent": "وادي دجلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    }
+   ]
+  },
+  "Nour El Sayed": {
+   "nationality": "مصري",
+   "age": 42,
+   "height": 173,
+   "position": "وسط مدافع",
+   "market_value": "€25K",
+   "recent": [
+    {
+     "date": "2026-12-15",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.8
+    },
+    {
+     "date": "2026-12-08",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-10-30",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-10-19",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    }
+   ]
+  },
+  "Saber El Shimi": {
+   "nationality": "مصري",
+   "age": 33,
+   "position": "قلب دفاع",
+   "market_value": "€125K",
+   "recent": [
+    {
+     "date": "2026-12-15",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-12-08",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-10-19",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.3
+    },
+    {
+     "date": "2026-10-13",
+     "opponent": "الاتحاد السكندري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    },
+    {
+     "date": "2026-09-16",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.6
+    }
+   ]
+  },
+  "Reda Salah": {
+   "nationality": "مصري",
+   "age": 28,
+   "height": 186,
+   "position": "وسط ملعب",
+   "market_value": "€100K",
+   "recent": [
+    {
+     "date": "2026-08-23",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.6
+    },
+    {
+     "date": "2026-05-28",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-05-22",
+     "opponent": "طلائع الجيش",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-05-17",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-05-12",
+     "opponent": "كهرباء الإسماعيلية",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    }
+   ]
+  },
+  "Ahmed Zaki": {
+   "nationality": "مصري",
+   "age": 24,
+   "position": "مهاجم صريح",
+   "market_value": "€100K",
+   "recent": [
+    {
+     "date": "2026-09-16",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-09-09",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.7
+    },
+    {
+     "date": "2026-09-02",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    },
+    {
+     "date": "2026-08-28",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    },
+    {
+     "date": "2026-04-27",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    }
+   ]
+  },
+  "Mahmoud Hassouna": {
+   "nationality": "مصري",
+   "age": 29,
+   "height": 177,
+   "position": "وسط مدافع",
+   "market_value": "€50K",
+   "recent": [
+    {
+     "date": "2026-12-15",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-12-08",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    }
+   ]
+  },
+  "Islam Reisha": {
+   "nationality": "مصري",
+   "age": 29,
+   "height": 190,
+   "position": "حارس مرمى",
+   "market_value": "€150K",
+   "recent": [
+    {
+     "date": "2026-12-08",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.4
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-10-30",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-10-19",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    },
+    {
+     "date": "2026-10-13",
+     "opponent": "الاتحاد السكندري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.9
+    }
+   ]
+  },
+  "Ahmed Belia": {
+   "nationality": "مصري",
+   "age": 26,
+   "position": "ظهير أيمن",
+   "market_value": "€75K",
+   "recent": [
+    {
+     "date": "2026-12-15",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-12-08",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-10-30",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-10-19",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    }
+   ]
+  },
+  "Mohamed Reda": {
+   "nationality": "مصري",
+   "age": 24,
+   "height": 182,
+   "position": "وسط ملعب",
+   "market_value": "€100K",
+   "recent": [
+    {
+     "date": "2026-12-15",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    },
+    {
+     "date": "2026-12-08",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.7
+    },
+    {
+     "date": "2026-10-19",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    },
+    {
+     "date": "2026-09-02",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    }
+   ]
+  },
+  "Ali El Zahdi": {
+   "nationality": "مصري",
+   "age": 30,
+   "position": "جناح أيمن",
+   "market_value": "€100K",
+   "recent": [
+    {
+     "date": "2026-12-15",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-12-08",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-10-30",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    },
+    {
+     "date": "2026-05-12",
+     "opponent": "كهرباء الإسماعيلية",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    }
+   ]
+  },
+  "Ziad Askar": {
+   "nationality": "مصري",
+   "age": 25,
+   "position": "حارس مرمى",
+   "recent": [
+    {
+     "date": "2026-05-28",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    }
+   ]
+  },
+  "David Simukonda": {
+   "nationality": "زامبي",
+   "age": 21,
+   "height": 173,
+   "position": "وسط مدافع",
+   "market_value": "€100K",
+   "recent": [
+    {
+     "date": "2026-10-30",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-09-29",
+     "opponent": "توغو",
+     "competition": "تصفيات كأس الأمم الأفريقية",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-09-25",
+     "opponent": "الجزائر",
+     "competition": "تصفيات كأس الأمم الأفريقية",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-09-09",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.7
+    },
+    {
+     "date": "2026-09-02",
+     "opponent": "المقاولون العرب",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    }
+   ]
+  },
+  "Ahmed Gamal": {
+   "nationality": "مصري",
+   "age": 24,
+   "position": "مهاجم صريح",
+   "market_value": "€150K",
+   "recent": [
+    {
+     "date": "2026-12-15",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-12-08",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.8
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-10-30",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-10-13",
+     "opponent": "الاتحاد السكندري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    }
+   ]
+  },
+  "Abdelgawad Taalab": {
+   "nationality": "مصري",
+   "age": 24,
+   "position": "ظهير أيمن",
+   "market_value": "€300K"
+  },
+  "Marwan Mohsen": {
+   "nationality": "مصري",
+   "age": 37,
+   "height": 187,
+   "position": "مهاجم صريح",
+   "market_value": "€75K",
+   "recent": [
+    {
+     "date": "2026-10-30",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.4
+    },
+    {
+     "date": "2026-10-19",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    },
+    {
+     "date": "2026-10-13",
+     "opponent": "الاتحاد السكندري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    },
+    {
+     "date": "2026-09-16",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-09-09",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    }
+   ]
+  },
+  "Belal El Sayed": {
+   "nationality": "مصري",
+   "age": 26,
+   "height": 178,
+   "position": "وسط ملعب",
+   "market_value": "€100K",
+   "recent": [
+    {
+     "date": "2026-12-15",
+     "opponent": "أبو قير للأسمدة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-12-08",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-11-23",
+     "opponent": "الزمالك",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-04-14",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-03-20",
+     "opponent": "وادي دجلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    }
+   ]
+  },
+  "AMarwan Essam": {
+   "nationality": "مصري",
+   "age": 21,
+   "position": "قلب دفاع",
+   "market_value": "€75K",
+   "recent": [
+    {
+     "date": "2026-10-30",
+     "opponent": "بترول أسيوط",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-10-19",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.9
+    },
+    {
+     "date": "2026-10-13",
+     "opponent": "الاتحاد السكندري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-09-16",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    }
+   ]
+  },
+  "Wilfried Teukeu": {
+   "nationality": "كاميروني",
+   "age": 21,
+   "position": "وسط مدافع",
+   "market_value": "€100K",
+   "recent": [
+    {
+     "date": "2026-10-19",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-09-16",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-09-09",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-08-28",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.4
+    }
+   ]
+  },
+  "Badreldin Walid": {
+   "nationality": "مصري",
+   "age": 20,
+   "position": "حارس مرمى"
+  },
+  "Karim Tarek": {
+   "nationality": "مصري",
+   "age": 34,
+   "height": 173,
+   "position": "مهاجم",
+   "market_value": "€244K",
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.2
+    },
+    {
+     "date": "2026-12-08",
+     "opponent": "وادي دجلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.4
+    },
+    {
+     "date": "2026-10-30",
+     "opponent": "الاتحاد السكندري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    }
+   ]
+  },
+  "Islam Mohareb": {
+   "nationality": "مصري",
+   "age": 34,
+   "height": 173,
+   "position": "صانع ألعاب",
+   "market_value": "€100K",
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.1
+    },
+    {
+     "date": "2026-12-08",
+     "opponent": "وادي دجلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.7
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-10-30",
+     "opponent": "الاتحاد السكندري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    }
+   ]
+  },
+  "Emad El Sayed": {
+   "nationality": "مصري",
+   "age": 40,
+   "height": 190,
+   "position": "حارس مرمى",
+   "market_value": "€50K",
+   "recent": [
+    {
+     "date": "2026-10-20",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 4.2
+    },
+    {
+     "date": "2026-09-14",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-09-07",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.7
+    },
+    {
+     "date": "2026-09-01",
+     "opponent": "زد",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    },
+    {
+     "date": "2026-08-26",
+     "opponent": "بتروجيت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.0
+    }
+   ]
+  },
+  "Moamen Mahmoud": {
+   "nationality": "مصري",
+   "age": 23,
+   "position": "قلب دفاع",
+   "market_value": "€75K",
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-12-08",
+     "opponent": "وادي دجلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    }
+   ]
+  },
+  "Amro Tarek": {
+   "nationality": "مصري",
+   "age": 34,
+   "height": 189,
+   "position": "ظهير أيسر",
+   "market_value": "€75K",
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-12-08",
+     "opponent": "وادي دجلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.3
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-10-13",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.8
+    },
+    {
+     "date": "2026-09-01",
+     "opponent": "زد",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.4
+    }
+   ]
+  },
+  "Khaled Stouhi": {
+   "nationality": "مصري",
+   "age": 37,
+   "height": 185,
+   "position": "قلب دفاع",
+   "market_value": "€25K",
+   "recent": [
+    {
+     "date": "2026-10-30",
+     "opponent": "الاتحاد السكندري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-10-13",
+     "opponent": "البنك الأهلي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 5.1
+    },
+    {
+     "date": "2026-09-14",
+     "opponent": "سموحة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-09-07",
+     "opponent": "القناة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-09-01",
+     "opponent": "زد",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.2
+    }
+   ]
+  },
+  "Ahmed Zola": {
+   "nationality": "مصري",
+   "age": 33,
+   "height": 161,
+   "position": "ظهير أيمن",
+   "market_value": "€150K",
+   "recent": [
+    {
+     "date": "2026-12-16",
+     "opponent": "إنبي",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-12-08",
+     "opponent": "وادي دجلة",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 7.5
+    },
+    {
+     "date": "2026-11-25",
+     "opponent": "مودرن سبورت",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-10-30",
+     "opponent": "الاتحاد السكندري",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-10-20",
+     "opponent": "بيراميدز",
+     "competition": "الدوري المصري الممتاز",
+     "rating": 6.5
+    }
+   ]
+  },
+  "Mohamed Salah": {
+   "nationality": "مصري",
+   "age": 34,
+   "height": 175,
+   "position": "جناح أيمن",
+   "market_value": "€17.00M",
+   "recent": [
+    {
+     "date": "2026-12-13",
+     "opponent": "فنربخشة",
+     "competition": "الدوري التركي",
+     "rating": 7.3
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "يابلونتس",
+     "competition": "دوري المؤتمر الأوروبي",
+     "rating": 7.8
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "تشوروم",
+     "competition": "الدوري التركي",
+     "rating": 8.2
+    },
+    {
+     "date": "2026-11-30",
+     "opponent": "جوزتبه",
+     "competition": "الدوري التركي",
+     "rating": 8.1
+    },
+    {
+     "date": "2026-11-26",
+     "opponent": "سسكا صوفيا",
+     "competition": "دوري المؤتمر الأوروبي",
+     "rating": 7.8
+    }
+   ]
+  },
+  "Omar Marmoush": {
+   "nationality": "مصري",
+   "age": 27,
+   "height": 183,
+   "position": "مهاجم صريح",
+   "market_value": "€45.00M",
+   "recent": [
+    {
+     "date": "2026-12-14",
+     "opponent": "هال سيتي",
+     "competition": "الدوري الإنجليزي الممتاز",
+     "rating": 6.1
+    },
+    {
+     "date": "2026-12-03",
+     "opponent": "فولهام",
+     "competition": "الدوري الإنجليزي الممتاز",
+     "rating": 7.0
+    },
+    {
+     "date": "2026-11-29",
+     "opponent": "سندرلاند",
+     "competition": "الدوري الإنجليزي الممتاز",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "إيبسويتش تاون",
+     "competition": "الدوري الإنجليزي الممتاز",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-11-17",
+     "opponent": "مالاوي",
+     "competition": "تصفيات كأس الأمم الأفريقية",
+     "rating": 6.4
+    }
+   ]
+  },
+  "Mostafa Mohamed": {
+   "nationality": "مصري",
+   "age": 29,
+   "height": 185,
+   "position": "مهاجم صريح",
+   "market_value": "€2.00M",
+   "recent": [
+    {
+     "date": "2026-12-13",
+     "opponent": "جوزتبه",
+     "competition": "الدوري التركي",
+     "rating": 6.0
+    },
+    {
+     "date": "2026-11-07",
+     "opponent": "سامسون سبور",
+     "competition": "الدوري التركي",
+     "rating": 6.4
+    },
+    {
+     "date": "2026-10-30",
+     "opponent": "غلطة سراي",
+     "competition": "الدوري التركي",
+     "rating": 5.8
+    },
+    {
+     "date": "2026-10-17",
+     "opponent": "أميد سبور",
+     "competition": "الدوري التركي",
+     "rating": 5.9
+    },
+    {
+     "date": "2026-09-18",
+     "opponent": "قاسم باشا",
+     "competition": "الدوري التركي",
+     "rating": 6.1
+    }
+   ]
+  },
+  "Mohamed Abdelmonem": {
+   "nationality": "مصري",
+   "age": 27,
+   "height": 184,
+   "position": "قلب دفاع",
+   "market_value": "€5.00M",
+   "recent": [
+    {
+     "date": "2026-12-18",
+     "opponent": "تولوز",
+     "competition": "كأس فرنسا",
+     "rating": 7.7
+    },
+    {
+     "date": "2026-12-12",
+     "opponent": "لانس",
+     "competition": "الدوري الفرنسي",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "مارسيليا",
+     "competition": "الدوري الفرنسي",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "تروا",
+     "competition": "الدوري الفرنسي",
+     "rating": 6.8
+    },
+    {
+     "date": "2026-11-08",
+     "opponent": "أنجيه",
+     "competition": "الدوري الفرنسي",
+     "rating": 7.1
+    }
+   ]
+  },
+  "Hamdy Fathy": {
+   "nationality": "مصري",
+   "age": 32,
+   "height": 182,
+   "position": "وسط مدافع",
+   "market_value": "€1.60M",
+   "recent": [
+    {
+     "date": "2026-12-05",
+     "opponent": "قطر",
+     "competition": "دوري نجوم قطر",
+     "rating": 8.0
+    },
+    {
+     "date": "2026-11-28",
+     "opponent": "السد",
+     "competition": "دوري نجوم قطر",
+     "rating": 8.1
+    },
+    {
+     "date": "2026-11-21",
+     "opponent": "السيلية",
+     "competition": "دوري نجوم قطر",
+     "rating": 6.1
+    },
+    {
+     "date": "2026-09-10",
+     "opponent": "الشمال",
+     "competition": "دوري نجوم قطر",
+     "rating": 7.6
+    },
+    {
+     "date": "2026-09-04",
+     "opponent": "لوسيل",
+     "competition": "دوري نجوم قطر",
+     "rating": 6.5
+    }
+   ]
+  },
+  "Ibrahim Adel": {
+   "nationality": "مصري",
+   "age": 25,
+   "height": 178,
+   "position": "جناح أيسر",
+   "market_value": "€3.00M",
+   "recent": [
+    {
+     "date": "2026-12-17",
+     "opponent": "كوبس",
+     "competition": "دوري المؤتمر الأوروبي",
+     "rating": 9.8
+    },
+    {
+     "date": "2026-12-14",
+     "opponent": "لينغبي",
+     "competition": "كأس الدنمارك",
+     "rating": 8.3
+    },
+    {
+     "date": "2026-12-10",
+     "opponent": "هايدوك سبليت",
+     "competition": "دوري المؤتمر الأوروبي",
+     "rating": 9.1
+    },
+    {
+     "date": "2026-12-06",
+     "opponent": "لينغبي",
+     "competition": "الدوري الدنماركي",
+     "rating": 7.1
+    },
+    {
+     "date": "2026-12-03",
+     "opponent": "لينغبي",
+     "competition": "كأس الدنمارك",
+     "rating": 6.0
+    }
+   ]
+  },
+  "Nabil Emad": {
+   "nationality": "مصري",
+   "age": 30,
+   "height": 179,
+   "position": "وسط مدافع",
+   "market_value": "€800K",
+   "recent": [
+    {
+     "date": "2026-11-24",
+     "opponent": "العروبة",
+     "competition": "دوري الدرجة الأولى السعودي",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-09-19",
+     "opponent": "الأنوار",
+     "competition": "دوري الدرجة الأولى السعودي",
+     "rating": 6.6
+    },
+    {
+     "date": "2026-09-14",
+     "opponent": "الرائد",
+     "competition": "دوري الدرجة الأولى السعودي",
+     "rating": 7.5
+    },
+    {
+     "date": "2026-09-07",
+     "opponent": "الأخدود",
+     "competition": "دوري الدرجة الأولى السعودي",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-09-01",
+     "opponent": "الجبلين",
+     "competition": "دوري الدرجة الأولى السعودي",
+     "rating": 7.5
+    }
+   ]
+  },
+  "Hamza Abdelkarim": {
+   "nationality": "مصري",
+   "age": 18,
+   "height": 182,
+   "position": "مهاجم صريح",
+   "market_value": "€10.00M",
+   "recent": [
+    {
+     "date": "2026-11-17",
+     "opponent": "مالاوي",
+     "competition": "تصفيات كأس الأمم الأفريقية",
+     "rating": 6.0
+    },
+    {
+     "date": "2026-11-13",
+     "opponent": "مالاوي",
+     "competition": "تصفيات كأس الأمم الأفريقية",
+     "rating": 6.9
+    },
+    {
+     "date": "2026-11-03",
+     "opponent": "أستون فيلا تحت 19",
+     "competition": "دوري الشباب الأوروبي",
+     "rating": 6.3
+    },
+    {
+     "date": "2026-10-04",
+     "opponent": "جنوب أفريقيا",
+     "competition": "مباراة ودية",
+     "rating": 6.5
+    },
+    {
+     "date": "2026-09-25",
+     "opponent": "أنغولا",
+     "competition": "تصفيات كأس الأمم الأفريقية",
+     "rating": 5.6
+    }
+   ]
+  }
+ }
+}
