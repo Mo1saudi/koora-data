@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:00:00+02:00",
+ "updated": "2026-12-19T18:28:37+02:00",
  "source": "أسماء وشعارات: egy-teams.json (thesportsdb) — تشكيلات: ESPN roster (caf.champions) + filgoal للأندية الصغيرة — مباريات: koora-egypt-league.json — بطولات: Transfermarkt عبر trophies.json",
  "note": "محدّث: founded + stadium لكل الـ20 نادي من إنفوبوكس ويكيبيديا. بطولات الأهلي وبيراميدز متحققة من جدول ويكيبيديا؛ الزمالك والمصري من ترانسفير ماركت ولسه محتاجين تحقق. التشكيلات من ESPN/filgoal، والمباريات من ملف الدوري الحالي (دورين بس).",
  "count": 20,
@@ -299,7 +299,9 @@
      "position": "Forward",
      "position_ar": "",
      "age": 27,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1448017.png",
+     "photo_source": "fotmob",
+     "dob": "1999-04-16"
     },
     {
      "name_en": "Omar Moawad",
@@ -318,7 +320,9 @@
      "position": "Forward",
      "position_ar": "",
      "age": 24,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1613568.png",
+     "photo_source": "fotmob",
+     "dob": "2002-07-07"
     }
    ],
    "fixtures": [
@@ -959,7 +963,9 @@
      "position": "Defender",
      "position_ar": "مدافع",
      "age": 23,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1689054.png",
+     "photo_source": "fotmob",
+     "dob": "2003-06-10"
     },
     {
      "name_en": "Ahmed Tawfik",
@@ -1247,7 +1253,9 @@
      "position": "Goalkeeper",
      "position_ar": "حارس مرمى",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1689071.png",
+     "photo_source": "fotmob",
+     "dob": "1991-04-11"
     },
     {
      "name_en": "Ahmed Hany",
@@ -1266,7 +1274,9 @@
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/922709.png",
+     "photo_source": "fotmob",
+     "dob": "1993-09-29"
     },
     {
      "name_en": "Karim Nedved",
@@ -1275,7 +1285,9 @@
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/647414.png",
+     "photo_source": "fotmob",
+     "dob": "1997-08-08"
     },
     {
      "name_en": "Ragab Nabil",
@@ -1294,7 +1306,9 @@
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/339985.png",
+     "photo_source": "fotmob",
+     "dob": "1989-04-01"
     },
     {
      "name_en": "Islam Issa (footballer)",
@@ -1387,7 +1401,9 @@
      "position": "Goalkeeper",
      "position_ar": "حارس مرمى",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1689067.png",
+     "photo_source": "fotmob",
+     "dob": "1997-09-19"
     },
     {
      "name_en": "Amr El Solia",
@@ -1427,7 +1443,9 @@
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/912507.png",
+     "photo_source": "fotmob",
+     "dob": "1997-07-06"
     },
     {
      "name_en": "Ahmed Moaz",
@@ -1517,7 +1535,9 @@
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/2146645.png",
+     "photo_source": "fotmob",
+     "dob": "2002-11-10"
     },
     {
      "name_en": "Mohamed Abdallah",
@@ -1526,7 +1546,9 @@
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1688836.png",
+     "photo_source": "fotmob",
+     "dob": "2005-10-18"
     },
     {
      "name_en": "Umar Abdulrauf",
@@ -1669,7 +1691,9 @@
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/2146449.png",
+     "photo_source": "fotmob",
+     "dob": "1999-03-07"
     },
     {
      "name_en": "Hossam Hassan (footballer, born 1993)",
@@ -2384,7 +2408,9 @@
      "position": "Goalkeeper",
      "position_ar": "حارس مرمى",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/656489.png",
+     "photo_source": "fotmob",
+     "dob": "1988-08-15"
     },
     {
      "name_en": "Ahmed Mostafa (footballer, born 1997)",
@@ -2495,7 +2521,9 @@
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1933442.png",
+     "photo_source": "fotmob",
+     "dob": "2003-01-09"
     },
     {
      "name_en": "Youssef Ali",
@@ -2694,7 +2722,9 @@
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/937098.png",
+     "photo_source": "fotmob",
+     "dob": "1997-11-13"
     },
     {
      "name_en": "Ahmed El Shimi",
@@ -2713,7 +2743,9 @@
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/676133.png",
+     "photo_source": "fotmob",
+     "dob": "1994-06-04"
     },
     {
      "name_en": "Mohamed Rizk",
@@ -2742,7 +2774,9 @@
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/930093.png",
+     "photo_source": "fotmob",
+     "dob": "1994-03-17"
     },
     {
      "name_en": "Louay Wael",
@@ -2808,7 +2842,9 @@
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1042462.png",
+     "photo_source": "fotmob",
+     "dob": "1996-01-05"
     },
     {
      "name_en": "Ahmed Alaa",
@@ -2885,7 +2921,9 @@
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1309309.png",
+     "photo_source": "fotmob",
+     "dob": "1997-07-03"
     },
     {
      "name_en": "Mahmoud Wadi",
@@ -2894,7 +2932,9 @@
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/881824.png",
+     "photo_source": "fotmob",
+     "dob": "1994-12-19"
     },
     {
      "name_en": "Mohamed Hozian",
@@ -2903,7 +2943,9 @@
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1797097.png",
+     "photo_source": "fotmob",
+     "dob": "1999-07-17"
     },
     {
      "name_en": "Ahmed Fawzi",
@@ -3068,7 +3110,9 @@
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1689182.png",
+     "photo_source": "fotmob",
+     "dob": "2001-01-01"
     },
     {
      "name_en": "Ali Hamdi",
@@ -3139,7 +3183,9 @@
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/985459.png",
+     "photo_source": "fotmob",
+     "dob": "1999-05-21"
     },
     {
      "name_en": "Oufa",
@@ -3148,7 +3194,9 @@
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1331040.png",
+     "photo_source": "fotmob",
+     "dob": "1996-10-06"
     },
     {
      "name_en": "Mostafa Dowidar",
@@ -4095,7 +4143,9 @@
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/898324.png",
+     "photo_source": "fotmob",
+     "dob": "1992-10-28"
     },
     {
      "name_en": "Hesham Adel",
@@ -4156,7 +4206,9 @@
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1797177.png",
+     "photo_source": "fotmob",
+     "dob": "1996-06-22"
     },
     {
      "name_en": "Emad Mayhoub",
@@ -4195,7 +4247,9 @@
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1379238.png",
+     "photo_source": "fotmob",
+     "dob": "2001-09-07"
     },
     {
      "name_en": "Youssef Oubaba",
@@ -4275,7 +4329,9 @@
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1689314.png",
+     "photo_source": "fotmob",
+     "dob": "2000-12-07"
     },
     {
      "name_en": "Hamed Abdallah",
@@ -4452,7 +4508,9 @@
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1397991.png",
+     "photo_source": "fotmob",
+     "dob": "1998-04-26"
     },
     {
      "name_en": "Mohamed Gaber",
@@ -4519,7 +4577,9 @@
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/525486.png",
+     "photo_source": "fotmob",
+     "dob": "1991-06-27"
     },
     {
      "name_en": "Khaled El Akhmimi",
@@ -4528,7 +4588,9 @@
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1228616.png",
+     "photo_source": "fotmob",
+     "dob": "1996-01-02"
     },
     {
      "name_en": "Mohamed Ashraf",
@@ -4613,7 +4675,9 @@
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1689403.png",
+     "photo_source": "fotmob",
+     "dob": "1998-09-06"
     },
     {
      "name_en": "Mohamed Ashraf",
@@ -4632,7 +4696,9 @@
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1334835.png",
+     "photo_source": "fotmob",
+     "dob": "1999-03-04"
     },
     {
      "name_en": "Hossam Greisha",
@@ -4651,7 +4717,9 @@
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1689393.png",
+     "photo_source": "fotmob",
+     "dob": "2000-01-15"
     },
     {
      "name_en": "Mahmoud Sotohi",
@@ -4811,7 +4879,9 @@
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1797038.png",
+     "photo_source": "fotmob",
+     "dob": "1997-12-12"
     },
     {
      "name_en": "Franck Boli",
@@ -4878,7 +4948,9 @@
      "position": "Goalkeeper",
      "position_ar": "حارس مرمى",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/2154402.png",
+     "photo_source": "fotmob",
+     "dob": "2006-07-03"
     },
     {
      "name_en": "Mahmoud Adel",
@@ -5007,7 +5079,9 @@
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1689077.png",
+     "photo_source": "fotmob",
+     "dob": "1995-01-01"
     },
     {
      "name_en": "Mees Kaandorp",
@@ -5937,7 +6011,9 @@
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1689171.png",
+     "photo_source": "fotmob",
+     "dob": "1999-01-25"
     },
     {
      "name_en": "Islam Abdallah",
@@ -5966,7 +6042,9 @@
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1231293.png",
+     "photo_source": "fotmob",
+     "dob": "1999-02-20"
     },
     {
      "name_en": "Ammar Hamdy",
@@ -6005,7 +6083,9 @@
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1577952.png",
+     "photo_source": "fotmob",
+     "dob": "2003-06-10"
     },
     {
      "name_en": "Mohamed Dodo",
@@ -6025,7 +6105,9 @@
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1458406.png",
+     "photo_source": "fotmob",
+     "dob": "2003-10-02"
     },
     {
      "name_en": "Mostafa El Gamal (footballer)",
@@ -6116,7 +6198,9 @@
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1680694.png",
+     "photo_source": "fotmob",
+     "dob": "2000-04-17"
     },
     {
      "name_en": "Barakat Haggag",
@@ -6451,7 +6535,9 @@
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/2146597.png",
+     "photo_source": "fotmob",
+     "dob": "0001-01-01"
     },
     {
      "name_en": "Abdelrahman Medhat",
@@ -6577,7 +6663,9 @@
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1703917.png",
+     "photo_source": "fotmob",
+     "dob": "2003-08-05"
     },
     {
      "name_en": "Saber El Shimi",
@@ -6636,7 +6724,9 @@
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/970189.png",
+     "photo_source": "fotmob",
+     "dob": "1998-05-07"
     },
     {
      "name_en": "Ahmed Zaki",
@@ -6686,7 +6776,9 @@
      "position": "Goalkeeper",
      "position_ar": "حارس مرمى",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1689067.png",
+     "photo_source": "fotmob",
+     "dob": "1997-09-19"
     },
     {
      "name_en": "Belal El Sayed",
@@ -6777,7 +6869,9 @@
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://images.fotmob.com/image_resources/playerimages/1689378.png",
+     "photo_source": "fotmob",
+     "dob": "2001-11-01"
     },
     {
      "name_en": "David Simukonda",
