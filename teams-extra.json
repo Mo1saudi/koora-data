@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:28:37+02:00",
+ "updated": "2026-12-19T18:33:34+02:00",
  "source": "أسماء وشعارات: egy-teams.json (thesportsdb) — تشكيلات: ESPN roster (caf.champions) + filgoal للأندية الصغيرة — مباريات: koora-egypt-league.json — بطولات: Transfermarkt عبر trophies.json",
  "note": "محدّث: founded + stadium لكل الـ20 نادي من إنفوبوكس ويكيبيديا. بطولات الأهلي وبيراميدز متحققة من جدول ويكيبيديا؛ الزمالك والمصري من ترانسفير ماركت ولسه محتاجين تحقق. التشكيلات من ESPN/filgoal، والمباريات من ملف الدوري الحالي (دورين بس).",
  "count": 20,
@@ -551,7 +551,8 @@
      "position": "Defender",
      "position_ar": "مدافع",
      "age": 21,
-     "photo": ""
+     "photo": "https://img.a.transfermarkt.technology/portrait/big/1289096-1770922084.png",
+     "photo_source": "tm"
     },
     {
      "name_en": "Mohamed Farag",
@@ -2090,7 +2091,8 @@
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/247008.png",
+     "photo_source": "filgoal"
     },
     {
      "name_en": "Ahmed El Saghiri",
@@ -2159,7 +2161,8 @@
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://img.a.transfermarkt.technology/portrait/big/1036406-1761429983.jpg",
+     "photo_source": "tm"
     },
     {
      "name_en": "Mohamed Rabia",
@@ -2795,7 +2798,8 @@
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/22470.png",
+     "photo_source": "filgoal"
     },
     {
      "name_en": "Gebna",
@@ -4639,7 +4643,8 @@
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/220229.png",
+     "photo_source": "filgoal"
     },
     {
      "name_en": "Mohamed Ali Ben Hammouda",
@@ -4657,7 +4662,8 @@
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://img.a.transfermarkt.technology/portrait/big/514788-1538312009.jpg",
+     "photo_source": "tm"
     },
     {
      "name_en": "Abdelnaser Mohamed",
@@ -4920,7 +4926,8 @@
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://img.a.transfermarkt.technology/portrait/big/880267-1770744127.jpg",
+     "photo_source": "tm"
     },
     {
      "name_en": "Mohamed Abdelaati",
@@ -4939,7 +4946,8 @@
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://img.a.transfermarkt.technology/portrait/big/1026552-1735236833.png",
+     "photo_source": "tm"
     },
     {
      "name_en": "Greisha",
@@ -6239,7 +6247,8 @@
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/244820.png",
+     "photo_source": "filgoal"
     },
     {
      "name_en": "Sekou Sonko",

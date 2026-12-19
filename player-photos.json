@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T15:45:00+02:00",
+ "updated": "2026-12-19T18:33:34+02:00",
  "source": "wikimedia_commons (صفحة اللاعب) + filgoal.com/persons (صفحة اللاعب: الاسم والنادي والمركز) + yallakora (صفحة قائمة النادي)",
- "count": 1976,
- "with_photo": 1923,
+ "count": 2029,
+ "with_photo": 1976,
  "wikimedia": 254,
  "yallakora": 48,
  "no_photo": 53,
@@ -144,9 +144,9 @@
   {
    "name_en": "Abdo Gouda",
    "name_ar": "عبد الرحمن رضا جودة",
-   "photo": "https://img.a.transfermarkt.technology/portrait/medium/1036406-1761429983.jpg",
-   "source": "transfermarkt",
-   "source_url": "https://www.transfermarkt.com/x/profil/spieler/1036406",
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/1036406-1761429983.jpg",
+   "source": "tm",
+   "source_url": "https://www.transfermarkt.com/abdo-gouda/profil/spieler/1036406",
    "license": "غير محدد",
    "team": "زد"
   },
@@ -276,9 +276,9 @@
   {
    "name_en": "Ahmed Afifi",
    "name_ar": "أحمد عفيفي",
-   "photo": "https://img.a.transfermarkt.technology/portrait/big/305856-1615124914.jpg",
-   "source": "transfermarkt",
-   "source_url": "https://www.transfermarkt.com/x/profil/spieler/305856",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/22470.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/players/22470",
    "license": "غير محدد",
    "team": "المقاولون العرب"
   },
@@ -3328,7 +3328,7 @@
    "name_ar": "سولاهانا مامادو باه",
    "photo": "https://semedia.filgoal.com/Photos/Person/Medium/247008.png",
    "source": "filgoal",
-   "source_url": "https://www.filgoal.com/persons/247008/%D8%B3%D9%88%D9%84%D8%A7%D9%87%D9%85%D8%A7%D9%86%D8%A7-%D9%85%D8%A7%D9%85%D8%A7%D8%AF%D9%88-%D8%A8%D8%A7%D9%87",
+   "source_url": "https://www.filgoal.com/players/247008",
    "license": "غير محدد",
    "team": "زد"
   },
@@ -16323,6 +16323,483 @@
    "source": "wikipedia_en",
    "source_url": "https://en.wikipedia.org/wiki/Ørjan_Nyland",
    "license": "غير محدد"
+  },
+  {
+   "name_en": "Ieltsin Camões",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1448017.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1448017",
+   "license": "غير محدد",
+   "team": "الأهلي"
+  },
+  {
+   "name_en": "Marwan Osman",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1613568.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1613568",
+   "license": "غير محدد",
+   "team": "الأهلي"
+  },
+  {
+   "name_en": "Khaled Mohamed Awad",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1689054.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1689054",
+   "license": "غير محدد",
+   "team": "بيراميدز"
+  },
+  {
+   "name_en": "Mohamed Koko",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1689071.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1689071",
+   "license": "غير محدد",
+   "team": "سيراميكا كليوباترا"
+  },
+  {
+   "name_en": "Omar Kamal",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/922709.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/922709",
+   "license": "غير محدد",
+   "team": "سيراميكا كليوباترا"
+  },
+  {
+   "name_en": "Karim Nedved",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/647414.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/647414",
+   "license": "غير محدد",
+   "team": "سيراميكا كليوباترا"
+  },
+  {
+   "name_en": "Saad Samir",
+   "name_ar": "سعد سمير",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/339985.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/339985",
+   "license": "غير محدد",
+   "team": "سيراميكا كليوباترا"
+  },
+  {
+   "name_en": "Islam Reisha",
+   "name_ar": "اسلام ريشا",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1689067.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1689067",
+   "license": "غير محدد",
+   "team": "سيراميكا كليوباترا"
+  },
+  {
+   "name_en": "Mohamed Sadek",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/912507.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/912507",
+   "license": "غير محدد",
+   "team": "سيراميكا كليوباترا"
+  },
+  {
+   "name_en": "Ashour Shika",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/2146645.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/2146645",
+   "license": "غير محدد",
+   "team": "سيراميكا كليوباترا"
+  },
+  {
+   "name_en": "Mohamed Abdallah",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1688836.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1688836",
+   "license": "غير محدد",
+   "team": "سيراميكا كليوباترا"
+  },
+  {
+   "name_en": "Abdo Hesham",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/2146449.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/2146449",
+   "license": "غير محدد",
+   "team": "الاتحاد السكندري"
+  },
+  {
+   "name_en": "Ahmed Yehia",
+   "name_ar": "أحمد يحيى",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/656489.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/656489",
+   "license": "غير محدد",
+   "team": "مودرن سبورت"
+  },
+  {
+   "name_en": "Hamdi Marcelo",
+   "name_ar": "حمدي المتولي مارسيلو",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1933442.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1933442",
+   "license": "غير محدد",
+   "team": "مودرن سبورت"
+  },
+  {
+   "name_en": "Youssef El Gohary",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/937098.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/937098",
+   "license": "غير محدد",
+   "team": "المقاولون العرب"
+  },
+  {
+   "name_en": "Mamadou Niass",
+   "name_ar": "مامادو نديوكو نياس",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/676133.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/676133",
+   "license": "غير محدد",
+   "team": "المقاولون العرب"
+  },
+  {
+   "name_en": "Omar Saviola",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/930093.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/930093",
+   "license": "غير محدد",
+   "team": "المقاولون العرب"
+  },
+  {
+   "name_en": "Mohamed Magli",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1042462.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1042462",
+   "license": "غير محدد",
+   "team": "المقاولون العرب"
+  },
+  {
+   "name_en": "John Okoli",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1309309.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1309309",
+   "license": "غير محدد",
+   "team": "المقاولون العرب"
+  },
+  {
+   "name_en": "Mahmoud Wadi",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/881824.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/881824",
+   "license": "غير محدد",
+   "team": "المقاولون العرب"
+  },
+  {
+   "name_en": "Mohamed Hozian",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1797097.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1797097",
+   "license": "غير محدد",
+   "team": "المقاولون العرب"
+  },
+  {
+   "name_en": "Shefo",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1689182.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1689182",
+   "license": "غير محدد",
+   "team": "البنك الأهلي"
+  },
+  {
+   "name_en": "Anderson Ceará",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/985459.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/985459",
+   "license": "غير محدد",
+   "team": "البنك الأهلي"
+  },
+  {
+   "name_en": "Oufa",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1331040.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1331040",
+   "license": "غير محدد",
+   "team": "البنك الأهلي"
+  },
+  {
+   "name_en": "Rafik Kabou",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/898324.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/898324",
+   "license": "غير محدد",
+   "team": "إنبي"
+  },
+  {
+   "name_en": "Ahmed Ismail Kofta",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1797177.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1797177",
+   "license": "غير محدد",
+   "team": "إنبي"
+  },
+  {
+   "name_en": "Mody Naser",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1379238.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1379238",
+   "license": "غير محدد",
+   "team": "إنبي"
+  },
+  {
+   "name_en": "Salah Zayed",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1689314.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1689314",
+   "license": "غير محدد",
+   "team": "إنبي"
+  },
+  {
+   "name_en": "Ahmed Hakam",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1397991.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1397991",
+   "license": "غير محدد",
+   "team": "غزل المحلة"
+  },
+  {
+   "name_en": "Ibrahim Hassan",
+   "name_ar": "إبراهيم حسن",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/525486.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/525486",
+   "license": "غير محدد",
+   "team": "غزل المحلة"
+  },
+  {
+   "name_en": "Khaled El Akhmimi",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1228616.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1228616",
+   "license": "غير محدد",
+   "team": "غزل المحلة"
+  },
+  {
+   "name_en": "Abdelrahim Amoory",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1689403.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1689403",
+   "license": "غير محدد",
+   "team": "غزل المحلة"
+  },
+  {
+   "name_en": "Hamidu Fatawu",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1334835.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1334835",
+   "license": "غير محدد",
+   "team": "غزل المحلة"
+  },
+  {
+   "name_en": "Ossama El Nagar",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1689393.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1689393",
+   "license": "غير محدد",
+   "team": "غزل المحلة"
+  },
+  {
+   "name_en": "Ahmed Scholes",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1797038.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1797038",
+   "license": "غير محدد",
+   "team": "وادي دجلة"
+  },
+  {
+   "name_en": "Mohamed Greisha",
+   "name_ar": "محمد جريشة",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/2154402.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/2154402",
+   "license": "غير محدد",
+   "team": "وادي دجلة"
+  },
+  {
+   "name_en": "Halimo",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1689077.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1689077",
+   "license": "غير محدد",
+   "team": "وادي دجلة"
+  },
+  {
+   "name_en": "Ahmed Ghoneim",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1689171.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1689171",
+   "license": "غير محدد",
+   "team": "بتروجيت"
+  },
+  {
+   "name_en": "Youssef Limouri",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1231293.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1231293",
+   "license": "غير محدد",
+   "team": "بتروجيت"
+  },
+  {
+   "name_en": "Gabriel Chukwudi",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1577952.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1577952",
+   "license": "غير محدد",
+   "team": "بتروجيت"
+  },
+  {
+   "name_en": "Amadou Djoulde Bah",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1458406.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1458406",
+   "license": "غير محدد",
+   "team": "بتروجيت"
+  },
+  {
+   "name_en": "Qobolwakhe Sibande",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1680694.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1680694",
+   "license": "غير محدد",
+   "team": "بتروجيت"
+  },
+  {
+   "name_en": "Abdelrahman Morgan",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/2146597.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/2146597",
+   "license": "غير محدد",
+   "team": "بترول أسيوط"
+  },
+  {
+   "name_en": "Khaled Ahmed",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1703917.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1703917",
+   "license": "غير محدد",
+   "team": "الجونة"
+  },
+  {
+   "name_en": "Mohamed Mahmoud",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/970189.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/970189",
+   "license": "غير محدد",
+   "team": "الجونة"
+  },
+  {
+   "name_en": "Islam Reisha",
+   "name_ar": "اسلام ريشا",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1689067.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1689067",
+   "license": "غير محدد",
+   "team": "الجونة"
+  },
+  {
+   "name_en": "Mohamed Emad",
+   "name_ar": "",
+   "photo": "https://images.fotmob.com/image_resources/playerimages/1689378.png",
+   "source": "fotmob",
+   "source_url": "https://www.fotmob.com/players/1689378",
+   "license": "غير محدد",
+   "team": "الجونة"
+  },
+  {
+   "name_en": "Mohamed Essam",
+   "name_ar": "محمد عصام",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/220229.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/players/220229",
+   "license": "غير محدد",
+   "team": "غزل المحلة"
+  },
+  {
+   "name_en": "Abdelrahman Body",
+   "name_ar": "عبدالرحمن بودي",
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/514788-1538312009.jpg",
+   "source": "tm",
+   "source_url": "https://www.transfermarkt.com/abdelrahman-body/profil/spieler/514788",
+   "license": "غير محدد",
+   "team": "غزل المحلة"
+  },
+  {
+   "name_en": "Ahmed Dahesh",
+   "name_ar": "",
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/880267-1770744127.jpg",
+   "source": "tm",
+   "source_url": "https://www.transfermarkt.us/ahmed-dahesh/profil/spieler/880267",
+   "license": "غير محدد",
+   "team": "وادي دجلة"
+  },
+  {
+   "name_en": "Mahmoud Talaat",
+   "name_ar": "",
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/1026552-1735236833.png",
+   "source": "tm",
+   "source_url": "https://www.transfermarkt.com/mahmoud-talaat/profil/spieler/1026552",
+   "license": "غير محدد",
+   "team": "وادي دجلة"
+  },
+  {
+   "name_en": "Abdoulaye Diabaté",
+   "name_ar": "عبدولاي دياباتي",
+   "photo": "https://semedia.filgoal.com/Photos/Person/Medium/244820.png",
+   "source": "filgoal",
+   "source_url": "https://www.filgoal.com/players/244820",
+   "license": "غير محدد",
+   "team": "بتروجيت"
+  },
+  {
+   "name_en": "Mohamed Ibrahim Hassan",
+   "name_ar": "",
+   "photo": "https://img.a.transfermarkt.technology/portrait/big/1289096-1770922084.png",
+   "source": "tm",
+   "source_url": "https://www.transfermarkt.com/mohamed-ibrahim/profil/spieler/1289096",
+   "license": "غير محدد",
+   "team": "الزمالك"
   }
  ],
  "coverage": {
