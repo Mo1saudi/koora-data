@@ -1,0 +1,3093 @@
+{
+ "updated": "2026-12-19T12:35:00+02:00",
+ "source": "wikipedia (صورة صندوق المعلومات) + thesportsdb (شارة الفريق)",
+ "note": "لوجو رسمي لكل فريق/منتخب. المنتخبات: شعار الاتحاد لو متاح، وإلا علم البلد (flagcdn) كبديل. الأندية: لوجو حقيقي بس، ومفيش بديل.",
+ "count": 335,
+ "with_logo": 325,
+ "teams": [
+  {
+   "type": "national",
+   "name_ar": "إسبانيا",
+   "name_en": "Spain",
+   "fifa_rank": 1,
+   "code": "ESP",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/ncgqyr1726166942.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=Spain"
+  },
+  {
+   "type": "national",
+   "name_ar": "الأرجنتين",
+   "name_en": "Argentina",
+   "fifa_rank": 2,
+   "code": "ARG",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/3zplhu1726167477.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=Argentina"
+  },
+  {
+   "type": "national",
+   "name_ar": "فرنسا",
+   "name_en": "France",
+   "fifa_rank": 3,
+   "code": "FRA",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/ejx5za1788198941.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=France"
+  },
+  {
+   "type": "national",
+   "name_ar": "إنجلترا",
+   "name_en": "England",
+   "fifa_rank": 4,
+   "code": "ENG",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/vf5ttc1726166739.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=England"
+  },
+  {
+   "type": "national",
+   "name_ar": "البرازيل",
+   "name_en": "Brazil",
+   "fifa_rank": 5,
+   "code": "BRA",
+   "logo": "https://flagcdn.com/w320/br.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/br.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "المغرب",
+   "name_en": "Morocco",
+   "fifa_rank": 6,
+   "code": "MAR",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/hbmwkj1731791275.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=Morocco"
+  },
+  {
+   "type": "national",
+   "name_ar": "البرتغال",
+   "name_en": "Portugal",
+   "fifa_rank": 7,
+   "code": "POR",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/swqvpy1455466083.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=Portugal"
+  },
+  {
+   "type": "national",
+   "name_ar": "بلجيكا",
+   "name_en": "Belgium",
+   "fifa_rank": 8,
+   "code": "BEL",
+   "logo": "https://flagcdn.com/w320/be.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/be.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "هولندا",
+   "name_en": "Netherlands",
+   "fifa_rank": 9,
+   "code": "NED",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/1p0hr41593787110.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=Netherlands"
+  },
+  {
+   "type": "national",
+   "name_ar": "المكسيك",
+   "name_en": "Mexico",
+   "fifa_rank": 10,
+   "code": "MEX",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/3rmosi1748525208.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=Mexico"
+  },
+  {
+   "type": "national",
+   "name_ar": "كولومبيا",
+   "name_en": "Colombia",
+   "fifa_rank": 11,
+   "code": "COL",
+   "logo": "https://flagcdn.com/w320/co.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/co.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "ألمانيا",
+   "name_en": "Germany",
+   "fifa_rank": 12,
+   "code": "GER",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/1xysi51726167152.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=Germany"
+  },
+  {
+   "type": "national",
+   "name_ar": "كرواتيا",
+   "name_en": "Croatia",
+   "fifa_rank": 13,
+   "code": "CRO",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/84cfeg1789271106.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=Croatia"
+  },
+  {
+   "type": "national",
+   "name_ar": "سويسرا",
+   "name_en": "Switzerland",
+   "fifa_rank": 14,
+   "code": "SUI",
+   "logo": "https://flagcdn.com/w320/ch.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ch.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "إيطاليا",
+   "name_en": "Italy",
+   "fifa_rank": 15,
+   "code": "ITA",
+   "logo": "https://flagcdn.com/w320/it.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/it.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "الولايات المتحدة",
+   "name_en": "USA",
+   "fifa_rank": 16,
+   "code": "USA",
+   "logo": "https://flagcdn.com/w320/us.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/us.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "اليابان",
+   "name_en": "Japan",
+   "fifa_rank": 17,
+   "code": "JPN",
+   "logo": "https://flagcdn.com/w320/jp.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/jp.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "السنغال",
+   "name_en": "Senegal",
+   "fifa_rank": 18,
+   "code": "SEN",
+   "logo": "https://flagcdn.com/w320/sn.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/sn.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "النرويج",
+   "name_en": "Norway",
+   "fifa_rank": 19,
+   "code": "NOR",
+   "logo": "https://flagcdn.com/w320/no.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/no.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "أوروغواي",
+   "name_en": "Uruguay",
+   "fifa_rank": 20,
+   "code": "URU",
+   "logo": "https://flagcdn.com/w320/uy.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/uy.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "الدنمارك",
+   "name_en": "Denmark",
+   "fifa_rank": 21,
+   "code": "DEN",
+   "logo": "https://flagcdn.com/w320/dk.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/dk.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "إيران",
+   "name_en": "IR Iran",
+   "fifa_rank": 22,
+   "code": "IRN",
+   "logo": "https://flagcdn.com/w320/ir.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ir.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "النمسا",
+   "name_en": "Austria",
+   "fifa_rank": 23,
+   "code": "AUT",
+   "logo": "https://flagcdn.com/w320/at.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/at.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "مصر",
+   "name_en": "Egypt",
+   "fifa_rank": 24,
+   "code": "EGY",
+   "logo": "https://flagcdn.com/w320/eg.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/eg.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "الإكوادور",
+   "name_en": "Ecuador",
+   "fifa_rank": 25,
+   "code": "ECU",
+   "logo": "https://flagcdn.com/w320/ec.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ec.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "نيجيريا",
+   "name_en": "Nigeria",
+   "fifa_rank": 26,
+   "code": "NGA",
+   "logo": "https://flagcdn.com/w320/ng.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ng.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "تركيا",
+   "name_en": "Türkiye",
+   "fifa_rank": 27,
+   "code": "TUR",
+   "logo": "https://flagcdn.com/w320/tr.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/tr.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "أستراليا",
+   "name_en": "Australia",
+   "fifa_rank": 28,
+   "code": "AUS",
+   "logo": "https://flagcdn.com/w320/au.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/au.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "الجزائر",
+   "name_en": "Algeria",
+   "fifa_rank": 29,
+   "code": "ALG",
+   "logo": "https://flagcdn.com/w320/dz.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/dz.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "كندا",
+   "name_en": "Canada",
+   "fifa_rank": 30,
+   "code": "CAN",
+   "logo": "https://flagcdn.com/w320/ca.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ca.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "ساحل العاج",
+   "name_en": "Côte d'Ivoire",
+   "fifa_rank": 31,
+   "code": "CIV",
+   "logo": "https://flagcdn.com/w320/ci.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ci.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "كوريا الجنوبية",
+   "name_en": "Korea Republic",
+   "fifa_rank": 32,
+   "code": "KOR",
+   "logo": "https://flagcdn.com/w320/kr.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/kr.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "أوكرانيا",
+   "name_en": "Ukraine",
+   "fifa_rank": 33,
+   "code": "UKR",
+   "logo": "https://flagcdn.com/w320/ua.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ua.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "باراغواي",
+   "name_en": "Paraguay",
+   "fifa_rank": 34,
+   "code": "PAR",
+   "logo": "https://flagcdn.com/w320/py.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/py.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "روسيا",
+   "name_en": "Russia",
+   "fifa_rank": 35,
+   "code": "RUS",
+   "logo": "https://flagcdn.com/w320/ru.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ru.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "بولندا",
+   "name_en": "Poland",
+   "fifa_rank": 36,
+   "code": "POL",
+   "logo": "https://flagcdn.com/w320/pl.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/pl.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "السويد",
+   "name_en": "Sweden",
+   "fifa_rank": 37,
+   "code": "SWE",
+   "logo": "https://flagcdn.com/w320/se.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/se.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "ويلز",
+   "name_en": "Wales",
+   "fifa_rank": 38,
+   "code": "WAL",
+   "logo": "https://flagcdn.com/w320/gb-wls.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/gb-wls.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "المجر",
+   "name_en": "Hungary",
+   "fifa_rank": 39,
+   "code": "HUN",
+   "logo": "https://flagcdn.com/w320/hu.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/hu.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "صربيا",
+   "name_en": "Serbia",
+   "fifa_rank": 40,
+   "code": "SRB",
+   "logo": "https://flagcdn.com/w320/rs.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/rs.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "جمهورية الكونغو الديمقراطية",
+   "name_en": "Congo DR",
+   "fifa_rank": 41,
+   "code": "COD",
+   "logo": "https://flagcdn.com/w320/cd.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/cd.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "إسكتلندا",
+   "name_en": "Scotland",
+   "fifa_rank": 42,
+   "code": "SCO",
+   "logo": "https://flagcdn.com/w320/gb-sct.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/gb-sct.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "الكاميرون",
+   "name_en": "Cameroon",
+   "fifa_rank": 43,
+   "code": "CMR",
+   "logo": "https://flagcdn.com/w320/cm.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/cm.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "بنما",
+   "name_en": "Panama",
+   "fifa_rank": 44,
+   "code": "PAN",
+   "logo": "https://flagcdn.com/w320/pa.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/pa.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "سلوفاكيا",
+   "name_en": "Slovakia",
+   "fifa_rank": 45,
+   "code": "SVK",
+   "logo": "https://flagcdn.com/w320/sk.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/sk.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "اليونان",
+   "name_en": "Greece",
+   "fifa_rank": 46,
+   "code": "GRE",
+   "logo": "https://flagcdn.com/w320/gr.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/gr.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "فنزويلا",
+   "name_en": "Venezuela",
+   "fifa_rank": 47,
+   "code": "VEN",
+   "logo": "https://flagcdn.com/w320/ve.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ve.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "جمهورية التشيك",
+   "name_en": "Czechia",
+   "fifa_rank": 48,
+   "code": "CZE",
+   "logo": "https://flagcdn.com/w320/cz.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/cz.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "تشيلي",
+   "name_en": "Chile",
+   "fifa_rank": 49,
+   "code": "CHI",
+   "logo": "https://flagcdn.com/w320/cl.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/cl.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "بيرو",
+   "name_en": "Peru",
+   "fifa_rank": 50,
+   "code": "PER",
+   "logo": "https://flagcdn.com/w320/pe.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/pe.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "كوستاريكا",
+   "name_en": "Costa Rica",
+   "fifa_rank": 51,
+   "code": "CRC",
+   "logo": "https://flagcdn.com/w320/cr.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/cr.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "رومانيا",
+   "name_en": "Romania",
+   "fifa_rank": 52,
+   "code": "ROU",
+   "logo": "https://flagcdn.com/w320/ro.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ro.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "مالي",
+   "name_en": "Mali",
+   "fifa_rank": 53,
+   "code": "MLI",
+   "logo": "https://flagcdn.com/w320/ml.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ml.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "جنوب إفريقيا",
+   "name_en": "South Africa",
+   "fifa_rank": 54,
+   "code": "RSA",
+   "logo": "https://flagcdn.com/w320/za.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/za.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "جمهورية أيرلندا",
+   "name_en": "Republic of Ireland",
+   "fifa_rank": 55,
+   "code": "IRL",
+   "logo": "https://flagcdn.com/w320/ie.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ie.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "سلوفينيا",
+   "name_en": "Slovenia",
+   "fifa_rank": 56,
+   "code": "SVN",
+   "logo": "https://flagcdn.com/w320/si.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/si.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "تونس",
+   "name_en": "Tunisia",
+   "fifa_rank": 57,
+   "code": "TUN",
+   "logo": "https://flagcdn.com/w320/tn.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/tn.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "السعودية",
+   "name_en": "Saudi Arabia",
+   "fifa_rank": 58,
+   "code": "KSA",
+   "logo": "https://flagcdn.com/w320/sa.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/sa.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "قطر",
+   "name_en": "Qatar",
+   "fifa_rank": 59,
+   "code": "QAT",
+   "logo": "https://flagcdn.com/w320/qa.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/qa.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "أوزبكستان",
+   "name_en": "Uzbekistan",
+   "fifa_rank": 60,
+   "code": "UZB",
+   "logo": "https://flagcdn.com/w320/uz.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/uz.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "البوسنة والهرسك",
+   "name_en": "Bosnia and Herzegovina",
+   "fifa_rank": 61,
+   "code": "BIH",
+   "logo": "https://flagcdn.com/w320/ba.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ba.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "بوركينا فاسو",
+   "name_en": "Burkina Faso",
+   "fifa_rank": 62,
+   "code": "BFA",
+   "logo": "https://flagcdn.com/w320/bf.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/bf.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "العراق",
+   "name_en": "Iraq",
+   "fifa_rank": 63,
+   "code": "IRQ",
+   "logo": "https://flagcdn.com/w320/iq.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/iq.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "الرأس الأخضر",
+   "name_en": "Cabo Verde",
+   "fifa_rank": 64,
+   "code": "CPV",
+   "logo": "https://flagcdn.com/w320/cv.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/cv.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "غانا",
+   "name_en": "Ghana",
+   "fifa_rank": 65,
+   "code": "GHA",
+   "logo": "https://flagcdn.com/w320/gh.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/gh.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "هندوراس",
+   "name_en": "Honduras",
+   "fifa_rank": 66,
+   "code": "HON",
+   "logo": "https://flagcdn.com/w320/hn.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/hn.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "ألبانيا",
+   "name_en": "Albania",
+   "fifa_rank": 67,
+   "code": "ALB",
+   "logo": "https://flagcdn.com/w320/al.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/al.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "الإمارات العربية المتحدة",
+   "name_en": "United Arab Emirates",
+   "fifa_rank": 68,
+   "code": "UAE",
+   "logo": "https://flagcdn.com/w320/ae.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ae.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "مقدونيا الشمالية",
+   "name_en": "North Macedonia",
+   "fifa_rank": 69,
+   "code": "MKD",
+   "logo": "https://flagcdn.com/w320/mk.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/mk.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "أيرلندا الشمالية",
+   "name_en": "Northern Ireland",
+   "fifa_rank": 70,
+   "code": "NIR",
+   "logo": "https://flagcdn.com/w320/gb-nir.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/gb-nir.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "جامايكا",
+   "name_en": "Jamaica",
+   "fifa_rank": 71,
+   "code": "JAM",
+   "logo": "https://flagcdn.com/w320/jm.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/jm.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "جورجيا (توضيح)",
+   "name_en": "Georgia",
+   "fifa_rank": 72,
+   "code": "GEO",
+   "logo": "https://flagcdn.com/w320/us-ga.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/us-ga.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "الأردن",
+   "name_en": "Jordan",
+   "fifa_rank": 73,
+   "code": "JOR",
+   "logo": "https://flagcdn.com/w320/jo.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/jo.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "آيسلندا",
+   "name_en": "Iceland",
+   "fifa_rank": 74,
+   "code": "ISL",
+   "logo": "https://flagcdn.com/w320/is.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/is.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "فنلندا",
+   "name_en": "Finland",
+   "fifa_rank": 75,
+   "code": "FIN",
+   "logo": "https://flagcdn.com/w320/fi.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/fi.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "إسرائيل",
+   "name_en": "Israel",
+   "fifa_rank": 76,
+   "code": "ISR",
+   "logo": "https://flagcdn.com/w320/il.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/il.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "بوليفيا",
+   "name_en": "Bolivia",
+   "fifa_rank": 77,
+   "code": "BOL",
+   "logo": "https://flagcdn.com/w320/bo.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/bo.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "كوسوفو",
+   "name_en": "Kosovo",
+   "fifa_rank": 78,
+   "code": "KOS",
+   "logo": "https://flagcdn.com/w320/xk.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/xk.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "سلطنة عمان",
+   "name_en": "Oman",
+   "fifa_rank": 79,
+   "code": "OMA",
+   "logo": "https://flagcdn.com/w320/om.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/om.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "الجبل الأسود",
+   "name_en": "Montenegro",
+   "fifa_rank": 80,
+   "code": "MNE",
+   "logo": "https://flagcdn.com/w320/me.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/me.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "غينيا",
+   "name_en": "Guinea",
+   "fifa_rank": 81,
+   "code": "GUI",
+   "logo": "https://flagcdn.com/w320/gn.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/gn.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "كوراساو",
+   "name_en": "Curaçao",
+   "fifa_rank": 82,
+   "code": "CUW",
+   "logo": "https://flagcdn.com/w320/cw.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/cw.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "سوريا",
+   "name_en": "Syria",
+   "fifa_rank": 83,
+   "code": "SYR",
+   "logo": "https://flagcdn.com/w320/sy.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/sy.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "الغابون",
+   "name_en": "Gabon",
+   "fifa_rank": 84,
+   "code": "GAB",
+   "logo": "https://flagcdn.com/w320/ga.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ga.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "بلغاريا",
+   "name_en": "Bulgaria",
+   "fifa_rank": 85,
+   "code": "BUL",
+   "logo": "https://flagcdn.com/w320/bg.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/bg.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "نيوزيلندا",
+   "name_en": "New Zealand",
+   "fifa_rank": 86,
+   "code": "NZL",
+   "logo": "https://flagcdn.com/w320/nz.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/nz.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "أنغولا",
+   "name_en": "Angola",
+   "fifa_rank": 87,
+   "code": "ANG",
+   "logo": "https://flagcdn.com/w320/ao.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ao.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "هايتي",
+   "name_en": "Haiti",
+   "fifa_rank": 88,
+   "code": "HAI",
+   "logo": "https://flagcdn.com/w320/ht.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ht.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "أوغندا",
+   "name_en": "Uganda",
+   "fifa_rank": 89,
+   "code": "UGA",
+   "logo": "https://flagcdn.com/w320/ug.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ug.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "زامبيا",
+   "name_en": "Zambia",
+   "fifa_rank": 90,
+   "code": "ZAM",
+   "logo": "https://flagcdn.com/w320/zm.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/zm.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "الصين",
+   "name_en": "China PR",
+   "fifa_rank": 91,
+   "code": "CHN",
+   "logo": "https://flagcdn.com/w320/cn.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/cn.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "البحرين",
+   "name_en": "Bahrain",
+   "fifa_rank": 92,
+   "code": "BHR",
+   "logo": "https://flagcdn.com/w320/bh.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/bh.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "بنين",
+   "name_en": "Benin",
+   "fifa_rank": 93,
+   "code": "BEN",
+   "logo": "https://flagcdn.com/w320/bj.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/bj.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "تايلاند",
+   "name_en": "Thailand",
+   "fifa_rank": 94,
+   "code": "THA",
+   "logo": "https://flagcdn.com/w320/th.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/th.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "دولة فلسطين",
+   "name_en": "Palestine",
+   "fifa_rank": 95,
+   "code": "PLE",
+   "logo": "https://flagcdn.com/w320/ps.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ps.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "بيلاروس",
+   "name_en": "Belarus",
+   "fifa_rank": 96,
+   "code": "BLR",
+   "logo": "https://flagcdn.com/w320/by.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/by.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "غواتيمالا",
+   "name_en": "Guatemala",
+   "fifa_rank": 97,
+   "code": "GUA",
+   "logo": "https://flagcdn.com/w320/gt.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/gt.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "لوكسمبورغ",
+   "name_en": "Luxembourg",
+   "fifa_rank": 98,
+   "code": "LUX",
+   "logo": "https://flagcdn.com/w320/lu.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/lu.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "فيتنام",
+   "name_en": "Vietnam",
+   "fifa_rank": 99,
+   "code": "VIE",
+   "logo": "https://flagcdn.com/w320/vn.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/vn.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "السلفادور",
+   "name_en": "El Salvador",
+   "fifa_rank": 100,
+   "code": "SLV",
+   "logo": "https://flagcdn.com/w320/sv.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/sv.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "طاجيكستان",
+   "name_en": "Tajikistan",
+   "fifa_rank": 101,
+   "code": "TJK",
+   "logo": "https://flagcdn.com/w320/tj.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/tj.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "ترينيداد وتوباغو",
+   "name_en": "Trinidad and Tobago",
+   "fifa_rank": 102,
+   "code": "TRI",
+   "logo": "https://flagcdn.com/w320/tt.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/tt.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "موزمبيق",
+   "name_en": "Mozambique",
+   "fifa_rank": 103,
+   "code": "MOZ",
+   "logo": "https://flagcdn.com/w320/mz.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/mz.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "مدغشقر",
+   "name_en": "Madagascar",
+   "fifa_rank": 104,
+   "code": "MAD",
+   "logo": "https://flagcdn.com/w320/mg.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/mg.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "غينيا الاستوائية",
+   "name_en": "Equatorial Guinea",
+   "fifa_rank": 105,
+   "code": "EQG",
+   "logo": "https://flagcdn.com/w320/gq.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/gq.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "قرغيزستان",
+   "name_en": "Kyrgyz Republic",
+   "fifa_rank": 106,
+   "code": "KGZ",
+   "logo": "https://flagcdn.com/w320/kg.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/kg.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "أرمينيا",
+   "name_en": "Armenia",
+   "fifa_rank": 107,
+   "code": "ARM",
+   "logo": "https://flagcdn.com/w320/am.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/am.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "جزر القمر",
+   "name_en": "Comoros",
+   "fifa_rank": 108,
+   "code": "COM",
+   "logo": "https://flagcdn.com/w320/km.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/km.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "كينيا",
+   "name_en": "Kenya",
+   "fifa_rank": 109,
+   "code": "KEN",
+   "logo": "https://flagcdn.com/w320/ke.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ke.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "ليبيا",
+   "name_en": "Libya",
+   "fifa_rank": 110,
+   "code": "LBY",
+   "logo": "https://flagcdn.com/w320/ly.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ly.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "كازاخستان",
+   "name_en": "Kazakhstan",
+   "fifa_rank": 111,
+   "code": "KAZ",
+   "logo": "https://flagcdn.com/w320/kz.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/kz.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "تنزانيا",
+   "name_en": "Tanzania",
+   "fifa_rank": 112,
+   "code": "TAN",
+   "logo": "https://flagcdn.com/w320/tz.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/tz.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "موريتانيا",
+   "name_en": "Mauritania",
+   "fifa_rank": 113,
+   "code": "MTN",
+   "logo": "https://flagcdn.com/w320/mr.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/mr.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "النيجر",
+   "name_en": "Niger",
+   "fifa_rank": 114,
+   "code": "NIG",
+   "logo": "https://flagcdn.com/w320/ne.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ne.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "لبنان",
+   "name_en": "Lebanon",
+   "fifa_rank": 115,
+   "code": "LBN",
+   "logo": "https://flagcdn.com/w320/lb.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/lb.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "غامبيا",
+   "name_en": "The Gambia",
+   "fifa_rank": 116,
+   "code": "GAM",
+   "logo": "https://flagcdn.com/w320/gm.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/gm.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "السودان",
+   "name_en": "Sudan",
+   "fifa_rank": 117,
+   "code": "SDN",
+   "logo": "https://flagcdn.com/w320/sd.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/sd.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "إندونيسيا",
+   "name_en": "Indonesia",
+   "fifa_rank": 118,
+   "code": "IDN",
+   "logo": "https://flagcdn.com/w320/id.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/id.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "توغو",
+   "name_en": "Togo",
+   "fifa_rank": 119,
+   "code": "TOG",
+   "logo": "https://flagcdn.com/w320/tg.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/tg.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "كوريا الشمالية",
+   "name_en": "DPR Korea",
+   "fifa_rank": 120,
+   "code": "PRK",
+   "logo": "https://flagcdn.com/w320/kp.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/kp.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "ناميبيا",
+   "name_en": "Namibia",
+   "fifa_rank": 121,
+   "code": "NAM",
+   "logo": "https://flagcdn.com/w320/na.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/na.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "سيراليون",
+   "name_en": "Sierra Leone",
+   "fifa_rank": 122,
+   "code": "SLE",
+   "logo": "https://flagcdn.com/w320/sl.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/sl.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "جزر فارو",
+   "name_en": "Faroe Islands",
+   "fifa_rank": 123,
+   "code": "FRO",
+   "logo": "https://flagcdn.com/w320/fo.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/fo.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "قبرص",
+   "name_en": "Cyprus",
+   "fifa_rank": 124,
+   "code": "CYP",
+   "logo": "https://flagcdn.com/w320/cy.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/cy.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "سورينام",
+   "name_en": "Suriname",
+   "fifa_rank": 125,
+   "code": "SUR",
+   "logo": "https://flagcdn.com/w320/sr.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/sr.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "أذربيجان",
+   "name_en": "Azerbaijan",
+   "fifa_rank": 126,
+   "code": "AZE",
+   "logo": "https://flagcdn.com/w320/az.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/az.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "إستونيا",
+   "name_en": "Estonia",
+   "fifa_rank": 127,
+   "code": "EST",
+   "logo": "https://flagcdn.com/w320/ee.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ee.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "رواندا",
+   "name_en": "Rwanda",
+   "fifa_rank": 128,
+   "code": "RWA",
+   "logo": "https://flagcdn.com/w320/rw.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/rw.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "ملاوي",
+   "name_en": "Malawi",
+   "fifa_rank": 129,
+   "code": "MWI",
+   "logo": "https://flagcdn.com/w320/mw.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/mw.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "زيمبابوي",
+   "name_en": "Zimbabwe",
+   "fifa_rank": 130,
+   "code": "ZIM",
+   "logo": "https://flagcdn.com/w320/zw.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/zw.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "نيكاراغوا",
+   "name_en": "Nicaragua",
+   "fifa_rank": 131,
+   "code": "NCA",
+   "logo": "https://flagcdn.com/w320/ni.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ni.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "غينيا بيساو",
+   "name_en": "Guinea-Bissau",
+   "fifa_rank": 132,
+   "code": "GNB",
+   "logo": "https://flagcdn.com/w320/gw.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/gw.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "الكويت",
+   "name_en": "Kuwait",
+   "fifa_rank": 133,
+   "code": "KUW",
+   "logo": "https://flagcdn.com/w320/kw.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/kw.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "كونغو (توضيح)",
+   "name_en": "Congo",
+   "fifa_rank": 134,
+   "code": "CGO",
+   "logo": "https://flagcdn.com/w320/cg.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/cg.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "الفلبين",
+   "name_en": "Philippines",
+   "fifa_rank": 135,
+   "code": "PHI",
+   "logo": "https://flagcdn.com/w320/ph.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ph.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "ماليزيا",
+   "name_en": "Malaysia",
+   "fifa_rank": 136,
+   "code": "MAS",
+   "logo": "https://flagcdn.com/w320/my.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/my.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "لاتفيا",
+   "name_en": "Latvia",
+   "fifa_rank": 137,
+   "code": "LVA",
+   "logo": "https://flagcdn.com/w320/lv.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/lv.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "الهند",
+   "name_en": "India",
+   "fifa_rank": 138,
+   "code": "IND",
+   "logo": "https://flagcdn.com/w320/in.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/in.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "جمهورية إفريقيا الوسطى",
+   "name_en": "Central African Republic",
+   "fifa_rank": 139,
+   "code": "CTA",
+   "logo": "https://flagcdn.com/w320/cf.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/cf.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "ليبيريا",
+   "name_en": "Liberia",
+   "fifa_rank": 140,
+   "code": "LBR",
+   "logo": "https://flagcdn.com/w320/lr.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/lr.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "تركمانستان",
+   "name_en": "Turkmenistan",
+   "fifa_rank": 141,
+   "code": "TKM",
+   "logo": "https://flagcdn.com/w320/tm.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/tm.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "بوروندي",
+   "name_en": "Burundi",
+   "fifa_rank": 142,
+   "code": "BDI",
+   "logo": "https://flagcdn.com/w320/bi.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/bi.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "إثيوبيا",
+   "name_en": "Ethiopia",
+   "fifa_rank": 143,
+   "code": "ETH",
+   "logo": "https://flagcdn.com/w320/et.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/et.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "جمهورية الدومينيكان",
+   "name_en": "Dominican Republic",
+   "fifa_rank": 144,
+   "code": "DOM",
+   "logo": "https://flagcdn.com/w320/do.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/do.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "اليمن",
+   "name_en": "Yemen",
+   "fifa_rank": 145,
+   "code": "YEM",
+   "logo": "https://flagcdn.com/w320/ye.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ye.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "ليسوتو",
+   "name_en": "Lesotho",
+   "fifa_rank": 146,
+   "code": "LES",
+   "logo": "https://flagcdn.com/w320/ls.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ls.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "بوتسوانا",
+   "name_en": "Botswana",
+   "fifa_rank": 147,
+   "code": "BOT",
+   "logo": "https://flagcdn.com/w320/bw.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/bw.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "سنغافورة",
+   "name_en": "Singapore",
+   "fifa_rank": 148,
+   "code": "SGP",
+   "logo": "https://flagcdn.com/w320/sg.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/sg.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "ليتوانيا",
+   "name_en": "Lithuania",
+   "fifa_rank": 149,
+   "code": "LTU",
+   "logo": "https://flagcdn.com/w320/lt.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/lt.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "غيانا",
+   "name_en": "Guyana",
+   "fifa_rank": 150,
+   "code": "GUY",
+   "logo": "https://flagcdn.com/w320/gy.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/gy.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "كاليدونيا الجديدة",
+   "name_en": "New Caledonia",
+   "fifa_rank": 151,
+   "code": "NCL",
+   "logo": "https://flagcdn.com/w320/nc.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/nc.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "سانت كيتس ونيفيس",
+   "name_en": "St Kitts and Nevis",
+   "fifa_rank": 152,
+   "code": "SKN",
+   "logo": "https://flagcdn.com/w320/kn.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/kn.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "جزر سليمان",
+   "name_en": "Solomon Islands",
+   "fifa_rank": 153,
+   "code": "SOL",
+   "logo": "https://flagcdn.com/w320/sb.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/sb.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "بورتوريكو",
+   "name_en": "Puerto Rico",
+   "fifa_rank": 154,
+   "code": "PUR",
+   "logo": "https://flagcdn.com/w320/pr.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/pr.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "فيجي",
+   "name_en": "Fiji",
+   "fifa_rank": 155,
+   "code": "FIJ",
+   "logo": "https://flagcdn.com/w320/fj.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/fj.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "هونغ كونغ",
+   "name_en": "Hong Kong, China",
+   "fifa_rank": 156,
+   "code": "HKG",
+   "logo": "https://flagcdn.com/w320/hk.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/hk.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "تاهيتي",
+   "name_en": "Tahiti",
+   "fifa_rank": 157,
+   "code": "TAH",
+   "logo": "https://flagcdn.com/w320/pf.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/pf.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "ميانمار",
+   "name_en": "Myanmar",
+   "fifa_rank": 158,
+   "code": "MYA",
+   "logo": "https://flagcdn.com/w320/mm.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/mm.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "مولدوفا",
+   "name_en": "Moldova",
+   "fifa_rank": 159,
+   "code": "MDA",
+   "logo": "https://flagcdn.com/w320/md.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/md.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "فانواتو",
+   "name_en": "Vanuatu",
+   "fifa_rank": 160,
+   "code": "VAN",
+   "logo": "https://flagcdn.com/w320/vu.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/vu.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "مالطا",
+   "name_en": "Malta",
+   "fifa_rank": 161,
+   "code": "MLT",
+   "logo": "https://flagcdn.com/w320/mt.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/mt.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "أنتيغوا وباربودا",
+   "name_en": "Antigua and Barbuda",
+   "fifa_rank": 162,
+   "code": "ATG",
+   "logo": "https://flagcdn.com/w320/ag.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ag.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "غرينادا",
+   "name_en": "Grenada",
+   "fifa_rank": 163,
+   "code": "GRN",
+   "logo": "https://flagcdn.com/w320/gd.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/gd.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "كوبا",
+   "name_en": "Cuba",
+   "fifa_rank": 164,
+   "code": "CUB",
+   "logo": "https://flagcdn.com/w320/cu.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/cu.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "إسواتيني",
+   "name_en": "Eswatini",
+   "fifa_rank": 165,
+   "code": "SWZ",
+   "logo": "https://flagcdn.com/w320/sz.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/sz.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "سانت لوسيا",
+   "name_en": "St Lucia",
+   "fifa_rank": 166,
+   "code": "LCA",
+   "logo": "https://flagcdn.com/w320/lc.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/lc.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "برمودا",
+   "name_en": "Bermuda",
+   "fifa_rank": 167,
+   "code": "BER",
+   "logo": "https://flagcdn.com/w320/bm.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/bm.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "بابوا غينيا الجديدة",
+   "name_en": "Papua New Guinea",
+   "fifa_rank": 168,
+   "code": "PNG",
+   "logo": "https://flagcdn.com/w320/pg.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/pg.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "جنوب السودان",
+   "name_en": "South Sudan",
+   "fifa_rank": 169,
+   "code": "SSD",
+   "logo": "https://flagcdn.com/w320/ss.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ss.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "سانت فنسنت وجزر غرينادين",
+   "name_en": "St Vincent and the Grenadines",
+   "fifa_rank": 170,
+   "code": "VIN",
+   "logo": "https://flagcdn.com/w320/vc.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/vc.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "أفغانستان",
+   "name_en": "Afghanistan",
+   "fifa_rank": 171,
+   "code": "AFG",
+   "logo": "https://flagcdn.com/w320/af.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/af.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "أندورا",
+   "name_en": "Andorra",
+   "fifa_rank": 172,
+   "code": "AND",
+   "logo": "https://flagcdn.com/w320/ad.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ad.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "المالديف",
+   "name_en": "Maldives",
+   "fifa_rank": 173,
+   "code": "MDV",
+   "logo": "https://flagcdn.com/w320/mv.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/mv.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "تايوان",
+   "name_en": "Chinese Taipei",
+   "fifa_rank": 174,
+   "code": "TPE",
+   "logo": "https://flagcdn.com/w320/tw.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/tw.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "كمبوديا",
+   "name_en": "Cambodia",
+   "fifa_rank": 175,
+   "code": "CAM",
+   "logo": "https://flagcdn.com/w320/kh.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/kh.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "مونتسرات",
+   "name_en": "Montserrat",
+   "fifa_rank": 176,
+   "code": "MSR",
+   "logo": "https://flagcdn.com/w320/ms.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ms.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "نيبال",
+   "name_en": "Nepal",
+   "fifa_rank": 177,
+   "code": "NEP",
+   "logo": "https://flagcdn.com/w320/np.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/np.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "موريشيوس",
+   "name_en": "Mauritius",
+   "fifa_rank": 178,
+   "code": "MRI",
+   "logo": "https://flagcdn.com/w320/mu.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/mu.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "بربادوس",
+   "name_en": "Barbados",
+   "fifa_rank": 179,
+   "code": "BRB",
+   "logo": "https://flagcdn.com/w320/bb.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/bb.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "بليز",
+   "name_en": "Belize",
+   "fifa_rank": 180,
+   "code": "BLZ",
+   "logo": "https://flagcdn.com/w320/bz.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/bz.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "بنغلاديش",
+   "name_en": "Bangladesh",
+   "fifa_rank": 181,
+   "code": "BAN",
+   "logo": "https://flagcdn.com/w320/bd.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/bd.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "دومينيكا",
+   "name_en": "Dominica",
+   "fifa_rank": 182,
+   "code": "DMA",
+   "logo": "https://flagcdn.com/w320/dm.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/dm.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "تشاد",
+   "name_en": "Chad",
+   "fifa_rank": 183,
+   "code": "CHA",
+   "logo": "https://flagcdn.com/w320/td.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/td.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "إرتريا",
+   "name_en": "Eritrea",
+   "fifa_rank": 184,
+   "code": "ERI",
+   "logo": "https://flagcdn.com/w320/er.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/er.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "لاوس",
+   "name_en": "Laos",
+   "fifa_rank": 185,
+   "code": "LAO",
+   "logo": "https://flagcdn.com/w320/la.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/la.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "جزر كوك",
+   "name_en": "Cook Islands",
+   "fifa_rank": 186,
+   "code": "COK",
+   "logo": "https://flagcdn.com/w320/ck.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ck.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "سريلانكا",
+   "name_en": "Sri Lanka",
+   "fifa_rank": 187,
+   "code": "SRI",
+   "logo": "https://flagcdn.com/w320/lk.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/lk.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "ساموا",
+   "name_en": "Samoa",
+   "fifa_rank": 188,
+   "code": "SAM",
+   "logo": "https://flagcdn.com/w320/ws.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ws.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "أروبا",
+   "name_en": "Aruba",
+   "fifa_rank": 189,
+   "code": "ARU",
+   "logo": "https://flagcdn.com/w320/aw.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/aw.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "منغوليا",
+   "name_en": "Mongolia",
+   "fifa_rank": 190,
+   "code": "MNG",
+   "logo": "https://flagcdn.com/w320/mn.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/mn.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "ساموا الأمريكية",
+   "name_en": "American Samoa",
+   "fifa_rank": 191,
+   "code": "ASA",
+   "logo": "https://flagcdn.com/w320/as.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/as.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "بوتان",
+   "name_en": "Bhutan",
+   "fifa_rank": 192,
+   "code": "BHU",
+   "logo": "https://flagcdn.com/w320/bt.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/bt.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "ماكاو",
+   "name_en": "Macau",
+   "fifa_rank": 193,
+   "code": "MAC",
+   "logo": "https://flagcdn.com/w320/mo.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/mo.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "بروناي",
+   "name_en": "Brunei Darussalam",
+   "fifa_rank": 194,
+   "code": "BRU",
+   "logo": "https://flagcdn.com/w320/bn.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/bn.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "ساو تومي وبرينسيب",
+   "name_en": "São Tomé and Príncipe",
+   "fifa_rank": 195,
+   "code": "STP",
+   "logo": "https://flagcdn.com/w320/st.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/st.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "جيبوتي",
+   "name_en": "Djibouti",
+   "fifa_rank": 196,
+   "code": "DJI",
+   "logo": "https://flagcdn.com/w320/dj.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/dj.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "جزر كايمان",
+   "name_en": "Cayman Islands",
+   "fifa_rank": 197,
+   "code": "CAY",
+   "logo": "https://flagcdn.com/w320/ky.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ky.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "باكستان",
+   "name_en": "Pakistan",
+   "fifa_rank": 198,
+   "code": "PAK",
+   "logo": "https://flagcdn.com/w320/pk.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/pk.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "الصومال",
+   "name_en": "Somalia",
+   "fifa_rank": 199,
+   "code": "SOM",
+   "logo": "https://flagcdn.com/w320/so.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/so.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "تونغا",
+   "name_en": "Tonga",
+   "fifa_rank": 200,
+   "code": "TGA",
+   "logo": "https://flagcdn.com/w320/to.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/to.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "تيمور الشرقية",
+   "name_en": "Timor-Leste",
+   "fifa_rank": 201,
+   "code": "TLS",
+   "logo": "https://flagcdn.com/w320/tl.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/tl.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "جبل طارق",
+   "name_en": "Gibraltar",
+   "fifa_rank": 202,
+   "code": "GIB",
+   "logo": "https://flagcdn.com/w320/gi.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/gi.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "غوام",
+   "name_en": "Guam",
+   "fifa_rank": 203,
+   "code": "GUM",
+   "logo": "https://flagcdn.com/w320/gu.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/gu.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "سيشل",
+   "name_en": "Seychelles",
+   "fifa_rank": 204,
+   "code": "SEY",
+   "logo": "https://flagcdn.com/w320/sc.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/sc.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "جزر توركس وكايكوس",
+   "name_en": "Turks and Caicos Islands",
+   "fifa_rank": 205,
+   "code": "TCA",
+   "logo": "https://flagcdn.com/w320/tc.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/tc.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "ليختنشتاين",
+   "name_en": "Liechtenstein",
+   "fifa_rank": 206,
+   "code": "LIE",
+   "logo": "https://flagcdn.com/w320/li.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/li.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "جزر البهاما",
+   "name_en": "Bahamas",
+   "fifa_rank": 207,
+   "code": "BAH",
+   "logo": "https://flagcdn.com/w320/bs.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/bs.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "جزر العذراء الأمريكية",
+   "name_en": "US Virgin Islands",
+   "fifa_rank": 208,
+   "code": "VIR",
+   "logo": "https://flagcdn.com/w320/vi.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/vi.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "جزر العذراء البريطانية",
+   "name_en": "British Virgin Islands",
+   "fifa_rank": 209,
+   "code": "VGB",
+   "logo": "https://flagcdn.com/w320/vg.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/vg.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "أنغويلا",
+   "name_en": "Anguilla",
+   "fifa_rank": 210,
+   "code": "AIA",
+   "logo": "https://flagcdn.com/w320/ai.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/ai.png"
+  },
+  {
+   "type": "national",
+   "name_ar": "سان مارينو",
+   "name_en": "San Marino",
+   "fifa_rank": 211,
+   "code": "SMR",
+   "logo": "https://flagcdn.com/w320/sm.png",
+   "source": "flagcdn (علم البلد)",
+   "source_url": "https://flagcdn.com/w320/sm.png"
+  },
+  {
+   "type": "club",
+   "name_ar": "أبو قير للأسمدة",
+   "name_en": "Abou Qir Fertilizers",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/i7rxde1786059556.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=Abou%20Qir%20Fertilizers"
+  },
+  {
+   "type": "club",
+   "name_ar": "بترول أسيوط",
+   "name_en": "Asyut Petroleum",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/kkohuv1786057778.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=Asyut%20Petroleum"
+  },
+  {
+   "type": "club",
+   "name_ar": "سيراميكا كليوباترا",
+   "name_en": "Ceramica Cleopatra",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/xy4shs1751422167.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=Ceramica%20Cleopatra"
+  },
+  {
+   "type": "club",
+   "name_ar": "وادي دجلة",
+   "name_en": "Wadi Degla",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/2rchzz1589807440.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=Wadi%20Degla"
+  },
+  {
+   "type": "club",
+   "name_ar": "إنبي",
+   "name_en": "ENPPI",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/m6p9ml1787512639.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=ENPPI"
+  },
+  {
+   "type": "club",
+   "name_ar": "طلائع الجيش",
+   "name_en": "Tala'ea El Gaish",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/a4scm31589807423.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=Tala%27ea%20El%20Gaish"
+  },
+  {
+   "type": "club",
+   "name_ar": "غزل المحلة",
+   "name_en": "Ghazl El Mahalla",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/18f9091786058467.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=Ghazl%20El%20Mahalla"
+  },
+  {
+   "type": "club",
+   "name_ar": "الجونة",
+   "name_en": "El Gouna",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/6vdj631589807310.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=El%20Gouna"
+  },
+  {
+   "type": "club",
+   "name_ar": "الاتحاد السكندري",
+   "name_en": "Al Ittihad Alexandria",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/bqnmfm1786058466.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=Al%20Ittihad%20Alexandria"
+  },
+  {
+   "type": "club",
+   "name_ar": "المصري",
+   "name_en": "Al Masry",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/3aw86h1589807260.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=Al%20Masry"
+  },
+  {
+   "type": "club",
+   "name_ar": "مودرن سبورت",
+   "name_en": "Modern Sport",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/larnky1729784569.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=Modern%20Sport"
+  },
+  {
+   "type": "club",
+   "name_ar": "المقاولون العرب",
+   "name_en": "Al-Mokawloon al-Arab",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/gi170k1589807275.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=Al-Mokawloon%20al-Arab"
+  },
+  {
+   "type": "club",
+   "name_ar": "البنك الأهلي",
+   "name_en": "National Bank of Egypt",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/p0j65z1614891546.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=National%20Bank%20of%20Egypt"
+  },
+  {
+   "type": "club",
+   "name_ar": "بتروجيت",
+   "name_en": "Petrojet",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/gy9ge11729783347.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=Petrojet"
+  },
+  {
+   "type": "club",
+   "name_ar": "بيراميدز",
+   "name_en": "Pyramids",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/8liy611607352549.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=Pyramids"
+  },
+  {
+   "type": "club",
+   "name_ar": "القناة",
+   "name_en": "El Qanah",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/9amngv1786057661.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=El%20Qanah"
+  },
+  {
+   "type": "club",
+   "name_ar": "الزمالك",
+   "name_en": "Zamalek",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=Zamalek"
+  },
+  {
+   "type": "club",
+   "name_ar": "زد",
+   "name_en": "ZED",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/dfpdle1729784943.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=ZED"
+  },
+  {
+   "type": "club",
+   "name_ar": "الأهلي",
+   "name_en": "Al Ahly",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/x8753q1751421890.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=Al%20Ahly"
+  },
+  {
+   "type": "club",
+   "name_ar": "سموحة",
+   "name_en": "Smouha",
+   "logo": "https://r2.thesportsdb.com/images/media/team/badge/qq4pkd1589807413.png",
+   "source": "thesportsdb",
+   "source_url": "https://www.thesportsdb.com/api/v1/json/123/searchteams.php?t=Smouha"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "AC Milan",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "AFC Bournemouth",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "AJ Auxerre",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "AS Monaco",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "AS Roma",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Alavés",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Angers",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Arsenal",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Aston Villa",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Atalanta",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Athletic Club",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Atlético Madrid",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Barcelona",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Bayer Leverkusen",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Bayern Munich",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Bologna",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Borussia Dortmund",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Borussia Mönchengladbach",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Brentford",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Brest",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Brighton & Hove Albion",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Cagliari",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Celta Vigo",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Chelsea",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Como",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Coventry City",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Crystal Palace",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Deportivo",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Eintracht Frankfurt",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Elche",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Espanyol",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Everton",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "FC Augsburg",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "FC Cologne",
+   "logo": "",
+   "source": "wikipedia_en",
+   "source_url": "https://en.wikipedia.org/wiki/FC_Cologne"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Fiorentina",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Frosinone",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Fulham",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Genoa",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Getafe",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Hamburg SV",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Hull City",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Internazionale",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Ipswich Town",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Juventus",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Lazio",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Le Havre AC",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Le Mans",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Lecce",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Leeds United",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Lens",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Levante",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Lille",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Liverpool",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Lorient",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Lyon",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Mainz",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Manchester City",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Manchester United",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Marseille",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Monza",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Málaga",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Napoli",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Newcastle United",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Nice",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Nottingham Forest",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Osasuna",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Paris FC",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Paris Saint-Germain",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Parma",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "RB Leipzig",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Racing Santander",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Rayo Vallecano",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Real Betis",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Real Madrid",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Real Sociedad",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "SC Freiburg",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "SC Paderborn 07",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "SV Elversberg",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Sassuolo",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Schalke 04",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Sevilla",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Stade Rennais",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Strasbourg",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Sunderland",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "TSG Hoffenheim",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Torino",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Tottenham Hotspur",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Toulouse",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Troyes",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Udinese",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Valencia",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Venezia",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "VfB Stuttgart",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Villarreal",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Werder Bremen",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+   "source": "espn",
+   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams"
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Sporting Club Delhi",
+   "logo": ""
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Churchill Brothers",
+   "logo": ""
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Inter Kashi",
+   "logo": ""
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Petro de Luanda",
+   "logo": ""
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "FC Nouadhibou",
+   "logo": ""
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Wiliete SC",
+   "logo": ""
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Jeonbuk Hyundai Motors",
+   "logo": ""
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Cong An Ha Noi",
+   "logo": ""
+  },
+  {
+   "type": "club",
+   "name_ar": null,
+   "name_en": "Daejeon Hana Citizen FC",
+   "logo": ""
+  }
+ ]
+}
