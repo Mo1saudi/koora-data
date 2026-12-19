@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:25:00+02:00",
+ "updated": "2026-12-19T14:28:00+02:00",
  "source": "أسماء وشعارات: egy-teams.json (thesportsdb) — تشكيلات: ESPN roster (caf.champions) + filgoal للأندية الصغيرة — مباريات: koora-egypt-league.json — بطولات: Transfermarkt عبر trophies.json",
  "note": "محدّث: founded + stadium لكل الـ20 نادي من إنفوبوكس ويكيبيديا. بطولات الأهلي وبيراميدز متحققة من جدول ويكيبيديا؛ الزمالك والمصري من ترانسفير ماركت ولسه محتاجين تحقق. التشكيلات من ESPN/filgoal، والمباريات من ملف الدوري الحالي (دورين بس).",
  "count": 20,
@@ -32,18 +32,18 @@
      "photo": ""
     },
     {
-     "name_en": "Mostafa Makhlouf",
+     "name_en": "Hamza Alaa",
      "name_ar": "",
-     "number": "37",
+     "number": "33",
      "position": "Goalkeeper",
      "position_ar": "",
-     "age": 23,
+     "age": 25,
      "photo": ""
     },
     {
      "name_en": "Mohamed El Sayed",
      "name_ar": "",
-     "number": "26",
+     "number": "18",
      "position": "Goalkeeper",
      "position_ar": "",
      "age": 25,
@@ -77,102 +77,75 @@
      "photo": ""
     },
     {
-     "name_en": "Achraf Dari",
+     "name_en": "Mohamed Shokry",
      "name_ar": "",
-     "number": "15",
+     "number": "12",
      "position": "Defender",
      "position_ar": "",
      "age": 27,
      "photo": ""
     },
     {
-     "name_en": "Yahia Attiyat Allah",
+     "name_en": "Ahmed Eid",
      "name_ar": "",
-     "number": "54",
+     "number": "24",
      "position": "Defender",
      "position_ar": "",
-     "age": 31,
+     "age": 25,
      "photo": ""
     },
     {
-     "name_en": "Omar Kamal",
+     "name_en": "Yassin Marei",
      "name_ar": "",
-     "number": "3",
+     "number": "2",
      "position": "Defender",
      "position_ar": "",
-     "age": 33,
+     "age": 25,
      "photo": ""
     },
     {
      "name_en": "Karim Fouad",
      "name_ar": "",
-     "number": "",
+     "number": "28",
      "position": "Defender",
      "position_ar": "",
      "age": 27,
      "photo": ""
     },
     {
-     "name_en": "Khaled Abdelfattah",
+     "name_en": "Youssef Belammari",
      "name_ar": "",
-     "number": "2",
+     "number": "20",
+     "position": "Defender",
+     "position_ar": "",
+     "age": 28,
+     "photo": ""
+    },
+    {
+     "name_en": "Amr El Gazar",
+     "name_ar": "",
+     "number": "26",
      "position": "Defender",
      "position_ar": "",
      "age": 27,
      "photo": ""
     },
     {
-     "name_en": "Moataz Mohamed",
-     "name_ar": "",
-     "number": "",
-     "position": "Defender",
-     "position_ar": "",
-     "age": 21,
-     "photo": ""
-    },
-    {
-     "name_en": "Ahmed Abdin",
+     "name_en": "Mohanad Ayman",
      "name_ar": "",
      "number": "41",
      "position": "Defender",
      "position_ar": "",
-     "age": 20,
+     "age": 18,
      "photo": ""
     },
     {
-     "name_en": "Mostafa El Aash",
+     "name_en": "Hady Reyad",
      "name_ar": "",
-     "number": "27",
+     "number": "21",
      "position": "Defender",
      "position_ar": "",
-     "age": 26,
-     "photo": ""
-    },
-    {
-     "name_en": "Mostafa El Dokesh",
-     "name_ar": "",
-     "number": "",
-     "position": "Defender",
-     "position_ar": "",
-     "age": null,
-     "photo": ""
-    },
-    {
-     "name_en": "Abdallah Boustenji",
-     "name_ar": "",
-     "number": "",
-     "position": "Defender",
-     "position_ar": "",
-     "age": 21,
-     "photo": ""
-    },
-    {
-     "name_en": "Abdallah Farouk",
-     "name_ar": "",
-     "number": "",
-     "position": "Defender",
-     "position_ar": "",
-     "age": null,
+     "age": 28,
      "photo": ""
     },
     {
@@ -194,15 +167,6 @@
      "photo": ""
     },
     {
-     "name_en": "Mohamed Magdy",
-     "name_ar": "",
-     "number": "19",
-     "position": "Midfielder",
-     "position_ar": "",
-     "age": 30,
-     "photo": ""
-    },
-    {
      "name_en": "Hussein El Shahat",
      "name_ar": "",
      "number": "14",
@@ -212,39 +176,12 @@
      "photo": ""
     },
     {
-     "name_en": "Karim Nedved",
-     "name_ar": "",
-     "number": "",
-     "position": "Midfielder",
-     "position_ar": "",
-     "age": 29,
-     "photo": ""
-    },
-    {
      "name_en": "Mohamed Ali Ben Romdhane",
      "name_ar": "",
      "number": "5",
      "position": "Midfielder",
      "position_ar": "",
      "age": 27,
-     "photo": ""
-    },
-    {
-     "name_en": "Mostafa El Badry",
-     "name_ar": "",
-     "number": "",
-     "position": "Midfielder",
-     "position_ar": "",
-     "age": 28,
-     "photo": ""
-    },
-    {
-     "name_en": "Hamdy Fathy",
-     "name_ar": "",
-     "number": "8",
-     "position": "Midfielder",
-     "position_ar": "",
-     "age": 32,
      "photo": ""
     },
     {
@@ -266,57 +203,12 @@
      "photo": ""
     },
     {
-     "name_en": "Ahmed Radwan",
-     "name_ar": "",
-     "number": "11",
-     "position": "Midfielder",
-     "position_ar": "",
-     "age": 27,
-     "photo": ""
-    },
-    {
-     "name_en": "Mohamed Dhaoui",
-     "name_ar": "",
-     "number": "",
-     "position": "Midfielder",
-     "position_ar": "",
-     "age": 23,
-     "photo": ""
-    },
-    {
      "name_en": "Marawan Attia",
      "name_ar": "",
      "number": "13",
      "position": "Midfielder",
      "position_ar": "",
      "age": 28,
-     "photo": ""
-    },
-    {
-     "name_en": "Karim El Debes",
-     "name_ar": "",
-     "number": "11",
-     "position": "Defender",
-     "position_ar": "",
-     "age": 23,
-     "photo": ""
-    },
-    {
-     "name_en": "Ahmed Gomma",
-     "name_ar": "",
-     "number": "83",
-     "position": "Midfielder",
-     "position_ar": "",
-     "age": 21,
-     "photo": ""
-    },
-    {
-     "name_en": "Youssef Abdel Hafiz",
-     "name_ar": "",
-     "number": "35",
-     "position": "Midfielder",
-     "position_ar": "",
-     "age": 21,
      "photo": ""
     },
     {
@@ -331,7 +223,7 @@
     {
      "name_en": "Mohamed Sherif",
      "name_ar": "",
-     "number": "",
+     "number": "10",
      "position": "Forward",
      "position_ar": "",
      "age": 30,
@@ -356,7 +248,16 @@
      "photo": ""
     },
     {
-     "name_en": "Wessam Abou Ali",
+     "name_en": "Mohamed Raafat",
+     "name_ar": "",
+     "number": "42",
+     "position": "Forward",
+     "position_ar": "",
+     "age": 21,
+     "photo": ""
+    },
+    {
+     "name_en": "Ieltsin Camões",
      "name_ar": "",
      "number": "9",
      "position": "Forward",
@@ -365,48 +266,21 @@
      "photo": ""
     },
     {
-     "name_en": "Reda Slim",
+     "name_en": "Omar Moawad",
      "name_ar": "",
-     "number": "",
+     "number": "48",
      "position": "Forward",
      "position_ar": "",
-     "age": 27,
+     "age": 20,
      "photo": ""
     },
     {
-     "name_en": "Nejc Gradisar",
+     "name_en": "Marwan Osman",
      "name_ar": "",
-     "number": "10",
+     "number": "27",
      "position": "Forward",
      "position_ar": "",
      "age": 24,
-     "photo": ""
-    },
-    {
-     "name_en": "Mohamed Ali",
-     "name_ar": "",
-     "number": "",
-     "position": "Forward",
-     "position_ar": "",
-     "age": 21,
-     "photo": ""
-    },
-    {
-     "name_en": "Samir Mohamed",
-     "name_ar": "",
-     "number": "",
-     "position": "Midfielder",
-     "position_ar": "",
-     "age": 23,
-     "photo": ""
-    },
-    {
-     "name_en": "Hamza Abdelkarim",
-     "name_ar": "",
-     "number": "",
-     "position": "Forward",
-     "position_ar": "",
-     "age": 18,
      "photo": ""
     }
    ],
@@ -497,7 +371,8 @@
     }
    ],
    "stadium_ar": null,
-   "trophies_source": "wikipedia (جدول البطولات في صفحة النادي)"
+   "trophies_source": "wikipedia (جدول البطولات في صفحة النادي)",
+   "squad_source": "ESPN roster — 2026-27 CAF Champions League"
   },
   {
    "name_ar": "الزمالك",
