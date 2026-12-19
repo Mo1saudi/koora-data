@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:55:00+02:00",
+ "updated": "2026-12-19T15:57:00+02:00",
  "source": "أسماء وشعارات: egy-teams.json (thesportsdb) — تشكيلات: ESPN roster (caf.champions) + filgoal للأندية الصغيرة — مباريات: koora-egypt-league.json — بطولات: Transfermarkt عبر trophies.json",
  "note": "محدّث: founded + stadium لكل الـ20 نادي من إنفوبوكس ويكيبيديا. بطولات الأهلي وبيراميدز متحققة من جدول ويكيبيديا؛ الزمالك والمصري من ترانسفير ماركت ولسه محتاجين تحقق. التشكيلات من ESPN/filgoal، والمباريات من ملف الدوري الحالي (دورين بس).",
  "count": 20,
@@ -559,12 +559,14 @@
     },
     {
      "name_en": "Ahmed Esho",
-     "name_ar": "",
+     "name_ar": "أحمد عبدالرحيم إيشو",
      "number": "11",
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": 23,
-     "photo": ""
+     "photo": "https://mediayk.gemini.media/img/yallakora/players/players/52025_2_20_22_24.webp",
+     "photo_source": "yallakora",
+     "yallakora_id": "75543"
     },
     {
      "name_en": "Mohamed Shehata",
