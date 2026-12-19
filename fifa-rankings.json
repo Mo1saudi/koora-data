@@ -1,0 +1,1907 @@
+{
+ "updated": "2026-07-20T10:00:00+00:00",
+ "source": "api.fifa.com — FIFA/Coca-Cola Men's World Ranking (القراءة الرسمية)",
+ "note": "ترتيب المنتخبات الرسمي من فيفا. الاسم العربي من عنوان المقالة العربية على ويكيبيديا.",
+ "count": 211,
+ "rankings": [
+  {
+   "rank": 1,
+   "name_en": "Spain",
+   "name_ar": "إسبانيا",
+   "code": "ESP",
+   "confederation": "UEFA",
+   "points": 1995.88,
+   "prev_rank": 2
+  },
+  {
+   "rank": 2,
+   "name_en": "Argentina",
+   "name_ar": "الأرجنتين",
+   "code": "ARG",
+   "confederation": "CONMEBOL",
+   "points": 1970.37,
+   "prev_rank": 1
+  },
+  {
+   "rank": 3,
+   "name_en": "France",
+   "name_ar": "فرنسا",
+   "code": "FRA",
+   "confederation": "UEFA",
+   "points": 1948.97,
+   "prev_rank": 3
+  },
+  {
+   "rank": 4,
+   "name_en": "England",
+   "name_ar": "إنجلترا",
+   "code": "ENG",
+   "confederation": "UEFA",
+   "points": 1922.83,
+   "prev_rank": 4
+  },
+  {
+   "rank": 5,
+   "name_en": "Brazil",
+   "name_ar": "البرازيل",
+   "code": "BRA",
+   "confederation": "CONMEBOL",
+   "points": 1804.92,
+   "prev_rank": 6
+  },
+  {
+   "rank": 6,
+   "name_en": "Morocco",
+   "name_ar": "المغرب",
+   "code": "MAR",
+   "confederation": "CAF",
+   "points": 1803.99,
+   "prev_rank": 7
+  },
+  {
+   "rank": 7,
+   "name_en": "Portugal",
+   "name_ar": "البرتغال",
+   "code": "POR",
+   "confederation": "UEFA",
+   "points": 1787.85,
+   "prev_rank": 5
+  },
+  {
+   "rank": 8,
+   "name_en": "Belgium",
+   "name_ar": "بلجيكا",
+   "code": "BEL",
+   "confederation": "UEFA",
+   "points": 1778.36,
+   "prev_rank": 9
+  },
+  {
+   "rank": 9,
+   "name_en": "Netherlands",
+   "name_ar": "هولندا",
+   "code": "NED",
+   "confederation": "UEFA",
+   "points": 1775.54,
+   "prev_rank": 8
+  },
+  {
+   "rank": 10,
+   "name_en": "Mexico",
+   "name_ar": "المكسيك",
+   "code": "MEX",
+   "confederation": "CONCACAF",
+   "points": 1754.3,
+   "prev_rank": 14
+  },
+  {
+   "rank": 11,
+   "name_en": "Colombia",
+   "name_ar": "كولومبيا",
+   "code": "COL",
+   "confederation": "CONMEBOL",
+   "points": 1739.89,
+   "prev_rank": 13
+  },
+  {
+   "rank": 12,
+   "name_en": "Germany",
+   "name_ar": "ألمانيا",
+   "code": "GER",
+   "confederation": "UEFA",
+   "points": 1726.22,
+   "prev_rank": 10
+  },
+  {
+   "rank": 13,
+   "name_en": "Croatia",
+   "name_ar": "كرواتيا",
+   "code": "CRO",
+   "confederation": "UEFA",
+   "points": 1723.05,
+   "prev_rank": 11
+  },
+  {
+   "rank": 14,
+   "name_en": "Switzerland",
+   "name_ar": "سويسرا",
+   "code": "SUI",
+   "confederation": "UEFA",
+   "points": 1710.88,
+   "prev_rank": 19
+  },
+  {
+   "rank": 15,
+   "name_en": "Italy",
+   "name_ar": "إيطاليا",
+   "code": "ITA",
+   "confederation": "UEFA",
+   "points": 1704.73,
+   "prev_rank": 12
+  },
+  {
+   "rank": 16,
+   "name_en": "USA",
+   "name_ar": "الولايات المتحدة",
+   "code": "USA",
+   "confederation": "CONCACAF",
+   "points": 1690.33,
+   "prev_rank": 17
+  },
+  {
+   "rank": 17,
+   "name_en": "Japan",
+   "name_ar": "اليابان",
+   "code": "JPN",
+   "confederation": "AFC",
+   "points": 1673.68,
+   "prev_rank": 18
+  },
+  {
+   "rank": 18,
+   "name_en": "Senegal",
+   "name_ar": "السنغال",
+   "code": "SEN",
+   "confederation": "CAF",
+   "points": 1653.43,
+   "prev_rank": 15
+  },
+  {
+   "rank": 19,
+   "name_en": "Norway",
+   "name_ar": "النرويج",
+   "code": "NOR",
+   "confederation": "UEFA",
+   "points": 1651.29,
+   "prev_rank": 31
+  },
+  {
+   "rank": 20,
+   "name_en": "Uruguay",
+   "name_ar": "أوروغواي",
+   "code": "URU",
+   "confederation": "CONMEBOL",
+   "points": 1634.7,
+   "prev_rank": 16
+  },
+  {
+   "rank": 21,
+   "name_en": "Denmark",
+   "name_ar": "الدنمارك",
+   "code": "DEN",
+   "confederation": "UEFA",
+   "points": 1619.47,
+   "prev_rank": 21
+  },
+  {
+   "rank": 22,
+   "name_en": "IR Iran",
+   "name_ar": "إيران",
+   "code": "IRN",
+   "confederation": "AFC",
+   "points": 1609.85,
+   "prev_rank": 20
+  },
+  {
+   "rank": 23,
+   "name_en": "Austria",
+   "name_ar": "النمسا",
+   "code": "AUT",
+   "confederation": "UEFA",
+   "points": 1598.82,
+   "prev_rank": 24
+  },
+  {
+   "rank": 24,
+   "name_en": "Egypt",
+   "name_ar": "مصر",
+   "code": "EGY",
+   "confederation": "CAF",
+   "points": 1597.04,
+   "prev_rank": 29
+  },
+  {
+   "rank": 25,
+   "name_en": "Ecuador",
+   "name_ar": "الإكوادور",
+   "code": "ECU",
+   "confederation": "CONMEBOL",
+   "points": 1592.59,
+   "prev_rank": 23
+  },
+  {
+   "rank": 26,
+   "name_en": "Nigeria",
+   "name_ar": "نيجيريا",
+   "code": "NGA",
+   "confederation": "CAF",
+   "points": 1585.02,
+   "prev_rank": 26
+  },
+  {
+   "rank": 27,
+   "name_en": "Türkiye",
+   "name_ar": "تركيا",
+   "code": "TUR",
+   "confederation": "UEFA",
+   "points": 1582.54,
+   "prev_rank": 22
+  },
+  {
+   "rank": 28,
+   "name_en": "Australia",
+   "name_ar": "أستراليا",
+   "code": "AUS",
+   "confederation": "AFC",
+   "points": 1581.51,
+   "prev_rank": 27
+  },
+  {
+   "rank": 29,
+   "name_en": "Algeria",
+   "name_ar": "الجزائر",
+   "code": "ALG",
+   "confederation": "CAF",
+   "points": 1576.8,
+   "prev_rank": 28
+  },
+  {
+   "rank": 30,
+   "name_en": "Canada",
+   "name_ar": "كندا",
+   "code": "CAN",
+   "confederation": "CONCACAF",
+   "points": 1571.34,
+   "prev_rank": 30
+  },
+  {
+   "rank": 31,
+   "name_en": "Côte d'Ivoire",
+   "name_ar": "ساحل العاج",
+   "code": "CIV",
+   "confederation": "CAF",
+   "points": 1565.47,
+   "prev_rank": 33
+  },
+  {
+   "rank": 32,
+   "name_en": "Korea Republic",
+   "name_ar": "كوريا الجنوبية",
+   "code": "KOR",
+   "confederation": "AFC",
+   "points": 1558.72,
+   "prev_rank": 25
+  },
+  {
+   "rank": 33,
+   "name_en": "Ukraine",
+   "name_ar": "أوكرانيا",
+   "code": "UKR",
+   "confederation": "UEFA",
+   "points": 1549.29,
+   "prev_rank": 32
+  },
+  {
+   "rank": 34,
+   "name_en": "Paraguay",
+   "name_ar": "باراغواي",
+   "code": "PAR",
+   "confederation": "CONMEBOL",
+   "points": 1542.48,
+   "prev_rank": 41
+  },
+  {
+   "rank": 35,
+   "name_en": "Russia",
+   "name_ar": "روسيا",
+   "code": "RUS",
+   "confederation": "UEFA",
+   "points": 1529.6,
+   "prev_rank": 35
+  },
+  {
+   "rank": 36,
+   "name_en": "Poland",
+   "name_ar": "بولندا",
+   "code": "POL",
+   "confederation": "UEFA",
+   "points": 1526.18,
+   "prev_rank": 36
+  },
+  {
+   "rank": 37,
+   "name_en": "Sweden",
+   "name_ar": "السويد",
+   "code": "SWE",
+   "confederation": "UEFA",
+   "points": 1525.58,
+   "prev_rank": 38
+  },
+  {
+   "rank": 38,
+   "name_en": "Wales",
+   "name_ar": "ويلز",
+   "code": "WAL",
+   "confederation": "UEFA",
+   "points": 1516.95,
+   "prev_rank": 37
+  },
+  {
+   "rank": 39,
+   "name_en": "Hungary",
+   "name_ar": "المجر",
+   "code": "HUN",
+   "confederation": "UEFA",
+   "points": 1506.39,
+   "prev_rank": 39
+  },
+  {
+   "rank": 40,
+   "name_en": "Serbia",
+   "name_ar": "صربيا",
+   "code": "SRB",
+   "confederation": "UEFA",
+   "points": 1502.13,
+   "prev_rank": 43
+  },
+  {
+   "rank": 41,
+   "name_en": "Congo DR",
+   "name_ar": "جمهورية الكونغو الديمقراطية",
+   "code": "COD",
+   "confederation": "CAF",
+   "points": 1495.48,
+   "prev_rank": 46
+  },
+  {
+   "rank": 42,
+   "name_en": "Scotland",
+   "name_ar": "إسكتلندا",
+   "code": "SCO",
+   "confederation": "UEFA",
+   "points": 1491.22,
+   "prev_rank": 42
+  },
+  {
+   "rank": 43,
+   "name_en": "Cameroon",
+   "name_ar": "الكاميرون",
+   "code": "CMR",
+   "confederation": "CAF",
+   "points": 1481.24,
+   "prev_rank": 44
+  },
+  {
+   "rank": 44,
+   "name_en": "Panama",
+   "name_ar": "بنما",
+   "code": "PAN",
+   "confederation": "CONCACAF",
+   "points": 1478.41,
+   "prev_rank": 34
+  },
+  {
+   "rank": 45,
+   "name_en": "Slovakia",
+   "name_ar": "سلوفاكيا",
+   "code": "SVK",
+   "confederation": "UEFA",
+   "points": 1473.66,
+   "prev_rank": 47
+  },
+  {
+   "rank": 46,
+   "name_en": "Greece",
+   "name_ar": "اليونان",
+   "code": "GRE",
+   "confederation": "UEFA",
+   "points": 1473.19,
+   "prev_rank": 48
+  },
+  {
+   "rank": 47,
+   "name_en": "Venezuela",
+   "name_ar": "فنزويلا",
+   "code": "VEN",
+   "confederation": "CONMEBOL",
+   "points": 1469.18,
+   "prev_rank": 49
+  },
+  {
+   "rank": 48,
+   "name_en": "Czechia",
+   "name_ar": "جمهورية التشيك",
+   "code": "CZE",
+   "confederation": "UEFA",
+   "points": 1467.26,
+   "prev_rank": 40
+  },
+  {
+   "rank": 49,
+   "name_en": "Chile",
+   "name_ar": "تشيلي",
+   "code": "CHI",
+   "confederation": "CONMEBOL",
+   "points": 1458.2,
+   "prev_rank": 51
+  },
+  {
+   "rank": 50,
+   "name_en": "Peru",
+   "name_ar": "بيرو",
+   "code": "PER",
+   "confederation": "CONMEBOL",
+   "points": 1457.69,
+   "prev_rank": 52
+  },
+  {
+   "rank": 51,
+   "name_en": "Costa Rica",
+   "name_ar": "كوستاريكا",
+   "code": "CRC",
+   "confederation": "CONCACAF",
+   "points": 1456.03,
+   "prev_rank": 53
+  },
+  {
+   "rank": 52,
+   "name_en": "Romania",
+   "name_ar": "رومانيا",
+   "code": "ROU",
+   "confederation": "UEFA",
+   "points": 1455.89,
+   "prev_rank": 54
+  },
+  {
+   "rank": 53,
+   "name_en": "Mali",
+   "name_ar": "مالي",
+   "code": "MLI",
+   "confederation": "CAF",
+   "points": 1455.59,
+   "prev_rank": 55
+  },
+  {
+   "rank": 54,
+   "name_en": "South Africa",
+   "name_ar": "جنوب إفريقيا",
+   "code": "RSA",
+   "confederation": "CAF",
+   "points": 1451.24,
+   "prev_rank": 60
+  },
+  {
+   "rank": 55,
+   "name_en": "Republic of Ireland",
+   "name_ar": "جمهورية أيرلندا",
+   "code": "IRL",
+   "confederation": "UEFA",
+   "points": 1441.1,
+   "prev_rank": 58
+  },
+  {
+   "rank": 56,
+   "name_en": "Slovenia",
+   "name_ar": "سلوفينيا",
+   "code": "SVN",
+   "confederation": "UEFA",
+   "points": 1441.09,
+   "prev_rank": 59
+  },
+  {
+   "rank": 57,
+   "name_en": "Tunisia",
+   "name_ar": "تونس",
+   "code": "TUN",
+   "confederation": "CAF",
+   "points": 1426.58,
+   "prev_rank": 45
+  },
+  {
+   "rank": 58,
+   "name_en": "Saudi Arabia",
+   "name_ar": "السعودية",
+   "code": "KSA",
+   "confederation": "AFC",
+   "points": 1425.52,
+   "prev_rank": 61
+  },
+  {
+   "rank": 59,
+   "name_en": "Qatar",
+   "name_ar": "قطر",
+   "code": "QAT",
+   "confederation": "AFC",
+   "points": 1411.06,
+   "prev_rank": 56
+  },
+  {
+   "rank": 60,
+   "name_en": "Uzbekistan",
+   "name_ar": "أوزبكستان",
+   "code": "UZB",
+   "confederation": "AFC",
+   "points": 1409.73,
+   "prev_rank": 50
+  },
+  {
+   "rank": 61,
+   "name_en": "Bosnia and Herzegovina",
+   "name_ar": "البوسنة والهرسك",
+   "code": "BIH",
+   "confederation": "UEFA",
+   "points": 1408.93,
+   "prev_rank": 64
+  },
+  {
+   "rank": 62,
+   "name_en": "Burkina Faso",
+   "name_ar": "بوركينا فاسو",
+   "code": "BFA",
+   "confederation": "CAF",
+   "points": 1406.99,
+   "prev_rank": 62
+  },
+  {
+   "rank": 63,
+   "name_en": "Iraq",
+   "name_ar": "العراق",
+   "code": "IRQ",
+   "confederation": "AFC",
+   "points": 1404.17,
+   "prev_rank": 57
+  },
+  {
+   "rank": 64,
+   "name_en": "Cabo Verde",
+   "name_ar": "الرأس الأخضر",
+   "code": "CPV",
+   "confederation": "CAF",
+   "points": 1402.97,
+   "prev_rank": 67
+  },
+  {
+   "rank": 65,
+   "name_en": "Ghana",
+   "name_ar": "غانا",
+   "code": "GHA",
+   "confederation": "CAF",
+   "points": 1387.0,
+   "prev_rank": 73
+  },
+  {
+   "rank": 66,
+   "name_en": "Honduras",
+   "name_ar": "هندوراس",
+   "code": "HON",
+   "confederation": "CONCACAF",
+   "points": 1378.97,
+   "prev_rank": 65
+  },
+  {
+   "rank": 67,
+   "name_en": "Albania",
+   "name_ar": "ألبانيا",
+   "code": "ALB",
+   "confederation": "UEFA",
+   "points": 1376.03,
+   "prev_rank": 66
+  },
+  {
+   "rank": 68,
+   "name_en": "United Arab Emirates",
+   "name_ar": "الإمارات العربية المتحدة",
+   "code": "UAE",
+   "confederation": "AFC",
+   "points": 1370.47,
+   "prev_rank": 68
+  },
+  {
+   "rank": 69,
+   "name_en": "North Macedonia",
+   "name_ar": "مقدونيا الشمالية",
+   "code": "MKD",
+   "confederation": "UEFA",
+   "points": 1369.16,
+   "prev_rank": 69
+  },
+  {
+   "rank": 70,
+   "name_en": "Northern Ireland",
+   "name_ar": "أيرلندا الشمالية",
+   "code": "NIR",
+   "confederation": "UEFA",
+   "points": 1365.3,
+   "prev_rank": 70
+  },
+  {
+   "rank": 71,
+   "name_en": "Jamaica",
+   "name_ar": "جامايكا",
+   "code": "JAM",
+   "confederation": "CONCACAF",
+   "points": 1357.84,
+   "prev_rank": 71
+  },
+  {
+   "rank": 72,
+   "name_en": "Georgia",
+   "name_ar": "جورجيا (توضيح)",
+   "code": "GEO",
+   "confederation": "UEFA",
+   "points": 1355.26,
+   "prev_rank": 72
+  },
+  {
+   "rank": 73,
+   "name_en": "Jordan",
+   "name_ar": "الأردن",
+   "code": "JOR",
+   "confederation": "AFC",
+   "points": 1350.41,
+   "prev_rank": 63
+  },
+  {
+   "rank": 74,
+   "name_en": "Iceland",
+   "name_ar": "آيسلندا",
+   "code": "ISL",
+   "confederation": "UEFA",
+   "points": 1342.77,
+   "prev_rank": 74
+  },
+  {
+   "rank": 75,
+   "name_en": "Finland",
+   "name_ar": "فنلندا",
+   "code": "FIN",
+   "confederation": "UEFA",
+   "points": 1341.92,
+   "prev_rank": 75
+  },
+  {
+   "rank": 76,
+   "name_en": "Israel",
+   "name_ar": "إسرائيل",
+   "code": "ISR",
+   "confederation": "UEFA",
+   "points": 1333.9,
+   "prev_rank": 76
+  },
+  {
+   "rank": 77,
+   "name_en": "Bolivia",
+   "name_ar": "بوليفيا",
+   "code": "BOL",
+   "confederation": "CONMEBOL",
+   "points": 1326.0,
+   "prev_rank": 77
+  },
+  {
+   "rank": 78,
+   "name_en": "Kosovo",
+   "name_ar": "كوسوفو",
+   "code": "KOS",
+   "confederation": "UEFA",
+   "points": 1319.12,
+   "prev_rank": 78
+  },
+  {
+   "rank": 79,
+   "name_en": "Oman",
+   "name_ar": "سلطنة عمان",
+   "code": "OMA",
+   "confederation": "AFC",
+   "points": 1306.9,
+   "prev_rank": 79
+  },
+  {
+   "rank": 80,
+   "name_en": "Montenegro",
+   "name_ar": "الجبل الأسود",
+   "code": "MNE",
+   "confederation": "UEFA",
+   "points": 1301.98,
+   "prev_rank": 80
+  },
+  {
+   "rank": 81,
+   "name_en": "Guinea",
+   "name_ar": "غينيا",
+   "code": "GUI",
+   "confederation": "CAF",
+   "points": 1295.6,
+   "prev_rank": 81
+  },
+  {
+   "rank": 82,
+   "name_en": "Curaçao",
+   "name_ar": "كوراساو",
+   "code": "CUW",
+   "confederation": "CONCACAF",
+   "points": 1285.64,
+   "prev_rank": 82
+  },
+  {
+   "rank": 83,
+   "name_en": "Syria",
+   "name_ar": "سوريا",
+   "code": "SYR",
+   "confederation": "AFC",
+   "points": 1283.05,
+   "prev_rank": 84
+  },
+  {
+   "rank": 84,
+   "name_en": "Gabon",
+   "name_ar": "الغابون",
+   "code": "GAB",
+   "confederation": "CAF",
+   "points": 1272.51,
+   "prev_rank": 86
+  },
+  {
+   "rank": 85,
+   "name_en": "Bulgaria",
+   "name_ar": "بلغاريا",
+   "code": "BUL",
+   "confederation": "UEFA",
+   "points": 1271.68,
+   "prev_rank": 87
+  },
+  {
+   "rank": 86,
+   "name_en": "New Zealand",
+   "name_ar": "نيوزيلندا",
+   "code": "NZL",
+   "confederation": "OFC",
+   "points": 1269.8,
+   "prev_rank": 85
+  },
+  {
+   "rank": 87,
+   "name_en": "Angola",
+   "name_ar": "أنغولا",
+   "code": "ANG",
+   "confederation": "CAF",
+   "points": 1265.58,
+   "prev_rank": 88
+  },
+  {
+   "rank": 88,
+   "name_en": "Haiti",
+   "name_ar": "هايتي",
+   "code": "HAI",
+   "confederation": "CONCACAF",
+   "points": 1264.58,
+   "prev_rank": 83
+  },
+  {
+   "rank": 89,
+   "name_en": "Uganda",
+   "name_ar": "أوغندا",
+   "code": "UGA",
+   "confederation": "CAF",
+   "points": 1264.09,
+   "prev_rank": 89
+  },
+  {
+   "rank": 90,
+   "name_en": "Zambia",
+   "name_ar": "زامبيا",
+   "code": "ZAM",
+   "confederation": "CAF",
+   "points": 1255.82,
+   "prev_rank": 90
+  },
+  {
+   "rank": 91,
+   "name_en": "China PR",
+   "name_ar": "الصين",
+   "code": "CHN",
+   "confederation": "AFC",
+   "points": 1254.81,
+   "prev_rank": 91
+  },
+  {
+   "rank": 92,
+   "name_en": "Bahrain",
+   "name_ar": "البحرين",
+   "code": "BHR",
+   "confederation": "AFC",
+   "points": 1254.41,
+   "prev_rank": 92
+  },
+  {
+   "rank": 93,
+   "name_en": "Benin",
+   "name_ar": "بنين",
+   "code": "BEN",
+   "confederation": "CAF",
+   "points": 1252.17,
+   "prev_rank": 93
+  },
+  {
+   "rank": 94,
+   "name_en": "Thailand",
+   "name_ar": "تايلاند",
+   "code": "THA",
+   "confederation": "AFC",
+   "points": 1250.8,
+   "prev_rank": 94
+  },
+  {
+   "rank": 95,
+   "name_en": "Palestine",
+   "name_ar": "دولة فلسطين",
+   "code": "PLE",
+   "confederation": "AFC",
+   "points": 1243.71,
+   "prev_rank": 95
+  },
+  {
+   "rank": 96,
+   "name_en": "Belarus",
+   "name_ar": "بيلاروس",
+   "code": "BLR",
+   "confederation": "UEFA",
+   "points": 1242.88,
+   "prev_rank": 96
+  },
+  {
+   "rank": 97,
+   "name_en": "Guatemala",
+   "name_ar": "غواتيمالا",
+   "code": "GUA",
+   "confederation": "CONCACAF",
+   "points": 1238.74,
+   "prev_rank": 97
+  },
+  {
+   "rank": 98,
+   "name_en": "Luxembourg",
+   "name_ar": "لوكسمبورغ",
+   "code": "LUX",
+   "confederation": "UEFA",
+   "points": 1232.82,
+   "prev_rank": 98
+  },
+  {
+   "rank": 99,
+   "name_en": "Vietnam",
+   "name_ar": "فيتنام",
+   "code": "VIE",
+   "confederation": "AFC",
+   "points": 1227.2,
+   "prev_rank": 99
+  },
+  {
+   "rank": 100,
+   "name_en": "El Salvador",
+   "name_ar": "السلفادور",
+   "code": "SLV",
+   "confederation": "CONCACAF",
+   "points": 1225.34,
+   "prev_rank": 100
+  },
+  {
+   "rank": 101,
+   "name_en": "Tajikistan",
+   "name_ar": "طاجيكستان",
+   "code": "TJK",
+   "confederation": "AFC",
+   "points": 1224.19,
+   "prev_rank": 101
+  },
+  {
+   "rank": 102,
+   "name_en": "Trinidad and Tobago",
+   "name_ar": "ترينيداد وتوباغو",
+   "code": "TRI",
+   "confederation": "CONCACAF",
+   "points": 1219.59,
+   "prev_rank": 102
+  },
+  {
+   "rank": 103,
+   "name_en": "Mozambique",
+   "name_ar": "موزمبيق",
+   "code": "MOZ",
+   "confederation": "CAF",
+   "points": 1218.62,
+   "prev_rank": 103
+  },
+  {
+   "rank": 104,
+   "name_en": "Madagascar",
+   "name_ar": "مدغشقر",
+   "code": "MAD",
+   "confederation": "CAF",
+   "points": 1202.69,
+   "prev_rank": 104
+  },
+  {
+   "rank": 105,
+   "name_en": "Equatorial Guinea",
+   "name_ar": "غينيا الاستوائية",
+   "code": "EQG",
+   "confederation": "CAF",
+   "points": 1195.2,
+   "prev_rank": 105
+  },
+  {
+   "rank": 106,
+   "name_en": "Kyrgyz Republic",
+   "name_ar": "قرغيزستان",
+   "code": "KGZ",
+   "confederation": "AFC",
+   "points": 1192.16,
+   "prev_rank": 106
+  },
+  {
+   "rank": 107,
+   "name_en": "Armenia",
+   "name_ar": "أرمينيا",
+   "code": "ARM",
+   "confederation": "UEFA",
+   "points": 1189.63,
+   "prev_rank": 107
+  },
+  {
+   "rank": 108,
+   "name_en": "Comoros",
+   "name_ar": "جزر القمر",
+   "code": "COM",
+   "confederation": "CAF",
+   "points": 1187.91,
+   "prev_rank": 108
+  },
+  {
+   "rank": 109,
+   "name_en": "Kenya",
+   "name_ar": "كينيا",
+   "code": "KEN",
+   "confederation": "CAF",
+   "points": 1185.08,
+   "prev_rank": 109
+  },
+  {
+   "rank": 110,
+   "name_en": "Libya",
+   "name_ar": "ليبيا",
+   "code": "LBY",
+   "confederation": "CAF",
+   "points": 1182.08,
+   "prev_rank": 110
+  },
+  {
+   "rank": 111,
+   "name_en": "Kazakhstan",
+   "name_ar": "كازاخستان",
+   "code": "KAZ",
+   "confederation": "UEFA",
+   "points": 1180.78,
+   "prev_rank": 111
+  },
+  {
+   "rank": 112,
+   "name_en": "Tanzania",
+   "name_ar": "تنزانيا",
+   "code": "TAN",
+   "confederation": "CAF",
+   "points": 1180.27,
+   "prev_rank": 112
+  },
+  {
+   "rank": 113,
+   "name_en": "Mauritania",
+   "name_ar": "موريتانيا",
+   "code": "MTN",
+   "confederation": "CAF",
+   "points": 1176.68,
+   "prev_rank": 113
+  },
+  {
+   "rank": 114,
+   "name_en": "Niger",
+   "name_ar": "النيجر",
+   "code": "NIG",
+   "confederation": "CAF",
+   "points": 1175.33,
+   "prev_rank": 114
+  },
+  {
+   "rank": 115,
+   "name_en": "Lebanon",
+   "name_ar": "لبنان",
+   "code": "LBN",
+   "confederation": "AFC",
+   "points": 1172.22,
+   "prev_rank": 115
+  },
+  {
+   "rank": 116,
+   "name_en": "The Gambia",
+   "name_ar": "غامبيا",
+   "code": "GAM",
+   "confederation": "CAF",
+   "points": 1159.64,
+   "prev_rank": 116
+  },
+  {
+   "rank": 117,
+   "name_en": "Sudan",
+   "name_ar": "السودان",
+   "code": "SDN",
+   "confederation": "CAF",
+   "points": 1157.22,
+   "prev_rank": 117
+  },
+  {
+   "rank": 118,
+   "name_en": "Indonesia",
+   "name_ar": "إندونيسيا",
+   "code": "IDN",
+   "confederation": "AFC",
+   "points": 1157.14,
+   "prev_rank": 118
+  },
+  {
+   "rank": 119,
+   "name_en": "Togo",
+   "name_ar": "توغو",
+   "code": "TOG",
+   "confederation": "CAF",
+   "points": 1152.76,
+   "prev_rank": 119
+  },
+  {
+   "rank": 120,
+   "name_en": "DPR Korea",
+   "name_ar": "كوريا الشمالية",
+   "code": "PRK",
+   "confederation": "AFC",
+   "points": 1151.05,
+   "prev_rank": 120
+  },
+  {
+   "rank": 121,
+   "name_en": "Namibia",
+   "name_ar": "ناميبيا",
+   "code": "NAM",
+   "confederation": "CAF",
+   "points": 1148.84,
+   "prev_rank": 121
+  },
+  {
+   "rank": 122,
+   "name_en": "Sierra Leone",
+   "name_ar": "سيراليون",
+   "code": "SLE",
+   "confederation": "CAF",
+   "points": 1147.56,
+   "prev_rank": 122
+  },
+  {
+   "rank": 123,
+   "name_en": "Faroe Islands",
+   "name_ar": "جزر فارو",
+   "code": "FRO",
+   "confederation": "UEFA",
+   "points": 1136.59,
+   "prev_rank": 123
+  },
+  {
+   "rank": 124,
+   "name_en": "Cyprus",
+   "name_ar": "قبرص",
+   "code": "CYP",
+   "confederation": "UEFA",
+   "points": 1133.25,
+   "prev_rank": 124
+  },
+  {
+   "rank": 125,
+   "name_en": "Suriname",
+   "name_ar": "سورينام",
+   "code": "SUR",
+   "confederation": "CONCACAF",
+   "points": 1132.43,
+   "prev_rank": 125
+  },
+  {
+   "rank": 126,
+   "name_en": "Azerbaijan",
+   "name_ar": "أذربيجان",
+   "code": "AZE",
+   "confederation": "UEFA",
+   "points": 1132.0,
+   "prev_rank": 126
+  },
+  {
+   "rank": 127,
+   "name_en": "Estonia",
+   "name_ar": "إستونيا",
+   "code": "EST",
+   "confederation": "UEFA",
+   "points": 1130.64,
+   "prev_rank": 127
+  },
+  {
+   "rank": 128,
+   "name_en": "Rwanda",
+   "name_ar": "رواندا",
+   "code": "RWA",
+   "confederation": "CAF",
+   "points": 1126.62,
+   "prev_rank": 128
+  },
+  {
+   "rank": 129,
+   "name_en": "Malawi",
+   "name_ar": "ملاوي",
+   "code": "MWI",
+   "confederation": "CAF",
+   "points": 1122.05,
+   "prev_rank": 129
+  },
+  {
+   "rank": 130,
+   "name_en": "Zimbabwe",
+   "name_ar": "زيمبابوي",
+   "code": "ZIM",
+   "confederation": "CAF",
+   "points": 1119.78,
+   "prev_rank": 130
+  },
+  {
+   "rank": 131,
+   "name_en": "Nicaragua",
+   "name_ar": "نيكاراغوا",
+   "code": "NCA",
+   "confederation": "CONCACAF",
+   "points": 1114.63,
+   "prev_rank": 131
+  },
+  {
+   "rank": 132,
+   "name_en": "Guinea-Bissau",
+   "name_ar": "غينيا بيساو",
+   "code": "GNB",
+   "confederation": "CAF",
+   "points": 1108.38,
+   "prev_rank": 132
+  },
+  {
+   "rank": 133,
+   "name_en": "Kuwait",
+   "name_ar": "الكويت",
+   "code": "KUW",
+   "confederation": "AFC",
+   "points": 1106.47,
+   "prev_rank": 133
+  },
+  {
+   "rank": 134,
+   "name_en": "Congo",
+   "name_ar": "كونغو (توضيح)",
+   "code": "CGO",
+   "confederation": "CAF",
+   "points": 1105.96,
+   "prev_rank": 134
+  },
+  {
+   "rank": 135,
+   "name_en": "Philippines",
+   "name_ar": "الفلبين",
+   "code": "PHI",
+   "confederation": "AFC",
+   "points": 1100.95,
+   "prev_rank": 135
+  },
+  {
+   "rank": 136,
+   "name_en": "Malaysia",
+   "name_ar": "ماليزيا",
+   "code": "MAS",
+   "confederation": "AFC",
+   "points": 1086.22,
+   "prev_rank": 136
+  },
+  {
+   "rank": 137,
+   "name_en": "Latvia",
+   "name_ar": "لاتفيا",
+   "code": "LVA",
+   "confederation": "UEFA",
+   "points": 1085.66,
+   "prev_rank": 137
+  },
+  {
+   "rank": 138,
+   "name_en": "India",
+   "name_ar": "الهند",
+   "code": "IND",
+   "confederation": "AFC",
+   "points": 1084.93,
+   "prev_rank": 138
+  },
+  {
+   "rank": 139,
+   "name_en": "Central African Republic",
+   "name_ar": "جمهورية إفريقيا الوسطى",
+   "code": "CTA",
+   "confederation": "CAF",
+   "points": 1080.82,
+   "prev_rank": 139
+  },
+  {
+   "rank": 140,
+   "name_en": "Liberia",
+   "name_ar": "ليبيريا",
+   "code": "LBR",
+   "confederation": "CAF",
+   "points": 1080.44,
+   "prev_rank": 140
+  },
+  {
+   "rank": 141,
+   "name_en": "Turkmenistan",
+   "name_ar": "تركمانستان",
+   "code": "TKM",
+   "confederation": "AFC",
+   "points": 1078.65,
+   "prev_rank": 141
+  },
+  {
+   "rank": 142,
+   "name_en": "Burundi",
+   "name_ar": "بوروندي",
+   "code": "BDI",
+   "confederation": "CAF",
+   "points": 1078.01,
+   "prev_rank": 142
+  },
+  {
+   "rank": 143,
+   "name_en": "Ethiopia",
+   "name_ar": "إثيوبيا",
+   "code": "ETH",
+   "confederation": "CAF",
+   "points": 1077.52,
+   "prev_rank": 143
+  },
+  {
+   "rank": 144,
+   "name_en": "Dominican Republic",
+   "name_ar": "جمهورية الدومينيكان",
+   "code": "DOM",
+   "confederation": "CONCACAF",
+   "points": 1076.5,
+   "prev_rank": 144
+  },
+  {
+   "rank": 145,
+   "name_en": "Yemen",
+   "name_ar": "اليمن",
+   "code": "YEM",
+   "confederation": "AFC",
+   "points": 1065.24,
+   "prev_rank": 145
+  },
+  {
+   "rank": 146,
+   "name_en": "Lesotho",
+   "name_ar": "ليسوتو",
+   "code": "LES",
+   "confederation": "CAF",
+   "points": 1064.29,
+   "prev_rank": 146
+  },
+  {
+   "rank": 147,
+   "name_en": "Botswana",
+   "name_ar": "بوتسوانا",
+   "code": "BOT",
+   "confederation": "CAF",
+   "points": 1063.63,
+   "prev_rank": 147
+  },
+  {
+   "rank": 148,
+   "name_en": "Singapore",
+   "name_ar": "سنغافورة",
+   "code": "SGP",
+   "confederation": "AFC",
+   "points": 1057.95,
+   "prev_rank": 148
+  },
+  {
+   "rank": 149,
+   "name_en": "Lithuania",
+   "name_ar": "ليتوانيا",
+   "code": "LTU",
+   "confederation": "UEFA",
+   "points": 1056.85,
+   "prev_rank": 149
+  },
+  {
+   "rank": 150,
+   "name_en": "Guyana",
+   "name_ar": "غيانا",
+   "code": "GUY",
+   "confederation": "CONCACAF",
+   "points": 1049.32,
+   "prev_rank": 150
+  },
+  {
+   "rank": 151,
+   "name_en": "New Caledonia",
+   "name_ar": "كاليدونيا الجديدة",
+   "code": "NCL",
+   "confederation": "OFC",
+   "points": 1036.95,
+   "prev_rank": 151
+  },
+  {
+   "rank": 152,
+   "name_en": "St Kitts and Nevis",
+   "name_ar": "سانت كيتس ونيفيس",
+   "code": "SKN",
+   "confederation": "CONCACAF",
+   "points": 1036.33,
+   "prev_rank": 152
+  },
+  {
+   "rank": 153,
+   "name_en": "Solomon Islands",
+   "name_ar": "جزر سليمان",
+   "code": "SOL",
+   "confederation": "OFC",
+   "points": 1031.89,
+   "prev_rank": 153
+  },
+  {
+   "rank": 154,
+   "name_en": "Puerto Rico",
+   "name_ar": "بورتوريكو",
+   "code": "PUR",
+   "confederation": "CONCACAF",
+   "points": 1024.3,
+   "prev_rank": 154
+  },
+  {
+   "rank": 155,
+   "name_en": "Fiji",
+   "name_ar": "فيجي",
+   "code": "FIJ",
+   "confederation": "OFC",
+   "points": 1024.17,
+   "prev_rank": 155
+  },
+  {
+   "rank": 156,
+   "name_en": "Hong Kong, China",
+   "name_ar": "هونغ كونغ",
+   "code": "HKG",
+   "confederation": "AFC",
+   "points": 1024.16,
+   "prev_rank": 156
+  },
+  {
+   "rank": 157,
+   "name_en": "Tahiti",
+   "name_ar": "تاهيتي",
+   "code": "TAH",
+   "confederation": "OFC",
+   "points": 1019.04,
+   "prev_rank": 157
+  },
+  {
+   "rank": 158,
+   "name_en": "Myanmar",
+   "name_ar": "ميانمار",
+   "code": "MYA",
+   "confederation": "AFC",
+   "points": 1009.39,
+   "prev_rank": 158
+  },
+  {
+   "rank": 159,
+   "name_en": "Moldova",
+   "name_ar": "مولدوفا",
+   "code": "MDA",
+   "confederation": "UEFA",
+   "points": 1008.24,
+   "prev_rank": 159
+  },
+  {
+   "rank": 160,
+   "name_en": "Vanuatu",
+   "name_ar": "فانواتو",
+   "code": "VAN",
+   "confederation": "OFC",
+   "points": 1002.53,
+   "prev_rank": 160
+  },
+  {
+   "rank": 161,
+   "name_en": "Malta",
+   "name_ar": "مالطا",
+   "code": "MLT",
+   "confederation": "UEFA",
+   "points": 992.79,
+   "prev_rank": 161
+  },
+  {
+   "rank": 162,
+   "name_en": "Antigua and Barbuda",
+   "name_ar": "أنتيغوا وباربودا",
+   "code": "ATG",
+   "confederation": "CONCACAF",
+   "points": 986.58,
+   "prev_rank": 162
+  },
+  {
+   "rank": 163,
+   "name_en": "Grenada",
+   "name_ar": "غرينادا",
+   "code": "GRN",
+   "confederation": "CONCACAF",
+   "points": 981.82,
+   "prev_rank": 163
+  },
+  {
+   "rank": 164,
+   "name_en": "Cuba",
+   "name_ar": "كوبا",
+   "code": "CUB",
+   "confederation": "CONCACAF",
+   "points": 981.42,
+   "prev_rank": 164
+  },
+  {
+   "rank": 165,
+   "name_en": "Eswatini",
+   "name_ar": "إسواتيني",
+   "code": "SWZ",
+   "confederation": "CAF",
+   "points": 979.01,
+   "prev_rank": 165
+  },
+  {
+   "rank": 166,
+   "name_en": "St Lucia",
+   "name_ar": "سانت لوسيا",
+   "code": "LCA",
+   "confederation": "CONCACAF",
+   "points": 976.71,
+   "prev_rank": 166
+  },
+  {
+   "rank": 167,
+   "name_en": "Bermuda",
+   "name_ar": "برمودا",
+   "code": "BER",
+   "confederation": "CONCACAF",
+   "points": 975.05,
+   "prev_rank": 167
+  },
+  {
+   "rank": 168,
+   "name_en": "Papua New Guinea",
+   "name_ar": "بابوا غينيا الجديدة",
+   "code": "PNG",
+   "confederation": "OFC",
+   "points": 974.9,
+   "prev_rank": 168
+  },
+  {
+   "rank": 169,
+   "name_en": "South Sudan",
+   "name_ar": "جنوب السودان",
+   "code": "SSD",
+   "confederation": "CAF",
+   "points": 970.94,
+   "prev_rank": 169
+  },
+  {
+   "rank": 170,
+   "name_en": "St Vincent and the Grenadines",
+   "name_ar": "سانت فنسنت وجزر غرينادين",
+   "code": "VIN",
+   "confederation": "CONCACAF",
+   "points": 968.27,
+   "prev_rank": 170
+  },
+  {
+   "rank": 171,
+   "name_en": "Afghanistan",
+   "name_ar": "أفغانستان",
+   "code": "AFG",
+   "confederation": "AFC",
+   "points": 968.07,
+   "prev_rank": 171
+  },
+  {
+   "rank": 172,
+   "name_en": "Andorra",
+   "name_ar": "أندورا",
+   "code": "AND",
+   "confederation": "UEFA",
+   "points": 946.43,
+   "prev_rank": 172
+  },
+  {
+   "rank": 173,
+   "name_en": "Maldives",
+   "name_ar": "المالديف",
+   "code": "MDV",
+   "confederation": "AFC",
+   "points": 943.92,
+   "prev_rank": 173
+  },
+  {
+   "rank": 174,
+   "name_en": "Chinese Taipei",
+   "name_ar": "تايوان",
+   "code": "TPE",
+   "confederation": "AFC",
+   "points": 923.78,
+   "prev_rank": 174
+  },
+  {
+   "rank": 175,
+   "name_en": "Cambodia",
+   "name_ar": "كمبوديا",
+   "code": "CAM",
+   "confederation": "AFC",
+   "points": 922.32,
+   "prev_rank": 175
+  },
+  {
+   "rank": 176,
+   "name_en": "Montserrat",
+   "name_ar": "مونتسرات",
+   "code": "MSR",
+   "confederation": "CONCACAF",
+   "points": 916.75,
+   "prev_rank": 176
+  },
+  {
+   "rank": 177,
+   "name_en": "Nepal",
+   "name_ar": "نيبال",
+   "code": "NEP",
+   "confederation": "AFC",
+   "points": 914.54,
+   "prev_rank": 177
+  },
+  {
+   "rank": 178,
+   "name_en": "Mauritius",
+   "name_ar": "موريشيوس",
+   "code": "MRI",
+   "confederation": "CAF",
+   "points": 911.49,
+   "prev_rank": 178
+  },
+  {
+   "rank": 179,
+   "name_en": "Barbados",
+   "name_ar": "بربادوس",
+   "code": "BRB",
+   "confederation": "CONCACAF",
+   "points": 909.89,
+   "prev_rank": 179
+  },
+  {
+   "rank": 180,
+   "name_en": "Belize",
+   "name_ar": "بليز",
+   "code": "BLZ",
+   "confederation": "CONCACAF",
+   "points": 907.0,
+   "prev_rank": 180
+  },
+  {
+   "rank": 181,
+   "name_en": "Bangladesh",
+   "name_ar": "بنغلاديش",
+   "code": "BAN",
+   "confederation": "AFC",
+   "points": 902.93,
+   "prev_rank": 181
+  },
+  {
+   "rank": 182,
+   "name_en": "Dominica",
+   "name_ar": "دومينيكا",
+   "code": "DMA",
+   "confederation": "CONCACAF",
+   "points": 897.69,
+   "prev_rank": 182
+  },
+  {
+   "rank": 183,
+   "name_en": "Chad",
+   "name_ar": "تشاد",
+   "code": "CHA",
+   "confederation": "CAF",
+   "points": 896.85,
+   "prev_rank": 183
+  },
+  {
+   "rank": 184,
+   "name_en": "Eritrea",
+   "name_ar": "إرتريا",
+   "code": "ERI",
+   "confederation": "CAF",
+   "points": 887.06,
+   "prev_rank": 184
+  },
+  {
+   "rank": 185,
+   "name_en": "Laos",
+   "name_ar": "لاوس",
+   "code": "LAO",
+   "confederation": "AFC",
+   "points": 885.03,
+   "prev_rank": 185
+  },
+  {
+   "rank": 186,
+   "name_en": "Cook Islands",
+   "name_ar": "جزر كوك",
+   "code": "COK",
+   "confederation": "OFC",
+   "points": 877.53,
+   "prev_rank": 186
+  },
+  {
+   "rank": 187,
+   "name_en": "Sri Lanka",
+   "name_ar": "سريلانكا",
+   "code": "SRI",
+   "confederation": "AFC",
+   "points": 876.86,
+   "prev_rank": 187
+  },
+  {
+   "rank": 188,
+   "name_en": "Samoa",
+   "name_ar": "ساموا",
+   "code": "SAM",
+   "confederation": "OFC",
+   "points": 876.41,
+   "prev_rank": 188
+  },
+  {
+   "rank": 189,
+   "name_en": "Aruba",
+   "name_ar": "أروبا",
+   "code": "ARU",
+   "confederation": "CONCACAF",
+   "points": 875.61,
+   "prev_rank": 189
+  },
+  {
+   "rank": 190,
+   "name_en": "Mongolia",
+   "name_ar": "منغوليا",
+   "code": "MNG",
+   "confederation": "AFC",
+   "points": 874.47,
+   "prev_rank": 190
+  },
+  {
+   "rank": 191,
+   "name_en": "American Samoa",
+   "name_ar": "ساموا الأمريكية",
+   "code": "ASA",
+   "confederation": "OFC",
+   "points": 871.61,
+   "prev_rank": 191
+  },
+  {
+   "rank": 192,
+   "name_en": "Bhutan",
+   "name_ar": "بوتان",
+   "code": "BHU",
+   "confederation": "AFC",
+   "points": 870.81,
+   "prev_rank": 192
+  },
+  {
+   "rank": 193,
+   "name_en": "Macau",
+   "name_ar": "ماكاو",
+   "code": "MAC",
+   "confederation": "AFC",
+   "points": 858.03,
+   "prev_rank": 193
+  },
+  {
+   "rank": 194,
+   "name_en": "Brunei Darussalam",
+   "name_ar": "بروناي",
+   "code": "BRU",
+   "confederation": "AFC",
+   "points": 857.73,
+   "prev_rank": 194
+  },
+  {
+   "rank": 195,
+   "name_en": "São Tomé and Príncipe",
+   "name_ar": "ساو تومي وبرينسيب",
+   "code": "STP",
+   "confederation": "CAF",
+   "points": 855.44,
+   "prev_rank": 195
+  },
+  {
+   "rank": 196,
+   "name_en": "Djibouti",
+   "name_ar": "جيبوتي",
+   "code": "DJI",
+   "confederation": "CAF",
+   "points": 853.58,
+   "prev_rank": 196
+  },
+  {
+   "rank": 197,
+   "name_en": "Cayman Islands",
+   "name_ar": "جزر كايمان",
+   "code": "CAY",
+   "confederation": "CONCACAF",
+   "points": 850.06,
+   "prev_rank": 197
+  },
+  {
+   "rank": 198,
+   "name_en": "Pakistan",
+   "name_ar": "باكستان",
+   "code": "PAK",
+   "confederation": "AFC",
+   "points": 840.28,
+   "prev_rank": 198
+  },
+  {
+   "rank": 199,
+   "name_en": "Somalia",
+   "name_ar": "الصومال",
+   "code": "SOM",
+   "confederation": "CAF",
+   "points": 839.17,
+   "prev_rank": 199
+  },
+  {
+   "rank": 200,
+   "name_en": "Tonga",
+   "name_ar": "تونغا",
+   "code": "TGA",
+   "confederation": "OFC",
+   "points": 835.64,
+   "prev_rank": 200
+  },
+  {
+   "rank": 201,
+   "name_en": "Timor-Leste",
+   "name_ar": "تيمور الشرقية",
+   "code": "TLS",
+   "confederation": "AFC",
+   "points": 831.0,
+   "prev_rank": 201
+  },
+  {
+   "rank": 202,
+   "name_en": "Gibraltar",
+   "name_ar": "جبل طارق",
+   "code": "GIB",
+   "confederation": "UEFA",
+   "points": 820.26,
+   "prev_rank": 202
+  },
+  {
+   "rank": 203,
+   "name_en": "Guam",
+   "name_ar": "غوام",
+   "code": "GUM",
+   "confederation": "AFC",
+   "points": 819.54,
+   "prev_rank": 203
+  },
+  {
+   "rank": 204,
+   "name_en": "Seychelles",
+   "name_ar": "سيشل",
+   "code": "SEY",
+   "confederation": "CAF",
+   "points": 804.16,
+   "prev_rank": 204
+  },
+  {
+   "rank": 205,
+   "name_en": "Turks and Caicos Islands",
+   "name_ar": "جزر توركس وكايكوس",
+   "code": "TCA",
+   "confederation": "CONCACAF",
+   "points": 803.98,
+   "prev_rank": 205
+  },
+  {
+   "rank": 206,
+   "name_en": "Liechtenstein",
+   "name_ar": "ليختنشتاين",
+   "code": "LIE",
+   "confederation": "UEFA",
+   "points": 797.7,
+   "prev_rank": 206
+  },
+  {
+   "rank": 207,
+   "name_en": "Bahamas",
+   "name_ar": "جزر البهاما",
+   "code": "BAH",
+   "confederation": "CONCACAF",
+   "points": 786.82,
+   "prev_rank": 207
+  },
+  {
+   "rank": 208,
+   "name_en": "US Virgin Islands",
+   "name_ar": "جزر العذراء الأمريكية",
+   "code": "VIR",
+   "confederation": "CONCACAF",
+   "points": 779.76,
+   "prev_rank": 208
+  },
+  {
+   "rank": 209,
+   "name_en": "British Virgin Islands",
+   "name_ar": "جزر العذراء البريطانية",
+   "code": "VGB",
+   "confederation": "CONCACAF",
+   "points": 777.41,
+   "prev_rank": 209
+  },
+  {
+   "rank": 210,
+   "name_en": "Anguilla",
+   "name_ar": "أنغويلا",
+   "code": "AIA",
+   "confederation": "CONCACAF",
+   "points": 760.25,
+   "prev_rank": 210
+  },
+  {
+   "rank": 211,
+   "name_en": "San Marino",
+   "name_ar": "سان مارينو",
+   "code": "SMR",
+   "confederation": "UEFA",
+   "points": 721.2,
+   "prev_rank": 211
+  }
+ ]
+}
