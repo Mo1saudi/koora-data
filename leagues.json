@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T15:15:00+02:00",
+ "updated": "2026-12-19T15:18:00+02:00",
  "source": "ESPN public soccer catalog",
- "count": 222,
+ "count": 225,
  "leagues": [
   {
    "slug": "uefa.champions",
@@ -3178,6 +3178,48 @@
    "type": "دوري",
    "women": false,
    "priority": 2,
+   "has_standings": false,
+   "standings_rows": 0
+  },
+  {
+   "slug": "sui.1",
+   "nameAr": "الدوري السويسري",
+   "nameEn": "Swiss Super League",
+   "country": "سويسرا",
+   "region": "أوروبا",
+   "logo": "",
+   "teams": null,
+   "type": "دوري",
+   "women": false,
+   "priority": 50,
+   "has_standings": false,
+   "standings_rows": 0
+  },
+  {
+   "slug": "cze.1",
+   "nameAr": "الدوري التشيكي",
+   "nameEn": "Czech First League",
+   "country": "التشيك",
+   "region": "أوروبا",
+   "logo": "",
+   "teams": null,
+   "type": "دوري",
+   "women": false,
+   "priority": 50,
+   "has_standings": false,
+   "standings_rows": 0
+  },
+  {
+   "slug": "rou.1",
+   "nameAr": "الدوري الروماني",
+   "nameEn": "Liga I",
+   "country": "رومانيا",
+   "region": "أوروبا",
+   "logo": "",
+   "teams": null,
+   "type": "دوري",
+   "women": false,
+   "priority": 50,
    "has_standings": false,
    "standings_rows": 0
   }

@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19T12:35:00+02:00",
- "source": "wikipedia (صورة صندوق المعلومات) + thesportsdb (شارة الفريق)",
- "note": "لوجو رسمي لكل فريق/منتخب. المنتخبات: شعار الاتحاد لو متاح، وإلا علم البلد (flagcdn) كبديل. الأندية: لوجو حقيقي بس، ومفيش بديل.",
+ "updated": "2026-12-19T12:52:00+02:00",
+ "source": "ESPN (أندية الدوريات الكبرى) + thesportsdb (شارات منتخبات وأندية مصرية) + flagcdn (علم البلد كبديل للمنتخبات)",
+ "note": "لوجو لكل فريق/منتخب مع source_url لكل صف. المنتخبات: شعار الاتحاد لو متاح وإلا علم البلد. الأندية: لوجو حقيقي فقط، ومفيش بديل — اللي مش لاقيله لوجو مسib logo فاضي.",
  "count": 335,
- "with_logo": 325,
+ "with_logo": 331,
  "teams": [
   {
    "type": "national",
@@ -2543,8 +2543,8 @@
    "type": "club",
    "name_ar": null,
    "name_en": "FC Cologne",
-   "logo": "",
-   "source": "wikipedia_en",
+   "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/1._FC_Koeln_Logo_2014%E2%80%93.svg/330px-1._FC_Koeln_Logo_2014%E2%80%93.svg.png",
+   "source": "wikipedia (شعار النادي)",
    "source_url": "https://en.wikipedia.org/wiki/FC_Cologne"
   },
   {
@@ -3045,7 +3045,9 @@
    "type": "club",
    "name_ar": null,
    "name_en": "Churchill Brothers",
-   "logo": ""
+   "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2e/Churchill_Brothers.svg/330px-Churchill_Brothers.svg.png",
+   "source": "wikipedia (شعار النادي)",
+   "source_url": "https://en.wikipedia.org/wiki/Churchill_Brothers"
   },
   {
    "type": "club",
@@ -3057,13 +3059,17 @@
    "type": "club",
    "name_ar": null,
    "name_en": "Petro de Luanda",
-   "logo": ""
+   "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/1d/Atletico_Petroleos_Luanda.svg/330px-Atletico_Petroleos_Luanda.svg.png",
+   "source": "wikipedia (شعار النادي)",
+   "source_url": "https://en.wikipedia.org/wiki/Petro_de_Luanda"
   },
   {
    "type": "club",
    "name_ar": null,
    "name_en": "FC Nouadhibou",
-   "logo": ""
+   "logo": "https://upload.wikimedia.org/wikipedia/en/f/f2/FC_Nouadhibou.png",
+   "source": "wikipedia (شعار النادي)",
+   "source_url": "https://en.wikipedia.org/wiki/FC_Nouadhibou"
   },
   {
    "type": "club",
@@ -3081,13 +3087,17 @@
    "type": "club",
    "name_ar": null,
    "name_en": "Cong An Ha Noi",
-   "logo": ""
+   "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/10/CAHN_FC_logo.svg/330px-CAHN_FC_logo.svg.png",
+   "source": "wikipedia (شعار النادي)",
+   "source_url": "https://en.wikipedia.org/wiki/Cong_An_Ha_Noi"
   },
   {
    "type": "club",
    "name_ar": null,
    "name_en": "Daejeon Hana Citizen FC",
-   "logo": ""
+   "logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/40/Daejeon_Hana_Citizen.svg/330px-Daejeon_Hana_Citizen.svg.png",
+   "source": "wikipedia (شعار النادي)",
+   "source_url": "https://en.wikipedia.org/wiki/Daejeon_Hana_Citizen_FC"
   }
  ]
 }
