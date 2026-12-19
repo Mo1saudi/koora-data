@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:22:00+02:00",
+ "updated": "2026-12-19T15:55:00+02:00",
  "source": "أسماء وشعارات: egy-teams.json (thesportsdb) — تشكيلات: ESPN roster (caf.champions) + filgoal للأندية الصغيرة — مباريات: koora-egypt-league.json — بطولات: Transfermarkt عبر trophies.json",
  "note": "محدّث: founded + stadium لكل الـ20 نادي من إنفوبوكس ويكيبيديا. بطولات الأهلي وبيراميدز متحققة من جدول ويكيبيديا؛ الزمالك والمصري من ترانسفير ماركت ولسه محتاجين تحقق. التشكيلات من ESPN/filgoal، والمباريات من ملف الدوري الحالي (دورين بس).",
  "count": 20,
@@ -124,12 +124,14 @@
     },
     {
      "name_en": "Youssef Belammari",
-     "name_ar": "",
+     "name_ar": "يوسف بلعمري",
      "number": "20",
      "position": "Defender",
      "position_ar": "",
      "age": 28,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/240273.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "240273"
     },
     {
      "name_en": "Amr El Gazar",
@@ -162,12 +164,14 @@
     },
     {
      "name_en": "Zizo",
-     "name_ar": "",
+     "name_ar": "أحمد سيد زيزو",
      "number": "25",
      "position": "Midfielder",
      "position_ar": "",
      "age": 30,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/132860.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "132860"
     },
     {
      "name_en": "Aliou Dieng",
@@ -209,12 +213,14 @@
     },
     {
      "name_en": "Ahmed Koka",
-     "name_ar": "",
+     "name_ar": "أحمد نبيل كوكا",
      "number": "36",
      "position": "Midfielder",
      "position_ar": "",
      "age": 25,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/209857.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "209857"
     },
     {
      "name_en": "Marawan Attia",
@@ -973,12 +979,14 @@
     },
     {
      "name_en": "Youssef Ibrahim Obama",
-     "name_ar": "",
+     "name_ar": "يوسف أوباما",
      "number": "7",
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": 31,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/22522.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "22522"
     },
     {
      "name_en": "Ewerton Paixao Da Silva",
@@ -1060,12 +1068,14 @@
     },
     {
      "name_en": "Mohammed El-Gabbas",
-     "name_ar": "",
+     "name_ar": "محمد الجباس",
      "number": "26",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": 38,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/15556.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "15556"
     },
     {
      "name_en": "Abdelrahman Magdy",
@@ -1099,12 +1109,14 @@
     },
     {
      "name_en": "Mostafa Zico",
-     "name_ar": "",
+     "name_ar": "مصطفى عبد الرؤوف زيكو",
      "number": "30",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": 29,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/136189.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "136189"
     },
     {
      "name_en": "Mahmoud Zalaka",
@@ -1118,12 +1130,14 @@
     },
     {
      "name_en": "Odeh Fakhoury",
-     "name_ar": "",
+     "name_ar": "عودة فاخوري",
      "number": "25",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": 21,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/246250.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "246250"
     },
     {
      "name_en": "Hasan Tarek",
@@ -1270,21 +1284,25 @@
     },
     {
      "name_en": "Islam Issa (footballer)",
-     "name_ar": "",
+     "name_ar": "إسلام عيسى",
      "number": "7",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/115825.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "115825"
     },
     {
      "name_en": "Abdallah Magdy",
-     "name_ar": "",
+     "name_ar": "عبد الله مجدي",
      "number": "8",
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/135606.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "135606"
     },
     {
      "name_en": "Nejc Gradišar",
@@ -1293,7 +1311,9 @@
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/243936.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "243936"
     },
     {
      "name_en": "Ahmed Belhadji",
@@ -1337,12 +1357,14 @@
     },
     {
      "name_en": "Samir El Eraki",
-     "name_ar": "",
+     "name_ar": "سمير العراقي",
      "number": "15",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/245330.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "245330"
     },
     {
      "name_en": "Islam Reisha",
@@ -1375,12 +1397,14 @@
     },
     {
      "name_en": "Ayman Mukka",
-     "name_ar": "",
+     "name_ar": "أيمن سعد موكا",
      "number": "19",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/220233.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "220233"
     },
     {
      "name_en": "Mohamed Sadek (footballer, born 1997)",
@@ -1412,21 +1436,25 @@
     },
     {
      "name_en": "Justice Arthur",
-     "name_ar": "",
+     "name_ar": "جاستيس أرثر",
      "number": "24",
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/235160.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "235160"
     },
     {
      "name_en": "Mohamed \"Shika\" Ibrahim",
-     "name_ar": "",
+     "name_ar": "محمد السيد شيكا",
      "number": "25",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/131633.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "131633"
     },
     {
      "name_en": "Hussein El Sayed",
@@ -1507,12 +1535,14 @@
     },
     {
      "name_en": "Mohamed Reda (footballer)",
-     "name_ar": "",
+     "name_ar": "محمد رضا بوبو",
      "number": "77",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/6849.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "6849"
     },
     {
      "name_en": "Ahmed Samir (footballer, born 1994)",
@@ -1629,21 +1659,25 @@
     },
     {
      "name_en": "Hossam Hassan (footballer, born 1993)",
-     "name_ar": "",
+     "name_ar": "حسام حسن",
      "number": "10",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/20419.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "20419"
     },
     {
      "name_en": "Youssry Wahid",
-     "name_ar": "",
+     "name_ar": "يسري وحيد",
      "number": "11",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/235187.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "235187"
     },
     {
      "name_en": "Moamen Sherif",
@@ -1687,12 +1721,14 @@
     },
     {
      "name_en": "John Ebuka",
-     "name_ar": "",
+     "name_ar": "جون إيبوكا",
      "number": "18",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/209942.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "209942"
     },
     {
      "name_en": "Ahmed El Sayed",
@@ -1706,12 +1742,14 @@
     },
     {
      "name_en": "Ahmed Hamdi (footballer)",
-     "name_ar": "",
+     "name_ar": "أحمد حمدي",
      "number": "21",
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/27555.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "27555"
     },
     {
      "name_en": "Nour Alaa",
@@ -1720,16 +1758,20 @@
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/236791.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "236791"
     },
     {
      "name_en": "Saviour Isaac",
-     "name_ar": "",
+     "name_ar": "إسحاق سافيور",
      "number": "23",
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/244710.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "244710"
     },
     {
      "name_en": "Momen Awad",
@@ -1773,12 +1815,14 @@
     },
     {
      "name_en": "Pascal Phiri",
-     "name_ar": "",
+     "name_ar": "باسكال فيري",
      "number": "35",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/246146.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "246146"
     },
     {
      "name_en": "Ahmed Atef",
@@ -1822,12 +1866,14 @@
     },
     {
      "name_en": "Joseph Arumala",
-     "name_ar": "",
+     "name_ar": "جوزيف أرومالا",
      "number": "80",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/247951.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "247951"
     }
    ],
    "fixtures": [],
@@ -1847,12 +1893,14 @@
    "squad": [
     {
      "name_en": "Ali Lotfi (footballer)",
-     "name_ar": "",
+     "name_ar": "علي لطفي",
      "number": "1",
      "position": "Goalkeeper",
      "position_ar": "حارس مرمى",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/9908.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "9908"
     },
     {
      "name_en": "Mohamed Hussein",
@@ -1916,12 +1964,14 @@
     },
     {
      "name_en": "Ahmed Atef (footballer, born 1998)",
-     "name_ar": "",
+     "name_ar": "أحمد عاطف",
      "number": "9",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/220466.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "220466"
     },
     {
      "name_en": "Mostafa Saad",
@@ -1930,7 +1980,9 @@
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/209999.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "209999"
     },
     {
      "name_en": "Abdel Rahman El Banouby",
@@ -1969,7 +2021,9 @@
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/135185.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "135185"
     },
     {
      "name_en": "Sameh Ibrahim",
@@ -2051,12 +2105,14 @@
     },
     {
      "name_en": "Tarek Alaa (footballer, born 2002)",
-     "name_ar": "",
+     "name_ar": "طارق علاء",
      "number": "23",
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/238071.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "238071"
     },
     {
      "name_en": "Abdo Gouda",
@@ -2089,12 +2145,14 @@
     },
     {
      "name_en": "Walid Farag",
-     "name_ar": "",
+     "name_ar": "وليد علي فرج",
      "number": "30",
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/222048.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "222048"
     },
     {
      "name_en": "Ahmed El Sayed",
@@ -2113,16 +2171,20 @@
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/241230.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "241230"
     },
     {
      "name_en": "Mohamed Ibrahim (footballer, born 1992)",
-     "name_ar": "",
+     "name_ar": "محمد إبراهيم",
      "number": "33",
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/10170.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "10170"
     },
     {
      "name_en": "Moussa Mohamed",
@@ -2191,7 +2253,9 @@
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/236575.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "236575"
     }
    ],
    "fixtures": [
@@ -2280,12 +2344,14 @@
     },
     {
      "name_en": "Walid Mostafa",
-     "name_ar": "",
+     "name_ar": "وليد مصطفى",
      "number": "11",
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/223573.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "223573"
     },
     {
      "name_en": "Ahmed Youssef",
@@ -2308,12 +2374,14 @@
     },
     {
      "name_en": "Ahmed Mostafa (footballer, born 1997)",
-     "name_ar": "",
+     "name_ar": "أحمد مصطفى",
      "number": "14",
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/167608.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "167608"
     },
     {
      "name_en": "Mostafa Ashraf",
@@ -2366,12 +2434,14 @@
     },
     {
      "name_en": "Mahmoud El Halawani",
-     "name_ar": "",
+     "name_ar": "محمود الحلواني",
      "number": "20",
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/235144.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "235144"
     },
     {
      "name_en": "Ali Zazaa",
@@ -2395,12 +2465,14 @@
     },
     {
      "name_en": "Michael Ephson",
-     "name_ar": "",
+     "name_ar": "مايكل إيفسون",
      "number": "29",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/248079.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "248079"
     },
     {
      "name_en": "Hamdi Marcelo",
@@ -2413,12 +2485,14 @@
     },
     {
      "name_en": "Youssef Ali",
-     "name_ar": "",
+     "name_ar": "يوسف علي",
      "number": "37",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/222409.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "222409"
     },
     {
      "name_en": "Arnold Eba",
@@ -2442,21 +2516,25 @@
     },
     {
      "name_en": "El Limby",
-     "name_ar": "",
+     "name_ar": "عبدالرحمن رزق اللمبي",
      "number": "88",
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/236660.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "236660"
     },
     {
      "name_en": "Mohamed Gharib",
-     "name_ar": "",
+     "name_ar": "محمد غريب تيتو",
      "number": "90",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/247897.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "247897"
     },
     {
      "name_en": "Kamel Kaboria",
@@ -2465,7 +2543,9 @@
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/243843.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "243843"
     },
     {
      "name_en": "Mostafa Makhlouf",
@@ -2479,21 +2559,25 @@
     },
     {
      "name_en": "Karim Yehia",
-     "name_ar": "",
+     "name_ar": "كريم يحيى",
      "number": "",
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/119660.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "119660"
     },
     {
      "name_en": "Ismail Ayodele",
-     "name_ar": "",
+     "name_ar": "إسماعيل أيوديل",
      "number": "",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/247892.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "247892"
     },
     {
      "name_en": "Adham Nabil",
@@ -2628,12 +2712,14 @@
     },
     {
      "name_en": "Mohamed Salem (footballer, born 1994)",
-     "name_ar": "",
+     "name_ar": "محمد سالم",
      "number": "9",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/22425.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "22425"
     },
     {
      "name_en": "Omar Saviola",
@@ -2740,12 +2826,14 @@
     },
     {
      "name_en": "Joseph Ochaya",
-     "name_ar": "",
+     "name_ar": "جوزيف أوتشايا",
      "number": "23",
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/102364.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "102364"
     },
     {
      "name_en": "Luis Hinestroza",
@@ -2889,12 +2977,14 @@
     },
     {
      "name_en": "Mahmoud El-Gazzar",
-     "name_ar": "",
+     "name_ar": "محمود الجزار",
      "number": "6",
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/118321.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "118321"
     },
     {
      "name_en": "Hesham Salah",
@@ -2928,12 +3018,14 @@
     },
     {
      "name_en": "Sayed Abdallah",
-     "name_ar": "",
+     "name_ar": "سيد عبد الله",
      "number": "10",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/222797.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "222797"
     },
     {
      "name_en": "Mostafa Shalaby",
@@ -2986,21 +3078,25 @@
     },
     {
      "name_en": "Mody Naser",
-     "name_ar": "",
+     "name_ar": "محمد ناصر",
      "number": "17",
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/221850.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "221850"
     },
     {
      "name_en": "Karim Hamed",
-     "name_ar": "",
+     "name_ar": "كريم حامد",
      "number": "18",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/242912.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "242912"
     },
     {
      "name_en": "Amir Medhat",
@@ -3042,21 +3138,25 @@
     },
     {
      "name_en": "Mostafa Dowidar",
-     "name_ar": "",
+     "name_ar": "مصطفى دويدار",
      "number": "24",
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/167504.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "167504"
     },
     {
      "name_en": "Bencharki",
-     "name_ar": "",
+     "name_ar": "محمد أشرف بنشرقي",
      "number": "25",
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/239978.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "239978"
     },
     {
      "name_en": "Abdelaziz El Balouti",
@@ -3090,12 +3190,14 @@
     },
     {
      "name_en": "Yaw Annor",
-     "name_ar": "",
+     "name_ar": "ياو أنور",
      "number": "30",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/117416.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "117416"
     },
     {
      "name_en": "Ahmed Tarek Soliman",
@@ -3109,12 +3211,14 @@
     },
     {
      "name_en": "Cyril Dao",
-     "name_ar": "",
+     "name_ar": "داو سيريل",
      "number": "33",
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/243735.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "243735"
     },
     {
      "name_en": "Mohamed Reda",
@@ -3588,12 +3692,14 @@
     },
     {
      "name_en": "Yassin El Mallah",
-     "name_ar": "",
+     "name_ar": "ياسين الملاح",
      "number": "4",
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/241579.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "241579"
     },
     {
      "name_en": "Khaled Sobhi",
@@ -3657,12 +3763,14 @@
     },
     {
      "name_en": "Mohamed El Shamy (footballer, born 1996)",
-     "name_ar": "",
+     "name_ar": "محمد الشامي",
      "number": "11",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/30089.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "30089"
     },
     {
      "name_en": "Mostafa Abou El Khier",
@@ -3716,12 +3824,14 @@
     },
     {
      "name_en": "Youssef El Gohary",
-     "name_ar": "",
+     "name_ar": "يوسف الجوهري",
      "number": "17",
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/118945.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "118945"
     },
     {
      "name_en": "Ameed Sawafta",
@@ -3785,12 +3895,14 @@
     },
     {
      "name_en": "Abdellah Ziani",
-     "name_ar": "",
+     "name_ar": "عبد الله زياني",
      "number": "27",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/247719.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "247719"
     },
     {
      "name_en": "Mohamed Hashem",
@@ -3943,12 +4055,14 @@
     },
     {
      "name_en": "Ahmed Kalosha",
-     "name_ar": "",
+     "name_ar": "أحمد خليل كالوشا",
      "number": "4",
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/118806.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "118806"
     },
     {
      "name_en": "Ahmed Sabeha",
@@ -3991,21 +4105,25 @@
     },
     {
      "name_en": "Kahraba (footballer)",
-     "name_ar": "",
+     "name_ar": "محمود كهربا",
      "number": "10",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/18051.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "18051"
     },
     {
      "name_en": "Mohamed Hathout",
-     "name_ar": "",
+     "name_ar": "محمد شريف حتحوت",
      "number": "11",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/209989.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "209989"
     },
     {
      "name_en": "Ali Mahmoud",
@@ -4076,12 +4194,14 @@
     },
     {
      "name_en": "Ali Ehab",
-     "name_ar": "",
+     "name_ar": "علي إيهاب",
      "number": "19",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/241586.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "241586"
     },
     {
      "name_en": "Mohamed Samir",
@@ -4095,21 +4215,25 @@
     },
     {
      "name_en": "Ahmed Ismail",
-     "name_ar": "",
+     "name_ar": "أحمد إسماعيل",
      "number": "21",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/31747.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "31747"
     },
     {
      "name_en": "Ahmed El Agouz",
-     "name_ar": "",
+     "name_ar": "أحمد العجوز",
      "number": "22",
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/24058.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "24058"
     },
     {
      "name_en": "Abdallah Adel",
@@ -4181,21 +4305,25 @@
     },
     {
      "name_en": "Ousseynou Bodian",
-     "name_ar": "",
+     "name_ar": "أوسينو بوديان",
      "number": "35",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/244720.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "244720"
     },
     {
      "name_en": "Arafat Masoud",
-     "name_ar": "",
+     "name_ar": "عرفات مسعود",
      "number": "38",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/244833.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "244833"
     },
     {
      "name_en": "Suleiman Kirki",
@@ -4263,21 +4391,25 @@
     },
     {
      "name_en": "Bassam Walid",
-     "name_ar": "",
+     "name_ar": "بسام وليد",
      "number": "2",
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/114739.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "114739"
     },
     {
      "name_en": "Youssef Hassan",
-     "name_ar": "",
+     "name_ar": "يوسف حسن",
      "number": "3",
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/235427.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "235427"
     },
     {
      "name_en": "Ahmed Castelo",
@@ -4328,12 +4460,14 @@
     },
     {
      "name_en": "Abdo Yehia",
-     "name_ar": "",
+     "name_ar": "عبده يحيى",
      "number": "9",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/209957.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "209957"
     },
     {
      "name_en": "Ahmed Magdy (footballer, born 1989)",
@@ -4516,12 +4650,14 @@
     },
     {
      "name_en": "Mory Touré",
-     "name_ar": "",
+     "name_ar": "موري توريه",
      "number": "33",
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/242982.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "242982"
     },
     {
      "name_en": "Abdo Semida",
@@ -4742,12 +4878,14 @@
     },
     {
      "name_en": "Juhayna",
-     "name_ar": "",
+     "name_ar": "محمد سعيد جهينة",
      "number": "20",
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/242042.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "242042"
     },
     {
      "name_en": "Ahmed Reda",
@@ -5052,12 +5190,14 @@
     },
     {
      "name_en": "Arnaud Komlavi",
-     "name_ar": "",
+     "name_ar": "كومي أرنو كوملافي",
      "number": "13",
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/247742.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "247742"
     },
     {
      "name_en": "Ahmed Wahid",
@@ -5171,12 +5311,14 @@
     },
     {
      "name_en": "Mohamed Atef",
-     "name_ar": "",
+     "name_ar": "محمد عاطف",
      "number": "30",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/235945.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "235945"
     },
     {
      "name_en": "Mohamed Yasser",
@@ -5340,7 +5482,9 @@
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/221775.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "221775"
     },
     {
      "name_en": "Hazem Abosena",
@@ -5359,7 +5503,9 @@
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/222741.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "222741"
     },
     {
      "name_en": "Mohamed Hamdi",
@@ -5432,12 +5578,14 @@
     },
     {
      "name_en": "Mohamed El Shebini",
-     "name_ar": "",
+     "name_ar": "محمد الشبيني",
      "number": "19",
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/117740.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "117740"
     },
     {
      "name_en": "Hafiz Ibrahim",
@@ -5501,12 +5649,14 @@
     },
     {
      "name_en": "Osama El Nagar",
-     "name_ar": "",
+     "name_ar": "أسامة النجار",
      "number": "30",
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/209233.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "209233"
     },
     {
      "name_en": "Mohamed Sadek",
@@ -5757,12 +5907,14 @@
    "squad": [
     {
      "name_en": "Omar Salah (footballer, born 1998)",
-     "name_ar": "",
+     "name_ar": "عمر صلاح",
      "number": "1",
      "position": "Goalkeeper",
      "position_ar": "حارس مرمى",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/101863.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "101863"
     },
     {
      "name_en": "Ahmed Ghoneim",
@@ -5848,7 +6000,9 @@
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/243009.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "243009"
     },
     {
      "name_en": "Amadou Bah",
@@ -5861,12 +6015,14 @@
     },
     {
      "name_en": "Mostafa El Gamal (footballer)",
-     "name_ar": "",
+     "name_ar": "مصطفى الجمل",
      "number": "14",
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/113247.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "113247"
     },
     {
      "name_en": "Ahmed Bahbah",
@@ -5930,12 +6086,14 @@
     },
     {
      "name_en": "Mahmoud Morsi",
-     "name_ar": "",
+     "name_ar": "محمود أحمد مرسي",
      "number": "22",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/236162.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "236162"
     },
     {
      "name_en": "Qobolwakhe Sibande",
@@ -6041,12 +6199,14 @@
    "squad": [
     {
      "name_en": "Amgad Youssef",
-     "name_ar": "",
+     "name_ar": "أمجد يوسف",
      "number": "1",
      "position": "Goalkeeper",
      "position_ar": "حارس مرمى",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/247963.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "247963"
     },
     {
      "name_en": "Moamen Eid",
@@ -6074,7 +6234,9 @@
      "position": "Defender",
      "position_ar": "مدافع",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/136302.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "136302"
     },
     {
      "name_en": "Ahmed Magdy",
@@ -6088,12 +6250,14 @@
     },
     {
      "name_en": "Ahmed Younes",
-     "name_ar": "",
+     "name_ar": "أحمد يونس",
      "number": "7",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/243736.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "243736"
     },
     {
      "name_en": "Fathy Gamal",
@@ -6162,7 +6326,9 @@
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/238439.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "238439"
     },
     {
      "name_en": "Karim Emad",
@@ -6305,21 +6471,25 @@
     },
     {
      "name_en": "Che Corines Bodne",
-     "name_ar": "",
+     "name_ar": "تشي بوندي",
      "number": "35",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/244708.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "244708"
     },
     {
      "name_en": "Joshua Egaji",
-     "name_ar": "",
+     "name_ar": "جـوشـوا إيـجـاجـي",
      "number": "38",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/247968.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "247968"
     },
     {
      "name_en": "Youssef Ahmed Hassan",
@@ -6367,12 +6537,14 @@
    "squad": [
     {
      "name_en": "Ahmed Masoud (footballer)",
-     "name_ar": "",
+     "name_ar": "أحمد مسعود",
      "number": "1",
      "position": "Goalkeeper",
      "position_ar": "حارس مرمى",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/20196.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "20196"
     },
     {
      "name_en": "Abdelgawad Taalab",
@@ -6474,12 +6646,14 @@
     },
     {
      "name_en": "Omar El Gazar",
-     "name_ar": "",
+     "name_ar": "عمر مجدي الجزار",
      "number": "13",
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/243956.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "243956"
     },
     {
      "name_en": "Nour El Sayed",
@@ -6562,21 +6736,25 @@
     },
     {
      "name_en": "Salah Zayed",
-     "name_ar": "",
+     "name_ar": "صلاح زايد",
      "number": "27",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/223679.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "223679"
     },
     {
      "name_en": "Samuel Ojo",
-     "name_ar": "",
+     "name_ar": "أوجو صامويل",
      "number": "29",
      "position": "Forward",
      "position_ar": "مهاجم",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/236577.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "236577"
     },
     {
      "name_en": "Mohamed Emad",
@@ -6609,21 +6787,25 @@
     },
     {
      "name_en": "Alpha Turay",
-     "name_ar": "",
+     "name_ar": "ألفا توراي",
      "number": "36",
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/244241.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "244241"
     },
     {
      "name_en": "Michael Egbemba",
-     "name_ar": "",
+     "name_ar": "مايكل إجيبمبا",
      "number": "42",
      "position": "Midfielder",
      "position_ar": "وسط",
      "age": null,
-     "photo": ""
+     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/243737.png",
+     "photo_source": "filgoal",
+     "filgoal_id": "243737"
     },
     {
      "name_en": "Ahmed Gamal",
