@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:16:48+02:00",
+ "updated": "2026-12-19T18:19:06+02:00",
  "players": {
   "Mohamed El Shenawy": {
    "nationality": "مصري",
@@ -4282,8 +4282,8 @@
   "Ghanam Mohamed": {
    "nationality": "مصري",
    "age": 29,
-   "position": "وسط ملعب",
-   "market_value": "€515K",
+   "position": "وسط مدافع",
+   "market_value": "€700K",
    "recent": [
     {
      "date": "2026-12-16",
@@ -4321,6 +4321,7 @@
    "nationality": "مصري",
    "age": 23,
    "position": "قلب دفاع",
+   "market_value": "€250K",
    "recent": [
     {
      "date": "2026-10-20",
@@ -4357,8 +4358,9 @@
   "Khaled Reda": {
    "nationality": "مصري",
    "age": 37,
+   "height": 181,
    "position": "قلب دفاع",
-   "market_value": "€217K",
+   "market_value": "€25K",
    "recent": [
     {
      "date": "2026-10-29",
@@ -4396,6 +4398,7 @@
    "nationality": "مصري",
    "age": 26,
    "position": "قلب دفاع",
+   "market_value": "€75K",
    "recent": [
     {
      "date": "2026-11-25",
@@ -4432,8 +4435,9 @@
   "Mahmoud Mamdouh": {
    "nationality": "مصري",
    "age": 24,
-   "position": "مهاجم",
-   "market_value": "€448K",
+   "height": 182,
+   "position": "مهاجم صريح",
+   "market_value": "€300K",
    "recent": [
     {
      "date": "2026-12-16",
@@ -4470,8 +4474,9 @@
   "Ali Zazaa": {
    "nationality": "مصري",
    "age": 25,
-   "position": "مهاجم",
-   "market_value": "€515K",
+   "height": 174,
+   "position": "وسط ملعب",
+   "market_value": "€150K",
    "recent": [
     {
      "date": "2026-10-29",
@@ -4509,6 +4514,7 @@
    "nationality": "مصري",
    "age": 23,
    "position": "ظهير أيسر",
+   "market_value": "€150K",
    "recent": [
     {
      "date": "2026-05-23",
@@ -4545,8 +4551,9 @@
   "Arnold Eba": {
    "nationality": "كاميروني",
    "age": 23,
-   "height": 176,
-   "position": "مهاجم",
+   "height": 177,
+   "position": "جناح أيمن",
+   "market_value": "€150K",
    "recent": [
     {
      "date": "2026-12-16",
@@ -4583,7 +4590,8 @@
   "Kamel Kaboria": {
    "nationality": "مصري",
    "age": 29,
-   "position": "وسط ملعب",
+   "position": "صانع ألعاب",
+   "market_value": "€100K",
    "recent": [
     {
      "date": "2026-12-16",
@@ -4620,12 +4628,17 @@
   "Adham Nabil": {
    "nationality": "مصري",
    "age": 21,
-   "position": "مدافع"
+   "position": "ظهير أيسر"
+  },
+  "Mostafa Gamal": {
+   "nationality": "مصري",
+   "age": 25,
+   "position": "ظهير أيمن"
   },
   "Seif Oufa": {
    "nationality": "مصري",
    "age": 23,
-   "position": "مهاجم",
+   "position": "جناح أيسر",
    "recent": [
     {
      "date": "2026-12-09",
@@ -4638,8 +4651,8 @@
   "Mohamed Sabry": {
    "nationality": "مصري",
    "age": 26,
-   "position": "وسط ملعب",
-   "market_value": "€432K",
+   "position": "وسط مدافع",
+   "market_value": "€200K",
    "recent": [
     {
      "date": "2026-12-16",
@@ -4676,8 +4689,9 @@
   "Ahmed Youssef": {
    "nationality": "مصري",
    "age": 27,
-   "position": "وسط ملعب",
-   "market_value": "€366K",
+   "height": 186,
+   "position": "وسط مدافع",
+   "market_value": "€300K",
    "recent": [
     {
      "date": "2026-12-16",
@@ -4716,10 +4730,18 @@
    "age": 25,
    "position": "مدافع"
   },
+  "Mahmoud El Zanfaly": {
+   "nationality": "مصري",
+   "age": 34,
+   "height": 190,
+   "position": "حارس مرمى",
+   "market_value": "€100K"
+  },
   "Mohamed Mosaad": {
    "nationality": "مصري",
    "age": 25,
-   "position": "مهاجم",
+   "position": "جناح أيمن",
+   "market_value": "€150K",
    "recent": [
     {
      "date": "2026-12-16",
@@ -4756,8 +4778,9 @@
   "Mostafa Makhlouf": {
    "nationality": "مصري",
    "age": 23,
-   "height": 185,
+   "height": 190,
    "position": "حارس مرمى",
+   "market_value": "€200K",
    "recent": [
     {
      "date": "2026-12-16",
@@ -4839,7 +4862,7 @@
    "age": 32,
    "height": 187,
    "position": "قلب دفاع",
-   "market_value": "€233K",
+   "market_value": "€150K",
    "recent": [
     {
      "date": "2026-12-14",
@@ -4876,8 +4899,9 @@
   "Rafaat Khalil": {
    "nationality": "مصري",
    "age": 22,
+   "height": 181,
    "position": "مهاجم صريح",
-   "market_value": "€704K",
+   "market_value": "€350K",
    "recent": [
     {
      "date": "2026-11-24",
@@ -4914,9 +4938,9 @@
   "Mostafa Saad": {
    "nationality": "مصري",
    "age": 25,
-   "height": 164,
-   "position": "مهاجم",
-   "market_value": "€392K",
+   "height": 168,
+   "position": "جناح أيمن",
+   "market_value": "€500K",
    "recent": [
     {
      "date": "2026-12-14",
@@ -4953,8 +4977,8 @@
   "Maged Hany": {
    "nationality": "مصري",
    "age": 23,
-   "position": "مهاجم صريح",
-   "market_value": "€336K",
+   "position": "وسط ملعب",
+   "market_value": "€75K",
    "recent": [
     {
      "date": "2026-04-06",
@@ -4991,7 +5015,9 @@
   "Amara Keita": {
    "nationality": "سيراليوني",
    "age": 21,
+   "height": 178,
    "position": "ظهير أيسر",
+   "market_value": "€50K",
    "recent": [
     {
      "date": "2026-05-29",
@@ -5013,12 +5039,19 @@
     }
    ]
   },
+  "Ahmed Adel": {
+   "nationality": "مصري",
+   "age": 29,
+   "height": 175,
+   "position": "جناح أيسر",
+   "market_value": "€200K"
+  },
   "Sameh Ibrahim": {
    "nationality": "مصري",
    "age": 29,
    "height": 166,
-   "position": "مدافع",
-   "market_value": "€316K",
+   "position": "ظهير أيمن",
+   "market_value": "€100K",
    "recent": [
     {
      "date": "2026-12-14",
@@ -5052,10 +5085,19 @@
     }
    ]
   },
+  "Mamadou Bah": {
+   "nationality": "ليبيري",
+   "age": 25,
+   "height": 183,
+   "position": "مهاجم صريح",
+   "market_value": "€100K"
+  },
   "Ahmed El Saghiri": {
    "nationality": "مصري",
    "age": 28,
+   "height": 171,
    "position": "وسط ملعب",
+   "market_value": "€600K",
    "recent": [
     {
      "date": "2026-12-14",
@@ -5093,19 +5135,34 @@
    "nationality": "مصري",
    "age": 25,
    "position": "ظهير أيسر",
-   "market_value": "€724K"
+   "market_value": "€100K"
+  },
+  "Abdo Gouda": {
+   "nationality": "مصري",
+   "age": 23,
+   "position": "قلب دفاع",
+   "market_value": "€450K"
+  },
+  "Abdallah Bostangy": {
+   "nationality": "مصري",
+   "age": 21,
+   "height": 180,
+   "position": "قلب دفاع",
+   "market_value": "€25K"
   },
   "Abdelmonem Tamer": {
    "nationality": "مصري",
    "age": 20,
    "height": 184,
-   "position": "حارس مرمى"
+   "position": "حارس مرمى",
+   "market_value": "€25K"
   },
   "Maata Magassa": {
    "nationality": "موريتاني",
    "age": 23,
    "height": 175,
    "position": "وسط ملعب",
+   "market_value": "€800K",
    "recent": [
     {
      "date": "2026-12-14",
@@ -5139,10 +5196,17 @@
     }
    ]
   },
+  "Mahmoud Ouka": {
+   "nationality": "مصري",
+   "age": 23,
+   "position": "وسط ملعب",
+   "market_value": "€250K"
+  },
   "Mohamed Hussein": {
    "nationality": "مصري",
    "age": 22,
    "position": "قلب دفاع",
+   "market_value": "€250K",
    "recent": [
     {
      "date": "2026-10-31",
@@ -5180,7 +5244,7 @@
    "nationality": "مصري",
    "age": 25,
    "position": "قلب دفاع",
-   "market_value": "€490K",
+   "market_value": "€700K",
    "recent": [
     {
      "date": "2026-05-10",
@@ -5219,6 +5283,7 @@
    "age": 32,
    "height": 186,
    "position": "حارس مرمى",
+   "market_value": "€100K",
    "recent": [
     {
      "date": "2026-05-13",
@@ -5256,7 +5321,7 @@
    "nationality": "مصري",
    "age": 23,
    "position": "وسط ملعب",
-   "market_value": "€353K",
+   "market_value": "€150K",
    "recent": [
     {
      "date": "2026-12-14",
@@ -5293,8 +5358,8 @@
   "Hamdy Alaa": {
    "nationality": "مصري",
    "age": 26,
-   "position": "مهاجم صريح",
-   "market_value": "€347K",
+   "position": "وسط مدافع",
+   "market_value": "€100K",
    "recent": [
     {
      "date": "2026-05-21",
@@ -5331,8 +5396,8 @@
   "Mohamed Rabia": {
    "nationality": "مصري",
    "age": 30,
-   "position": "مدافع",
-   "market_value": "€349K",
+   "position": "قلب دفاع",
+   "market_value": "€450K",
    "recent": [
     {
      "date": "2026-11-24",
@@ -5369,7 +5434,9 @@
   "Rasheed Ahmed": {
    "nationality": "نيجيري",
    "age": 26,
+   "height": 178,
    "position": "مهاجم صريح",
+   "market_value": "€250K",
    "recent": [
     {
      "date": "2026-05-28",
@@ -5407,6 +5474,7 @@
    "nationality": "مصري",
    "age": 22,
    "position": "قلب دفاع",
+   "market_value": "€75K",
    "recent": [
     {
      "date": "2026-12-10",
@@ -5445,7 +5513,7 @@
    "age": 20,
    "height": 175,
    "position": "جناح أيسر",
-   "market_value": "€361K",
+   "market_value": "€150K",
    "recent": [
     {
      "date": "2026-09-09",
@@ -5471,8 +5539,8 @@
    "nationality": "فرنسي",
    "age": 25,
    "height": 176,
-   "position": "مهاجم",
-   "market_value": "€379K",
+   "position": "جناح أيسر",
+   "market_value": "€175K",
    "recent": [
     {
      "date": "2026-12-14",
@@ -5511,7 +5579,7 @@
    "age": 25,
    "height": 186,
    "position": "ظهير أيسر",
-   "market_value": "€399K",
+   "market_value": "€300K",
    "recent": [
     {
      "date": "2026-10-12",
@@ -6116,266 +6184,6 @@
    "nationality": "مصري",
    "age": 20,
    "position": "حارس مرمى"
-  },
-  "Karim Tarek": {
-   "nationality": "مصري",
-   "age": 34,
-   "height": 173,
-   "position": "مهاجم",
-   "market_value": "€244K",
-   "recent": [
-    {
-     "date": "2026-12-16",
-     "opponent": "إنبي",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 6.2
-    },
-    {
-     "date": "2026-12-08",
-     "opponent": "وادي دجلة",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 6.7
-    },
-    {
-     "date": "2026-11-25",
-     "opponent": "مودرن سبورت",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 7.4
-    },
-    {
-     "date": "2026-10-30",
-     "opponent": "الاتحاد السكندري",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 6.7
-    },
-    {
-     "date": "2026-10-20",
-     "opponent": "بيراميدز",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 6.6
-    }
-   ]
-  },
-  "Islam Mohareb": {
-   "nationality": "مصري",
-   "age": 34,
-   "height": 173,
-   "position": "صانع ألعاب",
-   "market_value": "€100K",
-   "recent": [
-    {
-     "date": "2026-12-16",
-     "opponent": "إنبي",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 6.1
-    },
-    {
-     "date": "2026-12-08",
-     "opponent": "وادي دجلة",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 7.7
-    },
-    {
-     "date": "2026-11-25",
-     "opponent": "مودرن سبورت",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 6.8
-    },
-    {
-     "date": "2026-10-30",
-     "opponent": "الاتحاد السكندري",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 7.1
-    },
-    {
-     "date": "2026-10-20",
-     "opponent": "بيراميدز",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 6.7
-    }
-   ]
-  },
-  "Emad El Sayed": {
-   "nationality": "مصري",
-   "age": 40,
-   "height": 190,
-   "position": "حارس مرمى",
-   "market_value": "€50K",
-   "recent": [
-    {
-     "date": "2026-10-20",
-     "opponent": "بيراميدز",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 4.2
-    },
-    {
-     "date": "2026-09-14",
-     "opponent": "سموحة",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 6.6
-    },
-    {
-     "date": "2026-09-07",
-     "opponent": "القناة",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 6.7
-    },
-    {
-     "date": "2026-09-01",
-     "opponent": "زد",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 6.0
-    },
-    {
-     "date": "2026-08-26",
-     "opponent": "بتروجيت",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 6.0
-    }
-   ]
-  },
-  "Moamen Mahmoud": {
-   "nationality": "مصري",
-   "age": 23,
-   "position": "قلب دفاع",
-   "market_value": "€75K",
-   "recent": [
-    {
-     "date": "2026-12-16",
-     "opponent": "إنبي",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 7.6
-    },
-    {
-     "date": "2026-12-08",
-     "opponent": "وادي دجلة",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 6.4
-    },
-    {
-     "date": "2026-11-25",
-     "opponent": "مودرن سبورت",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 7.2
-    }
-   ]
-  },
-  "Amro Tarek": {
-   "nationality": "مصري",
-   "age": 34,
-   "height": 189,
-   "position": "ظهير أيسر",
-   "market_value": "€75K",
-   "recent": [
-    {
-     "date": "2026-12-16",
-     "opponent": "إنبي",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 6.3
-    },
-    {
-     "date": "2026-12-08",
-     "opponent": "وادي دجلة",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 7.3
-    },
-    {
-     "date": "2026-11-25",
-     "opponent": "مودرن سبورت",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 6.9
-    },
-    {
-     "date": "2026-10-13",
-     "opponent": "البنك الأهلي",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 5.8
-    },
-    {
-     "date": "2026-09-01",
-     "opponent": "زد",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 6.4
-    }
-   ]
-  },
-  "Khaled Stouhi": {
-   "nationality": "مصري",
-   "age": 37,
-   "height": 185,
-   "position": "قلب دفاع",
-   "market_value": "€25K",
-   "recent": [
-    {
-     "date": "2026-10-30",
-     "opponent": "الاتحاد السكندري",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 7.0
-    },
-    {
-     "date": "2026-10-13",
-     "opponent": "البنك الأهلي",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 5.1
-    },
-    {
-     "date": "2026-09-14",
-     "opponent": "سموحة",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 6.3
-    },
-    {
-     "date": "2026-09-07",
-     "opponent": "القناة",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 6.5
-    },
-    {
-     "date": "2026-09-01",
-     "opponent": "زد",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 7.2
-    }
-   ]
-  },
-  "Ahmed Zola": {
-   "nationality": "مصري",
-   "age": 33,
-   "height": 161,
-   "position": "ظهير أيمن",
-   "market_value": "€150K",
-   "recent": [
-    {
-     "date": "2026-12-16",
-     "opponent": "إنبي",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 7.0
-    },
-    {
-     "date": "2026-12-08",
-     "opponent": "وادي دجلة",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 7.5
-    },
-    {
-     "date": "2026-11-25",
-     "opponent": "مودرن سبورت",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 6.6
-    },
-    {
-     "date": "2026-10-30",
-     "opponent": "الاتحاد السكندري",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 6.9
-    },
-    {
-     "date": "2026-10-20",
-     "opponent": "بيراميدز",
-     "competition": "الدوري المصري الممتاز",
-     "rating": 6.5
-    }
-   ]
   },
   "Mohamed Salah": {
    "nationality": "مصري",
