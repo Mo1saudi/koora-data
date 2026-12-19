@@ -1,0 +1,1388 @@
+{
+ "updated": "2026-12-19T13:00:00+02:00",
+ "source": "ESPN scoreboard API — site.api.espn.com/apis/site/v2/sports/soccer/<code>/scoreboard?dates=YYYYMM",
+ "note": "كل دور فيه التعادلات: home/away (فريق مباراة الذهاب)، hs/as مجموع المباراتين، kickoff أول مباراة، winner المتأهل. النتائج من ESPN مش مخترعة؛ أي دور مش موجود في المصدر مش موجود هنا.",
+ "count": 6,
+ "competitions": [
+  {
+   "code": "uefa.champions",
+   "name_ar": "دوري أبطال أوروبا",
+   "name_en": "UEFA Champions League",
+   "season": "2025-26",
+   "rounds": [
+    {
+     "round": "knockout-round-playoffs",
+     "name_ar": "الملحق",
+     "ties": [
+      {
+       "home": "Galatasaray",
+       "away": "Juventus",
+       "home_ar": "غلطة سراي",
+       "away_ar": "يوفنتوس",
+       "hs": 7,
+       "as": 5,
+       "kickoff": "2026-02-17T17:45Z",
+       "legs": 2,
+       "winner": "Galatasaray",
+       "winner_ar": "غلطة سراي",
+       "status": "STATUS_FINAL_AET"
+      },
+      {
+       "home": "AS Monaco",
+       "away": "Paris Saint-Germain",
+       "home_ar": "موناكو",
+       "away_ar": "باريس سان جيرمان",
+       "hs": 4,
+       "as": 5,
+       "kickoff": "2026-02-17T20:00Z",
+       "legs": 2,
+       "winner": "Paris Saint-Germain",
+       "winner_ar": "باريس سان جيرمان",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Benfica",
+       "away": "Real Madrid",
+       "home_ar": "بنفيكا",
+       "away_ar": "ريال مدريد",
+       "hs": 1,
+       "as": 3,
+       "kickoff": "2026-02-17T20:00Z",
+       "legs": 2,
+       "winner": "Real Madrid",
+       "winner_ar": "ريال مدريد",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Borussia Dortmund",
+       "away": "Atalanta",
+       "home_ar": "بوروسيا دورتموند",
+       "away_ar": "أتالانتا",
+       "hs": 3,
+       "as": 4,
+       "kickoff": "2026-02-17T20:15Z",
+       "legs": 2,
+       "winner": "Atalanta",
+       "winner_ar": "أتالانتا",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "FK Qarabag",
+       "away": "Newcastle United",
+       "home_ar": "FK Qarabag",
+       "away_ar": "نيوكاسل يونايتد",
+       "hs": 3,
+       "as": 9,
+       "kickoff": "2026-02-18T17:45Z",
+       "legs": 2,
+       "winner": "Newcastle United",
+       "winner_ar": "نيوكاسل يونايتد",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Bodo/Glimt",
+       "away": "Internazionale",
+       "home_ar": "Bodo/Glimt",
+       "away_ar": "إنتر ميلان",
+       "hs": 5,
+       "as": 2,
+       "kickoff": "2026-02-18T20:00Z",
+       "legs": 2,
+       "winner": "Bodo/Glimt",
+       "winner_ar": "Bodo/Glimt",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Club Brugge",
+       "away": "Atlético Madrid",
+       "home_ar": "Club Brugge",
+       "away_ar": "أتلتيكو مدريد",
+       "hs": 4,
+       "as": 7,
+       "kickoff": "2026-02-18T20:00Z",
+       "legs": 2,
+       "winner": "Atlético Madrid",
+       "winner_ar": "أتلتيكو مدريد",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Olympiacos",
+       "away": "Bayer Leverkusen",
+       "home_ar": "Olympiacos",
+       "away_ar": "باير ليفركوزن",
+       "hs": 0,
+       "as": 2,
+       "kickoff": "2026-02-18T20:00Z",
+       "legs": 2,
+       "winner": "Bayer Leverkusen",
+       "winner_ar": "باير ليفركوزن",
+       "status": "STATUS_FULL_TIME"
+      }
+     ]
+    },
+    {
+     "round": "round-of-16",
+     "name_ar": "دور الـ16",
+     "ties": [
+      {
+       "home": "Galatasaray",
+       "away": "Liverpool",
+       "home_ar": "غلطة سراي",
+       "away_ar": "ليفربول",
+       "hs": 1,
+       "as": 4,
+       "kickoff": "2026-03-10T17:45Z",
+       "legs": 2,
+       "winner": "Liverpool",
+       "winner_ar": "ليفربول",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Atalanta",
+       "away": "Bayern Munich",
+       "home_ar": "أتالانتا",
+       "away_ar": "بايرن ميونخ",
+       "hs": 2,
+       "as": 10,
+       "kickoff": "2026-03-10T20:00Z",
+       "legs": 2,
+       "winner": "Bayern Munich",
+       "winner_ar": "بايرن ميونخ",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Atlético Madrid",
+       "away": "Tottenham Hotspur",
+       "home_ar": "أتلتيكو مدريد",
+       "away_ar": "توتنهام",
+       "hs": 7,
+       "as": 5,
+       "kickoff": "2026-03-10T20:00Z",
+       "legs": 2,
+       "winner": "Atlético Madrid",
+       "winner_ar": "أتلتيكو مدريد",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Newcastle United",
+       "away": "Barcelona",
+       "home_ar": "نيوكاسل يونايتد",
+       "away_ar": "برشلونة",
+       "hs": 3,
+       "as": 8,
+       "kickoff": "2026-03-10T20:00Z",
+       "legs": 2,
+       "winner": "Barcelona",
+       "winner_ar": "برشلونة",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Bayer Leverkusen",
+       "away": "Arsenal",
+       "home_ar": "باير ليفركوزن",
+       "away_ar": "أرسنال",
+       "hs": 1,
+       "as": 3,
+       "kickoff": "2026-03-11T17:45Z",
+       "legs": 2,
+       "winner": "Arsenal",
+       "winner_ar": "أرسنال",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Bodo/Glimt",
+       "away": "Sporting CP",
+       "home_ar": "Bodo/Glimt",
+       "away_ar": "سبورتنج لشبونة",
+       "hs": 3,
+       "as": 5,
+       "kickoff": "2026-03-11T20:00Z",
+       "legs": 2,
+       "winner": "Sporting CP",
+       "winner_ar": "سبورتنج لشبونة",
+       "status": "STATUS_FINAL_AET"
+      },
+      {
+       "home": "Paris Saint-Germain",
+       "away": "Chelsea",
+       "home_ar": "باريس سان جيرمان",
+       "away_ar": "تشيلسي",
+       "hs": 8,
+       "as": 2,
+       "kickoff": "2026-03-11T20:00Z",
+       "legs": 2,
+       "winner": "Paris Saint-Germain",
+       "winner_ar": "باريس سان جيرمان",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Real Madrid",
+       "away": "Manchester City",
+       "home_ar": "ريال مدريد",
+       "away_ar": "مانشستر سيتي",
+       "hs": 5,
+       "as": 1,
+       "kickoff": "2026-03-11T20:00Z",
+       "legs": 2,
+       "winner": "Real Madrid",
+       "winner_ar": "ريال مدريد",
+       "status": "STATUS_FULL_TIME"
+      }
+     ]
+    },
+    {
+     "round": "quarterfinals",
+     "name_ar": "ربع النهائي",
+     "ties": [
+      {
+       "home": "Real Madrid",
+       "away": "Bayern Munich",
+       "home_ar": "ريال مدريد",
+       "away_ar": "بايرن ميونخ",
+       "hs": 4,
+       "as": 6,
+       "kickoff": "2026-04-07T19:00Z",
+       "legs": 2,
+       "winner": "Bayern Munich",
+       "winner_ar": "بايرن ميونخ",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Sporting CP",
+       "away": "Arsenal",
+       "home_ar": "سبورتنج لشبونة",
+       "away_ar": "أرسنال",
+       "hs": 0,
+       "as": 1,
+       "kickoff": "2026-04-07T19:00Z",
+       "legs": 2,
+       "winner": "Arsenal",
+       "winner_ar": "أرسنال",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Barcelona",
+       "away": "Atlético Madrid",
+       "home_ar": "برشلونة",
+       "away_ar": "أتلتيكو مدريد",
+       "hs": 2,
+       "as": 3,
+       "kickoff": "2026-04-08T19:00Z",
+       "legs": 2,
+       "winner": "Atlético Madrid",
+       "winner_ar": "أتلتيكو مدريد",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Paris Saint-Germain",
+       "away": "Liverpool",
+       "home_ar": "باريس سان جيرمان",
+       "away_ar": "ليفربول",
+       "hs": 4,
+       "as": 0,
+       "kickoff": "2026-04-08T19:00Z",
+       "legs": 2,
+       "winner": "Paris Saint-Germain",
+       "winner_ar": "باريس سان جيرمان",
+       "status": "STATUS_FULL_TIME"
+      }
+     ]
+    },
+    {
+     "round": "semifinals",
+     "name_ar": "نصف النهائي",
+     "ties": [
+      {
+       "home": "Paris Saint-Germain",
+       "away": "Bayern Munich",
+       "home_ar": "باريس سان جيرمان",
+       "away_ar": "بايرن ميونخ",
+       "hs": 6,
+       "as": 5,
+       "kickoff": "2026-04-28T19:00Z",
+       "legs": 2,
+       "winner": "Paris Saint-Germain",
+       "winner_ar": "باريس سان جيرمان",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Atlético Madrid",
+       "away": "Arsenal",
+       "home_ar": "أتلتيكو مدريد",
+       "away_ar": "أرسنال",
+       "hs": 1,
+       "as": 2,
+       "kickoff": "2026-04-29T19:00Z",
+       "legs": 2,
+       "winner": "Arsenal",
+       "winner_ar": "أرسنال",
+       "status": "STATUS_FULL_TIME"
+      }
+     ]
+    },
+    {
+     "round": "final",
+     "name_ar": "النهائي",
+     "ties": [
+      {
+       "home": "Paris Saint-Germain",
+       "away": "Arsenal",
+       "home_ar": "باريس سان جيرمان",
+       "away_ar": "أرسنال",
+       "hs": 1,
+       "as": 1,
+       "kickoff": "2026-05-30T16:00Z",
+       "legs": 1,
+       "winner": "Paris Saint-Germain",
+       "winner_ar": "باريس سان جيرمان",
+       "status": "STATUS_FINAL_PEN"
+      }
+     ]
+    }
+   ],
+   "champion": "Paris Saint-Germain",
+   "champion_ar": "باريس سان جيرمان",
+   "source": "ESPN (site.api.espn.com/apis/site/v2/sports/soccer/<code>/scoreboard)"
+  },
+  {
+   "code": "uefa.europa",
+   "name_ar": "الدوري الأوروبي",
+   "name_en": "UEFA Europa League",
+   "season": "2025-26",
+   "rounds": [
+    {
+     "round": "knockout-round-playoffs",
+     "name_ar": "الملحق",
+     "ties": [
+      {
+       "home": "Dinamo Zagreb",
+       "away": "Racing Genk",
+       "home_ar": "Dinamo Zagreb",
+       "away_ar": "Racing Genk",
+       "hs": 4,
+       "as": 6,
+       "kickoff": "2026-02-19T17:45Z",
+       "legs": 2,
+       "winner": "Racing Genk",
+       "winner_ar": "Racing Genk",
+       "status": "STATUS_FINAL_AET"
+      },
+      {
+       "home": "Fenerbahce",
+       "away": "Nottingham Forest",
+       "home_ar": "فنربخشة",
+       "away_ar": "نوتينجهام فورست",
+       "hs": 2,
+       "as": 4,
+       "kickoff": "2026-02-19T17:45Z",
+       "legs": 2,
+       "winner": "Nottingham Forest",
+       "winner_ar": "نوتينجهام فورست",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "PAOK",
+       "away": "Celta Vigo",
+       "home_ar": "PAOK",
+       "away_ar": "سيلتا فيجو",
+       "hs": 1,
+       "as": 3,
+       "kickoff": "2026-02-19T17:45Z",
+       "legs": 2,
+       "winner": "Celta Vigo",
+       "winner_ar": "سيلتا فيجو",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "SK Brann",
+       "away": "Bologna",
+       "home_ar": "SK Brann",
+       "away_ar": "بولونيا",
+       "hs": 0,
+       "as": 2,
+       "kickoff": "2026-02-19T17:45Z",
+       "legs": 2,
+       "winner": "Bologna",
+       "winner_ar": "بولونيا",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Celtic",
+       "away": "VfB Stuttgart",
+       "home_ar": "Celtic",
+       "away_ar": "شتوتجارت",
+       "hs": 2,
+       "as": 4,
+       "kickoff": "2026-02-19T20:00Z",
+       "legs": 2,
+       "winner": "VfB Stuttgart",
+       "winner_ar": "شتوتجارت",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Lille",
+       "away": "Red Star Belgrade",
+       "home_ar": "ليل",
+       "away_ar": "Red Star Belgrade",
+       "hs": 2,
+       "as": 1,
+       "kickoff": "2026-02-19T20:00Z",
+       "legs": 2,
+       "winner": "Lille",
+       "winner_ar": "ليل",
+       "status": "STATUS_FINAL_AET"
+      },
+      {
+       "home": "Ludogorets Razgrad",
+       "away": "Ferencvaros",
+       "home_ar": "Ludogorets Razgrad",
+       "away_ar": "Ferencvaros",
+       "hs": 2,
+       "as": 3,
+       "kickoff": "2026-02-19T20:00Z",
+       "legs": 2,
+       "winner": "Ferencvaros",
+       "winner_ar": "Ferencvaros",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Panathinaikos",
+       "away": "Viktoria Plzen",
+       "home_ar": "Panathinaikos",
+       "away_ar": "Viktoria Plzen",
+       "hs": 3,
+       "as": 3,
+       "kickoff": "2026-02-19T20:00Z",
+       "legs": 2,
+       "winner": "Panathinaikos",
+       "winner_ar": "Panathinaikos",
+       "status": "STATUS_FINAL_PEN"
+      }
+     ]
+    },
+    {
+     "round": "round-of-16",
+     "name_ar": "دور الـ16",
+     "ties": [
+      {
+       "home": "Bologna",
+       "away": "AS Roma",
+       "home_ar": "بولونيا",
+       "away_ar": "روما",
+       "hs": 5,
+       "as": 4,
+       "kickoff": "2026-03-12T17:45Z",
+       "legs": 2,
+       "winner": "Bologna",
+       "winner_ar": "بولونيا",
+       "status": "STATUS_FINAL_AET"
+      },
+      {
+       "home": "Lille",
+       "away": "Aston Villa",
+       "home_ar": "ليل",
+       "away_ar": "أستون فيلا",
+       "hs": 0,
+       "as": 3,
+       "kickoff": "2026-03-12T17:45Z",
+       "legs": 2,
+       "winner": "Aston Villa",
+       "winner_ar": "أستون فيلا",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Panathinaikos",
+       "away": "Real Betis",
+       "home_ar": "Panathinaikos",
+       "away_ar": "ريال بيتيس",
+       "hs": 1,
+       "as": 4,
+       "kickoff": "2026-03-12T17:45Z",
+       "legs": 2,
+       "winner": "Real Betis",
+       "winner_ar": "ريال بيتيس",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "VfB Stuttgart",
+       "away": "FC Porto",
+       "home_ar": "شتوتجارت",
+       "away_ar": "بورتو",
+       "hs": 1,
+       "as": 4,
+       "kickoff": "2026-03-12T17:45Z",
+       "legs": 2,
+       "winner": "FC Porto",
+       "winner_ar": "بورتو",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Celta Vigo",
+       "away": "Lyon",
+       "home_ar": "سيلتا فيجو",
+       "away_ar": "ليون",
+       "hs": 3,
+       "as": 1,
+       "kickoff": "2026-03-12T20:00Z",
+       "legs": 2,
+       "winner": "Celta Vigo",
+       "winner_ar": "سيلتا فيجو",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Ferencvaros",
+       "away": "Braga",
+       "home_ar": "Ferencvaros",
+       "away_ar": "براجا",
+       "hs": 2,
+       "as": 4,
+       "kickoff": "2026-03-12T20:00Z",
+       "legs": 2,
+       "winner": "Braga",
+       "winner_ar": "براجا",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Nottingham Forest",
+       "away": "FC Midtjylland",
+       "home_ar": "نوتينجهام فورست",
+       "away_ar": "FC Midtjylland",
+       "hs": 2,
+       "as": 2,
+       "kickoff": "2026-03-12T20:00Z",
+       "legs": 2,
+       "winner": "Nottingham Forest",
+       "winner_ar": "نوتينجهام فورست",
+       "status": "STATUS_FINAL_PEN"
+      },
+      {
+       "home": "Racing Genk",
+       "away": "SC Freiburg",
+       "home_ar": "Racing Genk",
+       "away_ar": "فرايبورج",
+       "hs": 2,
+       "as": 5,
+       "kickoff": "2026-03-12T20:00Z",
+       "legs": 2,
+       "winner": "SC Freiburg",
+       "winner_ar": "فرايبورج",
+       "status": "STATUS_FULL_TIME"
+      }
+     ]
+    },
+    {
+     "round": "quarterfinals",
+     "name_ar": "ربع النهائي",
+     "ties": [
+      {
+       "home": "Braga",
+       "away": "Real Betis",
+       "home_ar": "براجا",
+       "away_ar": "ريال بيتيس",
+       "hs": 5,
+       "as": 3,
+       "kickoff": "2026-04-08T16:45Z",
+       "legs": 2,
+       "winner": "Braga",
+       "winner_ar": "براجا",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Bologna",
+       "away": "Aston Villa",
+       "home_ar": "بولونيا",
+       "away_ar": "أستون فيلا",
+       "hs": 1,
+       "as": 7,
+       "kickoff": "2026-04-09T19:00Z",
+       "legs": 2,
+       "winner": "Aston Villa",
+       "winner_ar": "أستون فيلا",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "FC Porto",
+       "away": "Nottingham Forest",
+       "home_ar": "بورتو",
+       "away_ar": "نوتينجهام فورست",
+       "hs": 1,
+       "as": 2,
+       "kickoff": "2026-04-09T19:00Z",
+       "legs": 2,
+       "winner": "Nottingham Forest",
+       "winner_ar": "نوتينجهام فورست",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "SC Freiburg",
+       "away": "Celta Vigo",
+       "home_ar": "فرايبورج",
+       "away_ar": "سيلتا فيجو",
+       "hs": 6,
+       "as": 1,
+       "kickoff": "2026-04-09T19:00Z",
+       "legs": 2,
+       "winner": "SC Freiburg",
+       "winner_ar": "فرايبورج",
+       "status": "STATUS_FULL_TIME"
+      }
+     ]
+    },
+    {
+     "round": "semifinals",
+     "name_ar": "نصف النهائي",
+     "ties": [
+      {
+       "home": "Braga",
+       "away": "SC Freiburg",
+       "home_ar": "براجا",
+       "away_ar": "فرايبورج",
+       "hs": 3,
+       "as": 4,
+       "kickoff": "2026-04-30T19:00Z",
+       "legs": 2,
+       "winner": "SC Freiburg",
+       "winner_ar": "فرايبورج",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Nottingham Forest",
+       "away": "Aston Villa",
+       "home_ar": "نوتينجهام فورست",
+       "away_ar": "أستون فيلا",
+       "hs": 1,
+       "as": 4,
+       "kickoff": "2026-04-30T19:00Z",
+       "legs": 2,
+       "winner": "Aston Villa",
+       "winner_ar": "أستون فيلا",
+       "status": "STATUS_FULL_TIME"
+      }
+     ]
+    },
+    {
+     "round": "final",
+     "name_ar": "النهائي",
+     "ties": [
+      {
+       "home": "SC Freiburg",
+       "away": "Aston Villa",
+       "home_ar": "فرايبورج",
+       "away_ar": "أستون فيلا",
+       "hs": 0,
+       "as": 3,
+       "kickoff": "2026-05-20T19:00Z",
+       "legs": 1,
+       "winner": "Aston Villa",
+       "winner_ar": "أستون فيلا",
+       "status": "STATUS_FULL_TIME"
+      }
+     ]
+    }
+   ],
+   "champion": "Aston Villa",
+   "champion_ar": "أستون فيلا",
+   "source": "ESPN (site.api.espn.com/apis/site/v2/sports/soccer/<code>/scoreboard)"
+  },
+  {
+   "code": "caf.champions",
+   "name_ar": "دوري أبطال أفريقيا",
+   "name_en": "CAF Champions League",
+   "season": "2025-26",
+   "rounds": [
+    {
+     "round": "quarterfinals",
+     "name_ar": "ربع النهائي",
+     "ties": [
+      {
+       "home": "Mamelodi Sundowns",
+       "away": "Stade Malien",
+       "home_ar": "Mamelodi Sundowns",
+       "away_ar": "Stade Malien",
+       "hs": 3,
+       "as": 2,
+       "kickoff": "2026-03-13T18:00Z",
+       "legs": 2,
+       "winner": "Mamelodi Sundowns",
+       "winner_ar": "Mamelodi Sundowns",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "AS FAR",
+       "away": "Pyramids FC",
+       "home_ar": "AS FAR",
+       "away_ar": "بيراميدز",
+       "hs": 3,
+       "as": 2,
+       "kickoff": "2026-03-13T22:00Z",
+       "legs": 2,
+       "winner": "AS FAR",
+       "winner_ar": "AS FAR",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "RSB Berkane",
+       "away": "Al Hilal Omdurman",
+       "home_ar": "RSB Berkane",
+       "away_ar": "Al Hilal Omdurman",
+       "hs": 2,
+       "as": 1,
+       "kickoff": "2026-03-14T22:00Z",
+       "legs": 2,
+       "winner": "RSB Berkane",
+       "winner_ar": "RSB Berkane",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Esperance Sportive de Tunis",
+       "away": "Al Ahly",
+       "home_ar": "Esperance Sportive de Tunis",
+       "away_ar": "الأهلي",
+       "hs": 4,
+       "as": 2,
+       "kickoff": "2026-03-15T21:00Z",
+       "legs": 2,
+       "winner": "Esperance Sportive de Tunis",
+       "winner_ar": "Esperance Sportive de Tunis",
+       "status": "STATUS_FULL_TIME"
+      }
+     ]
+    },
+    {
+     "round": "semifinals",
+     "name_ar": "نصف النهائي",
+     "ties": [
+      {
+       "home": "AS FAR",
+       "away": "RSB Berkane",
+       "home_ar": "AS FAR",
+       "away_ar": "RSB Berkane",
+       "hs": 2,
+       "as": 1,
+       "kickoff": "2026-04-11T19:00Z",
+       "legs": 2,
+       "winner": "AS FAR",
+       "winner_ar": "AS FAR",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Esperance Sportive de Tunis",
+       "away": "Mamelodi Sundowns",
+       "home_ar": "Esperance Sportive de Tunis",
+       "away_ar": "Mamelodi Sundowns",
+       "hs": 0,
+       "as": 2,
+       "kickoff": "2026-04-12T19:00Z",
+       "legs": 2,
+       "winner": "Mamelodi Sundowns",
+       "winner_ar": "Mamelodi Sundowns",
+       "status": "STATUS_FULL_TIME"
+      }
+     ]
+    },
+    {
+     "round": "finals",
+     "name_ar": "النهائي",
+     "ties": [
+      {
+       "home": "Mamelodi Sundowns",
+       "away": "AS FAR",
+       "home_ar": "Mamelodi Sundowns",
+       "away_ar": "AS FAR",
+       "hs": 2,
+       "as": 1,
+       "kickoff": "2026-05-17T14:00Z",
+       "legs": 2,
+       "winner": "Mamelodi Sundowns",
+       "winner_ar": "Mamelodi Sundowns",
+       "status": "STATUS_FULL_TIME"
+      }
+     ]
+    }
+   ],
+   "champion": "Mamelodi Sundowns",
+   "champion_ar": "Mamelodi Sundowns",
+   "source": "ESPN (site.api.espn.com/apis/site/v2/sports/soccer/<code>/scoreboard)"
+  },
+  {
+   "code": "caf.confed",
+   "name_ar": "كأس الكونفدرالية الأفريقية",
+   "name_en": "CAF Confederation Cup",
+   "season": "2025-26",
+   "rounds": [
+    {
+     "round": "quarterfinals",
+     "name_ar": "ربع النهائي",
+     "ties": [
+      {
+       "home": "Otôho d'Oyo",
+       "away": "Zamalek",
+       "home_ar": "Otôho d'Oyo",
+       "away_ar": "الزمالك",
+       "hs": 2,
+       "as": 3,
+       "kickoff": "2026-03-14T13:00Z",
+       "legs": 2,
+       "winner": "Zamalek",
+       "winner_ar": "الزمالك",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Al-Masry",
+       "away": "CR Belouizdad",
+       "home_ar": "Al-Masry",
+       "away_ar": "CR Belouizdad",
+       "hs": 1,
+       "as": 1,
+       "kickoff": "2026-03-14T20:00Z",
+       "legs": 2,
+       "winner": "CR Belouizdad",
+       "winner_ar": "CR Belouizdad",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "AS Maniema Union",
+       "away": "USM Alger",
+       "home_ar": "AS Maniema Union",
+       "away_ar": "USM Alger",
+       "hs": 2,
+       "as": 2,
+       "kickoff": "2026-03-15T13:00Z",
+       "legs": 2,
+       "winner": "USM Alger",
+       "winner_ar": "USM Alger",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Olympic Safi",
+       "away": "Wydad AC",
+       "home_ar": "Olympic Safi",
+       "away_ar": "Wydad AC",
+       "hs": 3,
+       "as": 3,
+       "kickoff": "2026-03-15T22:00Z",
+       "legs": 2,
+       "winner": "Olympic Safi",
+       "winner_ar": "Olympic Safi",
+       "status": "STATUS_FULL_TIME"
+      }
+     ]
+    },
+    {
+     "round": "semifinals",
+     "name_ar": "نصف النهائي",
+     "ties": [
+      {
+       "home": "CR Belouizdad",
+       "away": "Zamalek",
+       "home_ar": "CR Belouizdad",
+       "away_ar": "الزمالك",
+       "hs": 0,
+       "as": 1,
+       "kickoff": "2026-04-10T19:00Z",
+       "legs": 2,
+       "winner": "Zamalek",
+       "winner_ar": "الزمالك",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "USM Alger",
+       "away": "Olympic Safi",
+       "home_ar": "USM Alger",
+       "away_ar": "Olympic Safi",
+       "hs": 1,
+       "as": 1,
+       "kickoff": "2026-04-11T16:00Z",
+       "legs": 2,
+       "winner": null,
+       "winner_ar": null,
+       "status": "STATUS_FULL_TIME"
+      }
+     ]
+    },
+    {
+     "round": "finals",
+     "name_ar": "النهائي",
+     "ties": [
+      {
+       "home": "USM Alger",
+       "away": "Zamalek",
+       "home_ar": "USM Alger",
+       "away_ar": "الزمالك",
+       "hs": 1,
+       "as": 1,
+       "kickoff": "2026-05-09T19:00Z",
+       "legs": 2,
+       "winner": "USM Alger",
+       "winner_ar": "USM Alger",
+       "status": "STATUS_FINAL_PEN"
+      }
+     ]
+    }
+   ],
+   "champion": "USM Alger",
+   "champion_ar": "USM Alger",
+   "source": "ESPN (site.api.espn.com/apis/site/v2/sports/soccer/<code>/scoreboard)"
+  },
+  {
+   "code": "fifa.cwc",
+   "name_ar": "كأس العالم للأندية",
+   "name_en": "FIFA Club World Cup",
+   "season": "2025",
+   "rounds": [
+    {
+     "round": "round-of-16",
+     "name_ar": "دور الـ16",
+     "ties": [
+      {
+       "home": "Palmeiras",
+       "away": "Botafogo",
+       "home_ar": "Palmeiras",
+       "away_ar": "Botafogo",
+       "hs": 1,
+       "as": 0,
+       "kickoff": "2025-06-28T16:00Z",
+       "legs": 1,
+       "winner": "Palmeiras",
+       "winner_ar": "Palmeiras",
+       "status": "STATUS_FINAL_AET"
+      },
+      {
+       "home": "Benfica",
+       "away": "Chelsea",
+       "home_ar": "بنفيكا",
+       "away_ar": "تشيلسي",
+       "hs": 1,
+       "as": 4,
+       "kickoff": "2025-06-28T20:00Z",
+       "legs": 1,
+       "winner": "Chelsea",
+       "winner_ar": "تشيلسي",
+       "status": "STATUS_FINAL_AET"
+      },
+      {
+       "home": "Paris Saint-Germain",
+       "away": "Inter Miami CF",
+       "home_ar": "باريس سان جيرمان",
+       "away_ar": "إنتر ميامي",
+       "hs": 4,
+       "as": 0,
+       "kickoff": "2025-06-29T16:00Z",
+       "legs": 1,
+       "winner": "Paris Saint-Germain",
+       "winner_ar": "باريس سان جيرمان",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Flamengo",
+       "away": "Bayern Munich",
+       "home_ar": "Flamengo",
+       "away_ar": "بايرن ميونخ",
+       "hs": 2,
+       "as": 4,
+       "kickoff": "2025-06-29T20:00Z",
+       "legs": 1,
+       "winner": "Bayern Munich",
+       "winner_ar": "بايرن ميونخ",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Internazionale",
+       "away": "Fluminense",
+       "home_ar": "إنتر ميلان",
+       "away_ar": "Fluminense",
+       "hs": 0,
+       "as": 2,
+       "kickoff": "2025-06-30T19:00Z",
+       "legs": 1,
+       "winner": "Fluminense",
+       "winner_ar": "Fluminense",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Manchester City",
+       "away": "Al Hilal",
+       "home_ar": "مانشستر سيتي",
+       "away_ar": "الهلال",
+       "hs": 3,
+       "as": 4,
+       "kickoff": "2025-07-01T01:00Z",
+       "legs": 1,
+       "winner": "Al Hilal",
+       "winner_ar": "الهلال",
+       "status": "STATUS_FINAL_AET"
+      },
+      {
+       "home": "Real Madrid",
+       "away": "Juventus",
+       "home_ar": "ريال مدريد",
+       "away_ar": "يوفنتوس",
+       "hs": 1,
+       "as": 0,
+       "kickoff": "2025-07-01T19:00Z",
+       "legs": 1,
+       "winner": "Real Madrid",
+       "winner_ar": "ريال مدريد",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Borussia Dortmund",
+       "away": "Monterrey",
+       "home_ar": "بوروسيا دورتموند",
+       "away_ar": "Monterrey",
+       "hs": 2,
+       "as": 1,
+       "kickoff": "2025-07-02T01:00Z",
+       "legs": 1,
+       "winner": "Borussia Dortmund",
+       "winner_ar": "بوروسيا دورتموند",
+       "status": "STATUS_FULL_TIME"
+      }
+     ]
+    },
+    {
+     "round": "quarterfinals",
+     "name_ar": "ربع النهائي",
+     "ties": [
+      {
+       "home": "Fluminense",
+       "away": "Al Hilal",
+       "home_ar": "Fluminense",
+       "away_ar": "الهلال",
+       "hs": 2,
+       "as": 1,
+       "kickoff": "2025-07-04T19:00Z",
+       "legs": 1,
+       "winner": "Fluminense",
+       "winner_ar": "Fluminense",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Palmeiras",
+       "away": "Chelsea",
+       "home_ar": "Palmeiras",
+       "away_ar": "تشيلسي",
+       "hs": 1,
+       "as": 2,
+       "kickoff": "2025-07-05T01:00Z",
+       "legs": 1,
+       "winner": "Chelsea",
+       "winner_ar": "تشيلسي",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Paris Saint-Germain",
+       "away": "Bayern Munich",
+       "home_ar": "باريس سان جيرمان",
+       "away_ar": "بايرن ميونخ",
+       "hs": 2,
+       "as": 0,
+       "kickoff": "2025-07-05T16:00Z",
+       "legs": 1,
+       "winner": "Paris Saint-Germain",
+       "winner_ar": "باريس سان جيرمان",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Real Madrid",
+       "away": "Borussia Dortmund",
+       "home_ar": "ريال مدريد",
+       "away_ar": "بوروسيا دورتموند",
+       "hs": 3,
+       "as": 2,
+       "kickoff": "2025-07-05T20:00Z",
+       "legs": 1,
+       "winner": "Real Madrid",
+       "winner_ar": "ريال مدريد",
+       "status": "STATUS_FULL_TIME"
+      }
+     ]
+    },
+    {
+     "round": "semifinals",
+     "name_ar": "نصف النهائي",
+     "ties": [
+      {
+       "home": "Fluminense",
+       "away": "Chelsea",
+       "home_ar": "Fluminense",
+       "away_ar": "تشيلسي",
+       "hs": 0,
+       "as": 2,
+       "kickoff": "2025-07-08T19:00Z",
+       "legs": 1,
+       "winner": "Chelsea",
+       "winner_ar": "تشيلسي",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Paris Saint-Germain",
+       "away": "Real Madrid",
+       "home_ar": "باريس سان جيرمان",
+       "away_ar": "ريال مدريد",
+       "hs": 4,
+       "as": 0,
+       "kickoff": "2025-07-09T19:10Z",
+       "legs": 1,
+       "winner": "Paris Saint-Germain",
+       "winner_ar": "باريس سان جيرمان",
+       "status": "STATUS_FULL_TIME"
+      }
+     ]
+    },
+    {
+     "round": "final",
+     "name_ar": "النهائي",
+     "ties": [
+      {
+       "home": "Chelsea",
+       "away": "Paris Saint-Germain",
+       "home_ar": "تشيلسي",
+       "away_ar": "باريس سان جيرمان",
+       "hs": 3,
+       "as": 0,
+       "kickoff": "2025-07-13T19:00Z",
+       "legs": 1,
+       "winner": "Chelsea",
+       "winner_ar": "تشيلسي",
+       "status": "STATUS_FULL_TIME"
+      }
+     ]
+    }
+   ],
+   "champion": "Chelsea",
+   "champion_ar": "تشيلسي",
+   "source": "ESPN (site.api.espn.com/apis/site/v2/sports/soccer/<code>/scoreboard)"
+  },
+  {
+   "code": "afc.champions",
+   "name_ar": "دوري أبطال آسيا للنخبة",
+   "name_en": "AFC Champions League Elite",
+   "season": "2025-26",
+   "rounds": [
+    {
+     "round": "round-of-16",
+     "name_ar": "دور الـ16",
+     "ties": [
+      {
+       "home": "Shabab Al Ahli",
+       "away": "Tractor",
+       "home_ar": "Shabab Al Ahli",
+       "away_ar": "Tractor",
+       "hs": 3,
+       "as": 0,
+       "kickoff": "2026-03-02T16:00Z",
+       "legs": 2,
+       "winner": "Shabab Al Ahli",
+       "winner_ar": "Shabab Al Ahli",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Al Duhail",
+       "away": "Al Ahli",
+       "home_ar": "Al Duhail",
+       "away_ar": "الأهلي السعودي",
+       "hs": 0,
+       "as": 1,
+       "kickoff": "2026-03-02T18:15Z",
+       "legs": 2,
+       "winner": "Al Ahli",
+       "winner_ar": "الأهلي السعودي",
+       "status": "STATUS_FINAL_AET"
+      },
+      {
+       "home": "Melbourne City FC",
+       "away": "Buriram United",
+       "home_ar": "Melbourne City FC",
+       "away_ar": "Buriram United",
+       "hs": 1,
+       "as": 1,
+       "kickoff": "2026-03-03T07:45Z",
+       "legs": 2,
+       "winner": "Buriram United",
+       "winner_ar": "Buriram United",
+       "status": "STATUS_FINAL_PEN"
+      },
+      {
+       "home": "Gangwon FC",
+       "away": "Machida Zelvia",
+       "home_ar": "Gangwon FC",
+       "away_ar": "Machida Zelvia",
+       "hs": 0,
+       "as": 1,
+       "kickoff": "2026-03-03T10:00Z",
+       "legs": 2,
+       "winner": "Machida Zelvia",
+       "winner_ar": "Machida Zelvia",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Al Wahda FC",
+       "away": "Al Ittihad",
+       "home_ar": "Al Wahda FC",
+       "away_ar": "الاتحاد",
+       "hs": 0,
+       "as": 1,
+       "kickoff": "2026-03-03T16:00Z",
+       "legs": 2,
+       "winner": "Al Ittihad",
+       "winner_ar": "الاتحاد",
+       "status": "STATUS_FINAL_AET"
+      },
+      {
+       "home": "Al Sadd",
+       "away": "Al Hilal",
+       "home_ar": "Al Sadd",
+       "away_ar": "الهلال",
+       "hs": 3,
+       "as": 3,
+       "kickoff": "2026-03-03T18:15Z",
+       "legs": 2,
+       "winner": "Al Sadd",
+       "winner_ar": "Al Sadd",
+       "status": "STATUS_FINAL_PEN"
+      },
+      {
+       "home": "FC Seoul",
+       "away": "Vissel Kobe",
+       "home_ar": "FC Seoul",
+       "away_ar": "Vissel Kobe",
+       "hs": 1,
+       "as": 3,
+       "kickoff": "2026-03-04T10:00Z",
+       "legs": 2,
+       "winner": "Vissel Kobe",
+       "winner_ar": "Vissel Kobe",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Johor Darul Ta'zim",
+       "away": "Sanfrecce Hiroshima",
+       "home_ar": "Johor Darul Ta'zim",
+       "away_ar": "Sanfrecce Hiroshima",
+       "hs": 3,
+       "as": 2,
+       "kickoff": "2026-03-04T12:15Z",
+       "legs": 2,
+       "winner": "Johor Darul Ta'zim",
+       "winner_ar": "Johor Darul Ta'zim",
+       "status": "STATUS_FULL_TIME"
+      }
+     ]
+    },
+    {
+     "round": "quarterfinals",
+     "name_ar": "ربع النهائي",
+     "ties": [
+      {
+       "home": "Al Sadd",
+       "away": "Vissel Kobe",
+       "home_ar": "Al Sadd",
+       "away_ar": "Vissel Kobe",
+       "hs": 3,
+       "as": 3,
+       "kickoff": "2026-04-16T16:15Z",
+       "legs": 1,
+       "winner": "Vissel Kobe",
+       "winner_ar": "Vissel Kobe",
+       "status": "STATUS_FINAL_PEN"
+      },
+      {
+       "home": "Al Ahli",
+       "away": "Johor Darul Ta'zim",
+       "home_ar": "الأهلي السعودي",
+       "away_ar": "Johor Darul Ta'zim",
+       "hs": 2,
+       "as": 1,
+       "kickoff": "2026-04-17T14:45Z",
+       "legs": 1,
+       "winner": "Al Ahli",
+       "winner_ar": "الأهلي السعودي",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Machida Zelvia",
+       "away": "Al Ittihad",
+       "home_ar": "Machida Zelvia",
+       "away_ar": "الاتحاد",
+       "hs": 1,
+       "as": 0,
+       "kickoff": "2026-04-17T18:00Z",
+       "legs": 1,
+       "winner": "Machida Zelvia",
+       "winner_ar": "Machida Zelvia",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Buriram United",
+       "away": "Shabab Al Ahli",
+       "home_ar": "Buriram United",
+       "away_ar": "Shabab Al Ahli",
+       "hs": 2,
+       "as": 3,
+       "kickoff": "2026-04-18T16:15Z",
+       "legs": 1,
+       "winner": "Shabab Al Ahli",
+       "winner_ar": "Shabab Al Ahli",
+       "status": "STATUS_FINAL_AET"
+      }
+     ]
+    },
+    {
+     "round": "semifinals",
+     "name_ar": "نصف النهائي",
+     "ties": [
+      {
+       "home": "Vissel Kobe",
+       "away": "Al Ahli",
+       "home_ar": "Vissel Kobe",
+       "away_ar": "الأهلي السعودي",
+       "hs": 1,
+       "as": 2,
+       "kickoff": "2026-04-20T16:15Z",
+       "legs": 1,
+       "winner": "Al Ahli",
+       "winner_ar": "الأهلي السعودي",
+       "status": "STATUS_FULL_TIME"
+      },
+      {
+       "home": "Machida Zelvia",
+       "away": "Shabab Al Ahli",
+       "home_ar": "Machida Zelvia",
+       "away_ar": "Shabab Al Ahli",
+       "hs": 1,
+       "as": 0,
+       "kickoff": "2026-04-21T16:15Z",
+       "legs": 1,
+       "winner": "Machida Zelvia",
+       "winner_ar": "Machida Zelvia",
+       "status": "STATUS_FULL_TIME"
+      }
+     ]
+    },
+    {
+     "round": "final",
+     "name_ar": "النهائي",
+     "ties": [
+      {
+       "home": "Al Ahli",
+       "away": "Machida Zelvia",
+       "home_ar": "الأهلي السعودي",
+       "away_ar": "Machida Zelvia",
+       "hs": 1,
+       "as": 0,
+       "kickoff": "2026-04-25T16:15Z",
+       "legs": 1,
+       "winner": "Al Ahli",
+       "winner_ar": "الأهلي السعودي",
+       "status": "STATUS_FINAL_AET"
+      }
+     ]
+    }
+   ],
+   "champion": "Al Ahli",
+   "champion_ar": "الأهلي السعودي",
+   "source": "ESPN (site.api.espn.com/apis/site/v2/sports/soccer/<code>/scoreboard)"
+  }
+ ]
+}
