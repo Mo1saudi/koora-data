@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:33:34+02:00",
+ "updated": "2026-12-21T13:06:00+02:00",
  "source": "أسماء وشعارات: egy-teams.json (thesportsdb) — تشكيلات: ESPN roster (caf.champions) + filgoal للأندية الصغيرة — مباريات: koora-egypt-league.json — بطولات: Transfermarkt عبر trophies.json",
  "note": "محدّث: founded + stadium لكل الـ20 نادي من إنفوبوكس ويكيبيديا. بطولات الأهلي وبيراميدز متحققة من جدول ويكيبيديا؛ الزمالك والمصري من ترانسفير ماركت ولسه محتاجين تحقق. التشكيلات من ESPN/filgoal، والمباريات من ملف الدوري الحالي (دورين بس).",
  "count": 20,
@@ -249,18 +249,6 @@
      "photo_source": "wikimedia_commons",
      "photo_credit": "Wikimedia Commons: Trezeguet Argentina v Egypt 7 July 2026-008.jpg",
      "dob": "1994-10-01"
-    },
-    {
-     "name_en": "Mohamed Sherif",
-     "name_ar": "",
-     "number": "10",
-     "position": "Forward",
-     "position_ar": "",
-     "age": 30,
-     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mohamed%20Sherif.png?width=400",
-     "photo_source": "wikimedia_commons",
-     "photo_credit": "Wikimedia Commons: Mohamed Sherif.png",
-     "dob": "1996-02-04"
     },
     {
      "name_en": "Taher Mohamed",
@@ -1520,16 +1508,6 @@
      "photo_source": "filgoal"
     },
     {
-     "name_en": "Ahmed Abdin",
-     "name_ar": "أحمد عابدين",
-     "number": "34",
-     "position": "Defender",
-     "position_ar": "مدافع",
-     "age": null,
-     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/241129.png",
-     "photo_source": "filgoal"
-    },
-    {
      "name_en": "Ashour Shika",
      "name_ar": "",
      "number": "35",
@@ -2445,15 +2423,6 @@
      "age": null,
      "photo": "https://semedia.filgoal.com/Photos/Person/Medium/235069.png",
      "photo_source": "filgoal"
-    },
-    {
-     "name_en": "Abdelrahman Shika",
-     "name_ar": "",
-     "number": "17",
-     "position": "Midfielder",
-     "position_ar": "وسط",
-     "age": null,
-     "photo": ""
     },
     {
      "name_en": "Mahmoud El Zanfaly",
@@ -4506,17 +4475,6 @@
      "photo_source": "filgoal"
     },
     {
-     "name_en": "Ahmed Hakam",
-     "name_ar": "",
-     "number": "6",
-     "position": "Defender",
-     "position_ar": "مدافع",
-     "age": null,
-     "photo": "https://images.fotmob.com/image_resources/playerimages/1397991.png",
-     "photo_source": "fotmob",
-     "dob": "1998-04-26"
-    },
-    {
      "name_en": "Mohamed Gaber",
      "name_ar": "",
      "number": "7",
@@ -4614,16 +4572,6 @@
      "position_ar": "حارس مرمى",
      "age": null,
      "photo": "https://semedia.filgoal.com/Photos/Person/Medium/6808.png",
-     "photo_source": "filgoal"
-    },
-    {
-     "name_en": "Hazem Abosena",
-     "name_ar": "حازم ابو سنة",
-     "number": "17",
-     "position": "Forward",
-     "position_ar": "مهاجم",
-     "age": null,
-     "photo": "https://semedia.filgoal.com/Photos/Person/Medium/238737.png",
      "photo_source": "filgoal"
     },
     {
@@ -4773,6 +4721,15 @@
      "position_ar": "مدافع",
      "age": null,
      "photo": ""
+    },
+    {
+     "name_en": "Abdelrahman Shika",
+     "name_ar": "",
+     "number": "17",
+     "position": "Midfielder",
+     "position_ar": "وسط",
+     "age": null,
+     "photo": ""
     }
    ],
    "fixtures": [
@@ -4870,15 +4827,6 @@
      "photo_source": "filgoal"
     },
     {
-     "name_en": "Ali Hussein",
-     "name_ar": "",
-     "number": "7",
-     "position": "Forward",
-     "position_ar": "مهاجم",
-     "age": null,
-     "photo": ""
-    },
-    {
      "name_en": "Ahmed Scholes",
      "name_ar": "",
      "number": "8",
@@ -4918,16 +4866,6 @@
      "age": null,
      "photo": "https://semedia.filgoal.com/Photos/Person/Medium/235405.png",
      "photo_source": "filgoal"
-    },
-    {
-     "name_en": "Ahmed Dahesh",
-     "name_ar": "",
-     "number": "12",
-     "position": "Defender",
-     "position_ar": "مدافع",
-     "age": null,
-     "photo": "https://img.a.transfermarkt.technology/portrait/big/880267-1770744127.jpg",
-     "photo_source": "tm"
     },
     {
      "name_en": "Mohamed Abdelaati",
@@ -5963,6 +5901,25 @@
      "number": "17",
      "position": "Midfielder",
      "position_ar": "وسط",
+     "age": null,
+     "photo": ""
+    },
+    {
+     "name_en": "Ahmed Dahesh",
+     "name_ar": "",
+     "number": "27",
+     "position": "Defender",
+     "position_ar": "مدافع",
+     "age": null,
+     "photo": "https://img.a.transfermarkt.technology/portrait/big/880267-1770744127.jpg",
+     "photo_source": "tm"
+    },
+    {
+     "name_en": "Ali Hussein",
+     "name_ar": "",
+     "number": "29",
+     "position": "Forward",
+     "position_ar": "مهاجم",
      "age": null,
      "photo": ""
     }
