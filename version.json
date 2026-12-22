@@ -1,7 +1,1 @@
-{
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://raw.githubusercontent.com/Mo1saudi/koora-data/main/releases/koora-1.1.apk",
-  "minVersionCode": 1,
-  "notes": "الجديد في النسخة دي:\n• القناة الناقلة جنب كل ماتش، والضغط عليها بيفتح المشغل\n• مشغل أحسن: يبدأ أسرع، بيعيد المحاولة لوحده، واختيار لغة التعليق أو الترجمة\n• الصوت بيكمل لو طلعت من التطبيق\n• أسماء الفرق كلها بالعربي\n• الخط Cairo في كل التطبيق\n• زر «دور على تحديث» في إعدادات الحساب"
-}
+{"versionCode":97,"versionName":"5.37","apkUrl":"https://raw.githubusercontent.com/Mo1saudi/koora-data/main/releases/koora-5.37.apk","minVersionCode":1,"notes":"إصلاح أسماء الفرق"}
